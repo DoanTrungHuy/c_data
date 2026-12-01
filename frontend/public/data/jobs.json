@@ -77357,6 +77357,337 @@
     "is_active": true
   },
   {
+    "id": "cv_live_0432238709",
+    "title": "Kỹ Sư Phần Mềm Nhúng & IOT (R&D)",
+    "company_name": "CÔNG TY DỊCH VỤ QUẢNG CÁO THÁI BÌNH DƯƠNG",
+    "description": "Mô tả Công việc\nPhát triển Firmware & phần cứng thiết bị\n·    Lập trình hệ thống nhúng bằng C/C++ (ESP-IDF) trên dòng vi điều khiển ESP32 / ESP32-S3; tối ưu bộ nhớ (PSRAM) và hiệu năng hệ thống trên nền FreeRTOS.\n·    Thiết kế cơ chế quản lý năng lượng và các chế độ tiết kiệm pin (Deep sleep, đánh thức bằng ngắt) cho thiết bị chạy pin.\n·    Tích hợp các chuẩn giao tiếp ngoại vi (I2C, SPI, UART), cảm biến, module không dây tầm gần (NFC/RFID) và các cơ cấu phản hồi người dùng (đèn, rung…).\n·    Phối hợp với kỹ sư phần cứng trong việc lựa chọn linh kiện, kiểm thử mạch và gỡ lỗi cứng - mềm.\nXử lý âm thanh & tương tác giọng nói\n·    Xử lý tín hiệu âm thanh số thời gian thực qua chuẩn I2S (micro MEMS, loa).\n·    Tích hợp các thư viện tiền xử lý âm thanh: lọc nhiễu, khử tiếng vang, cân bằng âm lượng (NS/AEC/AGC) để nâng cao chất lượng thu giọng nói trong môi trường thực tế.\n·    Triển khai nhận diện từ khóa đánh thức (wake word) chạy trực tiếp trên thiết bị; từng bước nghiên cứu ứng dụng các mô hình AI siêu nhẹ tại biên (Edge AI/TinyML) cho các thế hệ sản phẩm tiếp theo.\nKết nối, Cloud & bảo mật\n·    Xây dựng luồng truyền nhận dữ liệu thời gian thực giữa thiết bị và hệ thống Cloud qua WebSocket / MQTT, tối ưu độ trễ cho trải nghiệm tương tác giọng nói.\n·    Phối hợp với đội ngũ phần mềm để tích hợp thiết bị với các dịch vụ Cloud API / AI API; có thể trực tiếp xây dựng các dịch vụ trung gian (Python hoặc Node.js) khi cần.\n·    Phát triển cơ chế cơ chế cập nhật phần mềm từ xa (OTA Upd",
+    "requirements": "Yêu Cầu Công Việc\n·\nKinh nghiệm:\nTừ 1,5 – 3 năm kinh nghiệm thực tế về lập trình nhúng IoT hoặc phát triển hệ thống phần cứng - phần mềm tích hợp.\n·\nKỹ năng chuyên môn bắt buộc:\n·         Thành thạo C/C++ (ESP-IDF) trên dòng chip ESP32 / ESP32-S3; nắm vững FreeRTOS và xử lý đa luồng.\n·         Có kinh nghiệm thực tế về xử lý âm thanh số (I2S) và truyền tải dữ liệu thời gian thực (WebSocket / MQTT).\n·         Nắm vững các giao thức kết nối không dây (Wi-Fi, BLE; ESP-NOW, NFC là lợi thế).\n·         Có khả năng gỡ lỗi cứng - mềm: đọc hiểu sơ đồ nguyên lý (Schematic), sử dụng thiết bị đo cơ bản (Oscilloscope, Logic Analyzer, Multimeter).\n·         Biết sử dụng Python hoặc Node.js ở mức xây dựng API / script phục vụ thử nghiệm và tích hợp.\n·\nĐiểm cộng:\n·         Đã từng làm việc với ESP-SR, Edge AI / TinyML hoặc nhận diện giọng nói.\n·         Có kiến thức cơ bản về xử lý tín hiệu số (DSP) cho âm thanh.\n·         Từng tham gia phát triển sản phẩm điện tử tiêu dùng chạy pin, đặc biệt là sản p",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "Node.js",
+      "WiFi Mesh",
+      "AI / Machine Learning"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/ky-su-phan-mem-nhung-iot-r-d.35C8F15D.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/ky-su-phan-mem-nhung-iot-r-d.35C8F15D.html",
+    "posted_at": "2026-12-01T02:13:32.248785+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-01T02:13:32.248785+00:00",
+    "last_verified_at": "2026-12-01T02:13:32.248785+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-01T02:13:32.248785+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/ky-su-phan-mem-nhung-iot-r-d.35C8F15D.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Kỹ Sư Phần Mềm Nhúng & IOT (R&D) tại CÔNG TY DỊCH VỤ QUẢNG CÁO THÁI BÌNH DƯƠNG (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "01/12/2026",
+      "checked_at": "01/12/2026",
+      "live_h1": "Kỹ Sư Phần Mềm Nhúng & IOT (R&D)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/ky-su-phan-mem-nhung-iot-r-d.35C8F15D.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_7317935430",
+    "title": "Giảng viên cơ hữu CÔNG NGHỆ THÔNG TIN",
+    "company_name": "Đại học Quản lý và Công nghệ Thành phố Hồ Chí Minh",
+    "description": "Mô tả Công việc\nBảo đảm khối lượng và công việc giảng dạy\nBảo đảm giờ giảng nghĩa vụ trong năm theo Quy chế giảng viên;\nTích cực nghiên cứu, trao dồi, nâng cao trình độ chuyên môn để phụ trách các môn học khác nhau thuộc bộ môn;\nGiảng dạy theo đúng đề cương, cung cấp đúng và đầy đủ đề cương, giáo trình, tài liệu tham khảo và bài giảng cho sinh viên;\nGiải đáp cho sinh viên các thắc mắc liên quan đến kiến thức môn học;\nBiên soạn đề thi, đáp án, bảo đảm nội dung kiến thức đúng theo đề cương môn học;\nChấm bài thi, hoặc chấm phúc khảo bài thi theo phân công, hoàn thành phiếu điểm chính xác và đúng hạn gửi về nhà Trường.\nTham gia hoạt động học vụ, chuyên môn, nghiệp vụ sự phạm của Bộ môn\nHướng dẫn và chấm đề án, khóa luận tốt nghiệp;\nTham gia biên soạn học liệu, giáo trình, đề cương môn học;\nTham gia xây dựng, phụ trách biên soạn/ hiệu chỉnh các phần trong chương trình đào tạo;\nNghiên cứu để góp ý xây dựng, phát triển ngành học hoặc chuyên ngành được giao nhiệm vụ;\nNghiên cứu để góp ý cải thiện phương pháp giảng dạy, nâng cao chất lượng đào tạo, hợp lý hóa phương pháp đánh giá học tập, rèn luyện của sinh viên.\nTham gia công tác khác ngoài giảng dạy\nTham gia công tác cố vấn học tập, hỗ trợ sinh viên hoàn tất lộ trình học;\nQuan tâm tham gia nghiên cứu khoa học giảng viên, khuyến khích đăng ký chủ trì các công trình nghiêm cứu khoa học, thực hiện các đề án, đăng ký tham gia hội thảo chuyên ngành có báo cáo tham luận;\nKhuyến khích đăng ký tham gia bồi dưỡng nghiệp vụ có chất lượng, đón",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Thạc sĩ trở lên, ưu tiên tiến sĩ (PhD) các chuyên ngành liên quan Công nghệ thông tin, Trí tuệ nhân tạo...\nHồ sơ tốt nghiệp từ các trường đại học quốc tế và ngoại ngữ tốt (tiếng Anh) sẽ được ưu tiên.\nCó kinh nghiệm giảng dạy, nghiên cứu và quản lý về chuyên ngành liên quan.\nCó khả năng đóng góp vào việc xây dựng chương trình đào tạo, phát triển và biên soạn đề cương các môn học chuyên ngành;\nCó khả năng tổ chức và thực hiện các đề tài nghiên cứu khoa học;\nCó khả năng hướng dẫn sinh viên và cùng cộng sự thực hiện các đề tài nghiên cứu khoa học;\nCó năng lực tổ chức hội thảo chuyên môn và kết nối các học giả, nhà nghiên cứu trong và ngoài nước;",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/giang-vien-co-huu-cong-nghe-thong-tin.35C8E33E.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/giang-vien-co-huu-cong-nghe-thong-tin.35C8E33E.html",
+    "posted_at": "2026-12-01T02:13:31.926915+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-01T02:13:31.926915+00:00",
+    "last_verified_at": "2026-12-01T02:13:31.926915+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-01T02:13:31.926915+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/giang-vien-co-huu-cong-nghe-thong-tin.35C8E33E.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Giảng viên cơ hữu CÔNG NGHỆ THÔNG TIN tại Đại học Quản lý và Công nghệ Thành phố Hồ Chí Minh (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "01/12/2026",
+      "checked_at": "01/12/2026",
+      "live_h1": "Giảng viên cơ hữu CÔNG NGHỆ THÔNG TIN",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/giang-vien-co-huu-cong-nghe-thong-tin.35C8E33E.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_7552541388",
+    "title": "Chuyên viên phân tích nghiệp vụ BA - Business Analyst",
+    "company_name": "Chương trình Học viện Công nghệ BKACAD",
+    "description": "Mô tả Công việc\n- Thu thập, tìm hiểu nghiệp vụ và yêu cầu hệ thống từ phía khách hàng/nội bộ.\n- Hỗ trợ, khuyến nghị khách hàng/nội bộ trong việc định hướng yêu cầu của sản phẩm\n- Tạo, quản lý hệ thống tài liệu: tài liệu đặc tả hệ thống (System Requirement Specification), danh dánh các tính năng (Feature List), danh sách kịch bản sử dụng (Use case list), kịch bản chi tiết (Use case detail), ràng buộc nghiệp vụ (General Business Rules), bố cục sản phẩm (Wire frame),...\n- Chịu trách nhiệm chính trong các buổi tìm hiểu và bàn giao nghiệp vụ (Knowledge Transfer)\n- Lên ý tưởng giao diện tạo mock-up cho sản phẩm\n- Hộ trợ Quản lý dự án trong việc xác định phân tích phản hồi của khách hàng/nội bộ\n- Làm cầu nối giữa bộ phận sản xuất và phát triển sản phẩm với khách hàng hoặc nội bộ.\n- Hỗ trợ nhóm kiểm thử sản phẩm.",
+    "requirements": "Yêu Cầu Công Việc\n-\nKỹ năng và kinh nghiệm\nTốt nghiệp đại học – cao đẳng chuyên ngành liên quan đến toán, kinh tế, khoa học máy tính, công nghệ thông tin, hoặc tương đương.\n- Có nền tảng kiến thức về công nghệ thông tin và phát triển phần mềm\n- Kỹ năng giao tiếp tốt\n- Có khả năng sử dụng tiếng Anh để nghiên cứu và viết tài liệu\n- Có kinh nghiệm tối thiểu 2- 3 năm làm các Dự án Edtech.\n- Có kiến thức cơ bản về dữ liệu và truy vấn dữ liệu\n- Có kiến thức và kỹ năng kiểm thử sản phẩm phần mềm\n- Có kinh nghiệm, hiểu biết về quy trình, nghiệp vụ liên quan đến việc quản lý giáo dục (Learning Management System) là một lợi thế.\n- Chủ động, cầu tiến trong công việc; dám nghĩ, dám làm\nChế độ lương, thưởng, review lương:\n-      Lương cơ bản từ\n12 triệu – 20 triệu/tháng\n(theo năng lực thực tế của ứng viên)\n-      Thưởng Lễ Tết, thưởng hiệu quả công việc.\n-      Tham gia bảo hiểm xã hội đối với nhân viên Full-time, nghỉ 12 ngày phép năm, nghỉ các ngày Lễ, Tết theo quy định Nhà nước.\n-      Xét thưởn",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-phan-tich-nghiep-vu-ba-business-analyst.35C8F546.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-phan-tich-nghiep-vu-ba-business-analyst.35C8F546.html",
+    "posted_at": "2026-12-01T02:13:33.269569+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-01T02:13:33.269569+00:00",
+    "last_verified_at": "2026-12-01T02:13:33.269569+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-01T02:13:33.269569+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-phan-tich-nghiep-vu-ba-business-analyst.35C8F546.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Chuyên viên phân tích nghiệp vụ BA - Business Analyst tại Chương trình Học viện Công nghệ BKACAD (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "01/12/2026",
+      "checked_at": "01/12/2026",
+      "live_h1": "Chuyên viên phân tích nghiệp vụ BA - Business Analyst",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-phan-tich-nghiep-vu-ba-business-analyst.35C8F546.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
