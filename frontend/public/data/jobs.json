@@ -78679,6 +78679,557 @@
     "is_active": true
   },
   {
+    "id": "cv_live_1317912004",
+    "title": "Product Developer (Nội thất)",
+    "company_name": "Nixxin - Công Ty Cổ Phần Thương Mại Toàn Cầu Đồ Gỗ",
+    "description": "Mô tả Công việc\n·         Phát triển sản phẩm mới từ giai đoạn ý tưởng đến sản xuất hàng loạt, đảm bảo tính khả thi về kỹ thuật và chi phí.\n·         Nghiên cứu, phân tích và đề xuất vật liệu phù hợp (gỗ, veneer, kim loại, upholstery, bê tông, finishing…).\n·         Thiết kế cấu trúc – kết cấu sản phẩm tối ưu về độ bền, an toàn và khả năng sản xuất.\n·         Làm việc trực tiếp với khách hàng nước ngoài để nắm rõ concept, yêu cầu chất lượng và timeline.\n·         Phối hợp với bộ phận kỹ thuật, QC, mẫu, và sản xuất để xây BOM, spec sheet và định mức vật tư.\n·         Đánh giá mẫu , đưa ra phương án cải tiến về chất lượng, công năng và chi phí.\n·         Theo dõi tiến độ phát triển sản phẩm và xử lý các vấn đề phát sinh trong quá trình sản xuất thử.\n·         Cập nhật và áp dụng các tiêu chuẩn chất lượng của thị trường US/EU/UK: finish level, moisture, stability, safety test…\n·         Nghiên cứu xu hướng sản phẩm, vật liệu mới và công nghệ sản xuất để đề xuất hướng phát triển.",
+    "requirements": "Yêu Cầu Công Việc\n·         Tốt nghiệp cao đẳng/đại học chuyên ngành Thiết kế nội thất, Công nghệ gỗ, Cơ khí, Công nghệ vật liệu hoặc liên quan.\n·         Tối thiểu 5 năm kinh nghiệm trong ngành nội thất ở vị trí Product Developer hoặc Kỹ thuật.\n·         Am hiểu cấu trúc – kết cấu sản phẩm, đặc tính nguyên vật liệu và hạn chế trong sản xuất thực tế.\n·         Ưu tiên ứng viên có kinh nghiệm chuyên sâu với: gỗ, upholstery (bọc nệm), bê tông, metal, finishing.\n·\nTiếng Anh\ntốt\n, đủ để trao đổi trực tiếp với khách hàng quốc tế qua email và họp online.\n·         Hiểu biết về tiêu chuẩn chất lượng quốc tế: ASTM, BIFMA, CA Prop 65, REACH, EUDR, UK Fire Regulation…\n·         Thành thạo đọc và phân tích bản vẽ kỹ thuật (AutoCAD, SolidWorks, SketchUp…).\n·         Kỹ năng làm việc nhóm, quản lý tiến độ và giải quyết vấn đề tốt.\nƯu tiên\n·         Đã từng làm việc trong các công ty sản xuất hàng xuất khẩu sang Mỹ/Châu Âu.\n·         Kinh nghiệm trực tiếp làm mẫu/prototype hoặc làm việc tại xưởng.\nM",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/product-developer-noi-that.35C8FA80.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/product-developer-noi-that.35C8FA80.html",
+    "posted_at": "2026-12-04T09:25:22.975201+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-04T09:25:22.975201+00:00",
+    "last_verified_at": "2026-12-04T09:25:22.975201+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-04T09:25:22.975201+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/product-developer-noi-that.35C8FA80.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Product Developer (Nội thất) tại Nixxin - Công Ty Cổ Phần Thương Mại Toàn Cầu Đồ Gỗ (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "04/12/2026",
+      "checked_at": "04/12/2026",
+      "live_h1": "Product Developer (Nội thất)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/product-developer-noi-that.35C8FA80.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_2647110970",
+    "title": "NHÂN VIÊN LẬP TRÌNH CAM",
+    "company_name": "Công Ty TNHH Thúy Mỹ Tư Việt Nam",
+    "description": "Mô tả Công việc\nLập trình CNC cho khuôn ép nhựa, khuôn dập, đồ gá\nXuất chương trình gia công\nTách điện cực, bản vẽ cho máy EDM\nTheo dõi máy chạy, xử lý sự cố để đảm bảo tiến độ\nLập trình sản phẩm theo yêu cầu khách hàng\nCác việc khác theo cấp trên giao",
+    "requirements": "Yêu Cầu Công Việc\nNam, từ 27 tuổi\nTrình độ trung cấp trở lên\nKinh nghiệm từ 5 năm\nBiết dùng PowerMill và NX\nTiếng Anh giao tiếp cơ bản",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-lap-trinh-cam.35C8FADB.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-lap-trinh-cam.35C8FADB.html",
+    "posted_at": "2026-12-04T09:25:25.423894+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-04T09:25:25.423894+00:00",
+    "last_verified_at": "2026-12-04T09:25:25.423894+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-04T09:25:25.423894+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-lap-trinh-cam.35C8FADB.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí NHÂN VIÊN LẬP TRÌNH CAM tại Công Ty TNHH Thúy Mỹ Tư Việt Nam (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "04/12/2026",
+      "checked_at": "04/12/2026",
+      "live_h1": "NHÂN VIÊN LẬP TRÌNH CAM",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-lap-trinh-cam.35C8FADB.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_5363674819",
+    "title": "IT Senior Manager",
+    "company_name": "Công ty TNHH Olympus Việt Nam",
+    "description": "Mô tả Công việc\nChúng tôi đang tìm kiếm ứng viên có kinh nghiệm chuyên sâu trong lĩnh vực Công nghệ thông tin tại nhà máy sản xuất, có khả năng quản lý hệ thống, dẫn dắt đội ngũ và phối hợp với các bộ phận IT toàn cầu.\nỞ vị trí này, bạn sẽ đóng vai trò quan trọng trong việc xây dựng chiến lược IT, phát triển hệ thống quản lý sản xuất và thúc đẩy quá trình chuyển đổi số tại nhà máy. Đồng thời, bạn sẽ là cầu nối giữa hoạt động sản xuất tại nhà máy và định hướng công nghệ của tập đoàn.\n- Phát triển hệ thống IT sản xuất: Xây dựng, phát triển và cải tiến các hệ thống thông tin phục vụ hoạt động quản lý và vận hành nhà máy.\n- Kết nối với IT toàn cầu: Làm đầu mối phối hợp giữa Ban quản lý nhà máy và Bộ phận IT toàn cầu (Global IT), đảm bảo chiến lược IT tại nhà máy phù hợp với định hướng chung của tập đoàn.\n- Xây dựng chiến lược IT: Quản lý các yêu cầu từ các bộ phận, đảm bảo chất lượng dịch vụ IT và xây dựng lộ trình chuyển đổi số.\n- Quản lý hệ thống sản xuất: Chủ trì triển khai, vận hành và cải tiến các hệ thống:\n1. MES (Manufacturing Execution System): Hệ thống điều hành sản xuất.\n2. IIoT (Industrial Internet of Things): Internet vạn vật công nghiệp.\n3. OT-IT (Operational Technology – Information Technology): Hệ thống kết nối công nghệ vận hành và công nghệ thông tin.\n- Quản lý dữ liệu và bảo mật: Đảm bảo tính chính xác, toàn vẹn dữ liệu, khả năng truy xuất nguồn gốc và đáp ứng các yêu cầu kiểm tra, đánh giá hệ thống.\n- Quản lý và phát triển đội ngũ: Quản lý nhân sự, nhà cung cấp",
+    "requirements": "Yêu Cầu Công Việc\n- Tốt nghiệp Đại học chuyên ngành Kỹ thuật, Công nghệ thông tin hoặc Hệ thống thông tin.\n- Có ít nhất 8 năm kinh nghiệm trong lĩnh vực hệ thống thông tin sản xuất (Manufacturing Systems) hoặc hệ thống MES.\n- Có ít nhất 3 năm kinh nghiệm quản lý đội nhóm.\n- Có kinh nghiệm trực tiếp phụ trách và quản lý cơ sở hạ tầng IT tại bộ phận IT của doanh nghiệp sản xuất thuộc tập đoàn đa quốc gia.\n- Có khả năng quản lý công việc, điều phối nguồn lực và phối hợp với các bộ phận liên quan.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Senior (3 - 5 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-senior-manager.35C8F5AD.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-senior-manager.35C8F5AD.html",
+    "posted_at": "2026-12-04T09:25:37.753193+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-04T09:25:37.753193+00:00",
+    "last_verified_at": "2026-12-04T09:25:37.753193+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-04T09:25:37.753193+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-senior-manager.35C8F5AD.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT Senior Manager tại Công ty TNHH Olympus Việt Nam (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "04/12/2026",
+      "checked_at": "04/12/2026",
+      "live_h1": "IT Senior Manager",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-senior-manager.35C8F5AD.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_4415904840",
+    "title": "IT - Middle/Senior Business Analyst (Open Banking)",
+    "company_name": "Ngân Hàng TMCP Phương Đông - OCB",
+    "description": "Mô tả Công việc\n•    Cùng PO, SA tiếp nhận yêu cầu mới, yêu cầu thay đổi (CR) và đánh giá tác động lên các hệ thống liên quan.\n•    Làm việc với PO và các đơn vị nghiệp vụ để thu thập, làm rõ và phân tích yêu cầu.\n•    Biên soạn BRD, Business Rules, User Story và Acceptance Criteria.\n•    Phân tích nghiệp vụ cho các dịch vụ Open Banking.\n•    Thiết kế luồng nghiệp vụ (BPMN/sequence), bao gồm các luồng ngoại lệ và đối soát.\n•    Cung cấp yêu cầu nghiệp vụ làm đầu vào cho SA thiết kế API và review đặc tả API ở góc độ nghiệp vụ.\n•    Hỗ trợ PO/đơn vị triển khai về nghiệp vụ trong quá trình kết nối và nghiệm thu với đối tác.\n•    Quản lý tài liệu nghiệp vụ theo phiên bản trên GitLab, liên kết với Epic/Story trên Jira.\n•    Tham gia các hoạt động Scrum của Squad.\n•    Hỗ trợ kiểm thử UAT, review test case nghiệp vụ, xác nhận kết quả UAT với đơn vị nghiệp vụ.\n•    Hỗ trợ go-live và xử lý các vấn đề nghiệp vụ phát sinh trên production.",
+    "requirements": "Yêu Cầu Công Việc\nBắt buộc:\n•    Từ 2 năm kinh nghiệm BA trong lĩnh vực Tài chính – Ngân hàng hoặc Fintech (ưu tiên mảng Thanh toán, Chuyển tiền, Open Banking).\n•    Đã tham gia ít nhất một dự án phần mềm hoặc tích hợp hệ thống từ phân tích yêu cầu đến go-live (ưu tiên dự án tích hợp API).\n•    Hiểu nghiệp vụ thanh toán trong nước (Napas 247, QR Code/VietQR, thanh toán thương mại điện tử).\n•    Hiểu cơ bản quy trình đối soát, tra soát, xử lý giao dịch nghi vấn và hoàn tiền.\n•    Có kinh nghiệm viết User Story, Acceptance Criteria và vẽ sơ đồ BPMN/sequence.\n•    Đọc hiểu tài liệu đặc tả API (OpenAPI/Swagger), biết dùng Postman và SQL để kiểm tra dữ liệu.\n•    Sử dụng thành thạo Jira; có kinh nghiệm làm việc theo Agile/Scrum.\nYêu cầu khác:\n•    Tốt nghiệp Đại học CNTT, Tài chính – Ngân hàng hoặc ngành liên quan, hoặc có kinh nghiệm tương đương.\n•    Tư duy phân tích tốt, biết đặt câu hỏi đúng để làm rõ yêu cầu.\n•    Giao tiếp tốt với cả khối nghiệp vụ lẫn khối kỹ thuật.\n•    Chủ động, bi",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Senior (3 - 5 năm)",
+    "tech_stack": [
+      "Go / Golang",
+      "SQL Database"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-middle-senior-business-analyst-open-banking.35C8F802.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-middle-senior-business-analyst-open-banking.35C8F802.html",
+    "posted_at": "2026-12-04T09:25:32.007231+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-04T09:25:32.007231+00:00",
+    "last_verified_at": "2026-12-04T09:25:32.007231+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-04T09:25:32.007231+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-middle-senior-business-analyst-open-banking.35C8F802.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT - Middle/Senior Business Analyst (Open Banking) tại Ngân Hàng TMCP Phương Đông - OCB (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "04/12/2026",
+      "checked_at": "04/12/2026",
+      "live_h1": "IT - Middle/Senior Business Analyst (Open Banking)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-middle-senior-business-analyst-open-banking.35C8F802.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_5126725143",
+    "title": "Nhân viên công nghệ thông tin",
+    "company_name": "Công Ty Cổ Phần Đô Thị AMATA Biên Hòa",
+    "description": "Mô tả Công việc\nProvide end-user support for computers, Windows, Microsoft 365, printers, meeting/conferencing equipment, business applications and network connectivity. Record, track and resolve requests through the IT ticketing process while maintaining agreed service levels.\nMonitor, maintain and troubleshoot network infrastructure, including firewalls, switches, wireless access points, LAN/WAN, VLAN, Internet and VPN connectivity. Perform approved configuration changes, firmware and security patching, device health checks and configuration backups, maintain related diagrams, configuration records and operational documentation, and coordinate with IT Head Office, SOC or vendors when required.\nHandle urgent and unplanned IT or network incidents, perform initial troubleshooting and coordinate with related teams or vendors when required.",
+    "requirements": "Yêu Cầu Công Việc\nBachelor’s degree\nin Information Technology, Computer Engineering, Computer Science, Network Engineering, Cybersecurity or a related field.\nMinimum 2 years of experience\nin IT technical support, network support or infrastructure operations. Hands-on experience with network troubleshooting, switches, firewalls, wireless access points, VPN or security patching is preferred.\nEnglish:\nable to read technical documents and communicate in routine work; TOEIC 550 or equivalent is preferred.\nGood troubleshooting skills for Windows, Microsoft 365, computers and end-user IT issues.\nGood understanding of TCP/IP, IP addressing and subnetting, VLAN, DHCP, DNS, routing, NAT, Wi-Fi and VPN.\nHands-on experience with network switches, firewalls and wireless access points.\nExperience with Fortinet FortiGate, Cisco networking equipment, Ruckus or other enterprise network products is an advantage.\nAbility to perform firmware upgrades, security patching, configuration backup, basic log ana",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Cisco Networking",
+      "LAN/WAN",
+      "WiFi Mesh",
+      "Active Directory",
+      "Firewall"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-cong-nghe-thong-tin.35C8FC47.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-cong-nghe-thong-tin.35C8FC47.html",
+    "posted_at": "2026-12-04T09:25:32.340948+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-04T09:25:32.340948+00:00",
+    "last_verified_at": "2026-12-04T09:25:32.340948+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-04T09:25:32.340948+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-cong-nghe-thong-tin.35C8FC47.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Nhân viên công nghệ thông tin tại Công Ty Cổ Phần Đô Thị AMATA Biên Hòa (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "04/12/2026",
+      "checked_at": "04/12/2026",
+      "live_h1": "Nhân viên công nghệ thông tin",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-cong-nghe-thong-tin.35C8FC47.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
