@@ -79230,6 +79230,119 @@
     "is_active": true
   },
   {
+    "id": "cv_live_8630146353",
+    "title": "CVC Kỹ thuật Hạ tầng, Mạng & Bảo mật thông tin",
+    "company_name": "Công ty cổ phần Liên Doanh ô tô Hyundai Thành Công Việt Nam",
+    "description": "Mô tả Công việc\nQuản lý vận hành các hệ thống an toàn thông tin của công ty: Firewall, Antivirus, SIEM, DLP, NAC,...\nQuản lý, vận hành hệ thống chứng chỉ số, HSM.\nQuản trị hệ thống phòng chống mã độc, hỗ trợ xử lý các vấn đề liên quan tới mã độc trên các hệ thống máy chủ, máy trạm.\nThực hiện dò quét điểm yếu kỹ thuật; kiểm thử an ninh mạng, hệ thống máy chủ, ứng dụng và xây dựng phương án, hỗ trợ khắc phục các điểm yếu.\nTham gia xây dựng, rà soát và hỗ trợ thực thi các chính sách, quy trình, tiêu chuẩn kỹ thuật liên quan tới an toàn thông tin.\nTham gia các dự án phần mềm trong vai trò tư vấn, đánh giá an ninh thông tin lớp ứng dụng, dữ liệu.\nNghiên cứu, thử nghiệm, đề xuất các giải pháp nhằm tăng cường an toàn thông tin cho Công ty.\nBáo cáo tình hình an toàn thông tin định kỳ hoặc theo sự vụ cho cán bộ quản lý.",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Đại học trở lên chuyên ngành Công nghệ thông tin, Mạng máy tính, An toàn thông tin, Điện tử Viễn thông hoặc các chuyên ngành liên quan.\nTối thiểu\n03 năm\nkinh nghiệm quản trị hạ tầng CNTT, hệ thống mạng và an toàn thông tin.\nCó kinh nghiệm quản trị\nWindows/Linux Server, LAN/WAN, Firewall, VPN, Switch, Router, hệ thống ảo hóa, lưu trữ và sao lưu dữ liệu\n.\nAm hiểu các\ngiao thức mạng\n(TCP/IP, UDP, SSL/TLS, FTP, SSH...), xác thực, mã hóa và các nguyên tắc bảo mật hệ thống.\nCó kinh nghiệm triển khai, vận hành các giải pháp bảo mật như\nFirewall/NGFW, IPS/IDS, SIEM, DLP, NAC, HSM, Antivirus, Log Management\n.\nCó kiến thức về\nđánh giá lỗ hổng, kiểm thử an ninh\n, xử lý sự cố an toàn thông tin; am hiểu các hình thức tấn công phổ biến (DoS/DDoS, SQL Injection, XSS...) và biện pháp phòng ngừa.\nCó hiểu biết về\ncơ sở dữ liệu, Cloud, BI/AI Platform\nvà các tiêu chuẩn an toàn thông tin như\nISO 27001, PCI DSS\nlà một lợi thế.\nCó kỹ năng phân tích, xử lý sự cố, tư duy logic, làm",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "AWS",
+      "Azure",
+      "Linux",
+      "SQL Database",
+      "Cisco Networking",
+      "LAN/WAN"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/cvc-ky-thuat-ha-tang-mang-bao-mat-thong-tin.35C8F904.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/cvc-ky-thuat-ha-tang-mang-bao-mat-thong-tin.35C8F904.html",
+    "posted_at": "2026-12-05T01:04:16.654928+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-05T01:04:16.654928+00:00",
+    "last_verified_at": "2026-12-05T01:04:16.654928+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-05T01:04:16.654928+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/cvc-ky-thuat-ha-tang-mang-bao-mat-thong-tin.35C8F904.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí CVC Kỹ thuật Hạ tầng, Mạng & Bảo mật thông tin tại Công ty cổ phần Liên Doanh ô tô Hyundai Thành Công Việt Nam (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "05/12/2026",
+      "checked_at": "05/12/2026",
+      "live_h1": "CVC Kỹ thuật Hạ tầng, Mạng & Bảo mật thông tin",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/cvc-ky-thuat-ha-tang-mang-bao-mat-thong-tin.35C8F904.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
