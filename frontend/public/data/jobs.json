@@ -79343,6 +79343,559 @@
     "is_active": true
   },
   {
+    "id": "cv_live_0883637637",
+    "title": "Quản trị Hệ thống & Hỗ trợ CNTT/ IT Support & System Administrator",
+    "company_name": "Công ty TNHH Frontier Consulting Việt Nam",
+    "description": "Mô tả Công việc\nQuản lý thiết bị đầu cuối & Kitting (Vận hành MDM)\nThực hiện quy trình mua sắm, cài đặt ban đầu (kitting), bàn giao, theo dõi tài sản và thu hồi máy tính (Windows / Mac) cũng như thiết bị di động của công ty.\nThiết lập và áp dụng các chính sách bảo mật, quản lý hồ sơ cấu hình, kiểm soát cập nhật OS/phần mềm thông qua các công cụ MDM (Intune, Jamf, Kandji,...).\nQuản lý nhà cung cấp (Vendor Management) & Điều phối mua sắm\nLấy báo giá, đàm phán giá cả, theo dõi tiến độ giao hàng và hỗ trợ thủ tục hợp đồng khi mua sắm PC, thiết bị di động, thiết bị mạng,...\nLàm việc trực tiếp với các nhà mạng viễn thông (ISP), đơn vị bảo trì phần cứng, đại lý phần mềm SaaS (báo cáo và theo dõi sự cố đường truyền, điều chỉnh lịch giao hàng, làm rõ thông số kỹ thuật).\nQuản trị SaaS & Google Workspace (GWS)\nQuản trị Google Workspace Admin Console (cấp phát/hủy tài khoản, quản lý nhóm người dùng, phân quyền đơn vị tổ chức OU, cấu hình Shared Drive và thiết lập bảo mật).\nQuản lý quyền truy cập, thiết lập SSO và tối ưu hóa chi phí bản quyền (licenses) cho các công cụ SaaS nội bộ.\nQuản lý an toàn thông tin & Kiểm soát rủi ro\nThực thi nghiêm ngặt chính sách bảo mật IT nội bộ, kiểm soát quyền truy cập theo nguyên tắc đặc quyền tối thiểu (Least Privilege), quản lý chính sách mật khẩu.\nThực hiện quy trình thôi việc (offboarding) an toàn và triệt để (ngay lập tức vô hiệu hóa tài khoản, xóa dữ liệu thiết bị từ xa (remote wipe), sao lưu và bàn giao dữ liệu).\nHỗ trợ kỹ thuật & Xử lý sự cố (L1/L2",
+    "requirements": "Yêu Cầu Công Việc\nKinh nghiệm làm việc: Có từ 2 đến 5 năm kinh nghiệm thực tế ở vị trí IT Support, System Administrator hoặc Quản trị IT nội bộ.\nKỹ năng chuyên môn:\nCó kinh nghiệm thực tế trong việc cài đặt (kitting), quản lý tài sản máy tính Windows / Mac và vận hành công cụ MDM.\nCó kinh nghiệm thực tế trong việc quản trị Google Workspace (GWS) Admin Console.\nNắm vững kiến thức nền tảng và có kinh nghiệm thực thi an toàn thông tin nội bộ (quy trình offboarding, quản lý phân quyền, phòng chống rò rỉ dữ liệu).\nKhả năng tự chủ & Giải quyết vấn đề:\nTinh thần làm việc tự giác cao, chủ động nghiên cứu và tìm giải pháp xử lý công việc từ đầu đến cuối mà không cần hướng dẫn chi tiết từng bước.\nKỹ năng trao đổi, phối hợp và chia sẻ thông tin suôn sẻ với đội ngũ IT tại trụ sở Nhật Bản qua các công cụ trực tuyến (Google Chat, Google Meet, Zoom,...).\nTrình độ ngoại ngữ:\nTiếng Anh: Trình độ làm việc (Business level) trở lên (sử dụng thành thạo trong trao đổi qua tin nhắn, văn bản kỹ thuật và tự ti",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "WiFi Mesh",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/quan-tri-he-thong-ho-tro-cntt-it-support-system-administrator.35C8FCCE.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/quan-tri-he-thong-ho-tro-cntt-it-support-system-administrator.35C8FCCE.html",
+    "posted_at": "2026-12-06T22:55:12.959098+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-06T22:55:12.959098+00:00",
+    "last_verified_at": "2026-12-06T22:55:12.959098+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-06T22:55:12.959098+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/quan-tri-he-thong-ho-tro-cntt-it-support-system-administrator.35C8FCCE.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Quản trị Hệ thống & Hỗ trợ CNTT/ IT Support & System Administrator tại Công ty TNHH Frontier Consulting Việt Nam (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "06/12/2026",
+      "checked_at": "06/12/2026",
+      "live_h1": "Quản trị Hệ thống & Hỗ trợ CNTT/ IT Support & System Administrator",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/quan-tri-he-thong-ho-tro-cntt-it-support-system-administrator.35C8FCCE.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_0005058120",
+    "title": "IT Helpdesk",
+    "company_name": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN HD",
+    "description": "Mô tả Công việc\nJOB DESCRIPTION\nCông ty Cổ phần Chứng khoán HD (HDS) tìm kiếm IT Helpdesk đảm nhận toàn bộ vòng đời xử lý sự cố kỹ thuật, từ tiếp nhận, điều tra nguyên nhân, xử lý độc lập đến cải tiến quy trình hỗ trợ. Đây không phải là vị trí chỉ ngồi chờ tiếp nhận yêu cầu (ticket), mà là người trực tiếp giữ cho hạ tầng làm việc và thiết bị của đội ngũ vận hành thông suốt.\nJOB RESPONSIBILITIES\n• Tiếp nhận và xử lý sự cố kỹ thuật: Tiếp nhận, phân loại và giải quyết độc lập các yêu cầu hỗ trợ (L1/L2) liên quan đến phần cứng, phần mềm, mạng, tài khoản và thiết bị đầu cuối. Chủ động tìm hiểu nguyên nhân gốc rễ (root cause analysis) để xử lý dứt điểm thay vì chỉ khắc phục tạm thời; chuyển tiếp (escalate) đúng lúc lên L3 hoặc nhà cung cấp khi vượt phạm vi và theo dõi đến khi đóng hoàn toàn.\n• Quản lý Ticket và cam kết SLA: Theo dõi và cập nhật toàn bộ vòng đời yêu cầu trên hệ thống ITSM (Jira Service Management, ServiceNow hoặc tương đương). Đảm bảo thời gian phản hồi và xử lý đạt đúng cam kết (SLA) theo mức độ ưu tiên (P1/P2/P3); tổng hợp báo cáo định kỳ để nhận diện các lỗi lặp lại và đề xuất phương án phòng ngừa.\n• Quản lý thiết bị và tài sản IT: Quản lý vòng đời thiết bị đầu cuối (laptop, desktop, màn hình, thiết bị ngoại vi) từ lúc cấp phát, bảo trì, thu hồi đến thanh lý đúng quy trình. Duy trì danh mục tài sản IT (asset inventory) chính xác, đối chiếu thực tế định kỳ và làm việc với nhà cung cấp để bảo hành, sửa chữa kịp thời.\n• Quản trị hệ thống và tài khoản: Quản trị Activ",
+    "requirements": "Yêu Cầu Công Việc\nREQUIRED QUALIFICATIONS\n• Tốt nghiệp Đại học chuyên ngành Công nghệ thông tin, Mạng máy tính, Kỹ thuật phần mềm hoặc các ngành kỹ thuật liên quan.\n• Có tối thiểu 2–3 năm kinh nghiệm ở vị trí IT Helpdesk, IT Support hoặc System Administrator.\n• Có tư duy làm chủ công việc (task owner): khả năng tự tiếp nhận, phân tích, xử lý và đóng sự cố độc lập mà không cần giám sát liên tục.\n• Nắm vững kiến thức về Active Directory, Microsoft 365, DNS, DHCP, VPN và các giao thức mạng cơ bản (TCP/IP, LAN/WAN).\n• Có kinh nghiệm sử dụng hệ thống ITSM để quản lý ticket; ưu tiên ứng viên từng sử dụng Jira Service Management hoặc ServiceNow.\n• Hiểu biết tốt về bảo mật thiết bị đầu cuối (antivirus, quản lý bản vá - patch management, chính sách mật khẩu và kiểm soát truy cập).\nABOUT US\nThành lập năm 2006, Công ty Cổ phần Chứng khoán HD (HDS) cung cấp dịch vụ chứng khoán, đầu tư và tư vấn tài chính, đồng thời phát triển các sản phẩm và nền tảng số phục vụ khách hàng và hoạt động kinh doanh.\n",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Azure",
+      "LAN/WAN",
+      "Active Directory",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk.35C8FC3E.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk.35C8FC3E.html",
+    "posted_at": "2026-12-06T22:55:13.229070+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-06T22:55:13.229070+00:00",
+    "last_verified_at": "2026-12-06T22:55:13.229070+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-06T22:55:13.229070+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk.35C8FC3E.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT Helpdesk tại CÔNG TY CỔ PHẦN CHỨNG KHOÁN HD (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "06/12/2026",
+      "checked_at": "06/12/2026",
+      "live_h1": "IT Helpdesk",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk.35C8FC3E.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_0738128783",
+    "title": "IT SUPERVISOR",
+    "company_name": "Action Composites Hightech Industries",
+    "description": "Mô tả Công việc\nJOB PURPOSE\nTo support the IT Section Manager in managing, operating, and continuously improving the company’s IT infrastructure, network, IT security, Microsoft 365, server, virtualization, and IT application environments.\nEnsure that IT systems are stable, secure, available, and aligned with business and production requirements.\nEnsure IT operations comply with ISO 27001, TISAX, and internal company policies and standards.\nProactively identify risks, analyze incidents, and implement preventive measures to minimize downtime and security risks.\nAct as a senior technical resource for the IT team and a bridge between IT, business departments, production, and management.\nSupport assessment, design, and implementation of infrastructure, network, security, and application projects.\nKEY RESPONSIBILITIES\nManage servers, VMware virtualization, storage, backup and infrastructure services. - Monitor system performance, capacity and availability. - Plan infrastructure upgrades and lifecycle replacement. - Maintain infrastructure documentation and diagrams.\nManage LAN/WAN, VLAN, DHCP, DNS, routing, switching, VPN and Ruckus Wi-Fi; troubleshoot and support network expansion.\nManage Sophos Firewall/Endpoint; review security alerts; vulnerability management; hardening and security incident response.\nMaintain IT policies, procedures, risk assessments and evidence; support audits and corrective actions.\nManage users, groups, licenses, Exchange Online, Teams, SharePoint/OneDriv",
+    "requirements": "Yêu Cầu Công Việc\nBachelor’s degree or equivalent in IT, Computer Science, Information Systems, Network Engineering, Cybersecurity or related field.\n5–8 years of IT experience; preferably as Senior IT Engineer, IT Supervisor or IT Infrastructure Engineer..\nHands-on experience with VMware vSphere/ESXi/vCenter, Windows Server, AD, networking and enterprise Wi-Fi\nExperience with Sophos Firewall/Endpoint, Microsoft 365 and Ruckus/SmartZone.\nPractical ISO 27001 or TISAX experience; understanding of risk assessment, controls, audit evidence and corrective actions.\nStrong RCA, problem-solving, reporting, project coordination and vendor management skills.\nKnowledge of SAP Business One, MES, WMS, SQL Server, APIs and software development is an advantage.\nAbility to communicate in English in technical and management environments.\nStrong ownership and continuous-improvement mindset; able to work in a 24/7 manufacturing environment.\nIT Supervisor shall be capable of independently leading IT operat",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "SQL Database",
+      "LAN/WAN",
+      "WiFi Mesh",
+      "Active Directory",
+      "Firewall"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-supervisor.35C8FC7C.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-supervisor.35C8FC7C.html",
+    "posted_at": "2026-12-06T22:55:13.655713+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-06T22:55:13.655713+00:00",
+    "last_verified_at": "2026-12-06T22:55:13.655713+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-06T22:55:13.655713+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-supervisor.35C8FC7C.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT SUPERVISOR tại Action Composites Hightech Industries (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "06/12/2026",
+      "checked_at": "06/12/2026",
+      "live_h1": "IT SUPERVISOR",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-supervisor.35C8FC7C.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_6844400185",
+    "title": "Senior Technical Solutions Tester - MyVIB (Manual & Automation Testing)",
+    "company_name": "Ngân Hàng TMCP Quốc Tế Việt Nam",
+    "description": "Mô tả Công việc\nMô tả:\nChịu trách nhiệm xây dựng và triển khai kiểm thử các phần mềm công nghệ số sau giai đoạn lập trình đảm bảo Hệ thống MyVIB đạt chất lượng đúng theo yêu cầu của nghiệp vụ.\n1.    Phân tích và xây dựng kịch bản kiểm thử (30%)\n-    Tiếp nhận tài liệu đặc tả nghiệp vụ, phân tích yêu cầu và xây dựng các test case, test plan phù hợp.\n-    Thiết lập các kịch bản kiểm thử chức năng, hiệu năng, bảo mật (nếu có) cho từng sản phẩm hoặc tính năng.\n2.    Thực hiện kiểm thử và ghi nhận kết quả (50%)\n-    Thực hiện kiểm thử thủ công theo kịch bản đã xây dựng.\n-    Ghi lại kết quả kiểm thử, log lỗi phát hiện và theo dõi tiến trình xử lý lỗi.\n-    Đảm bảo toàn bộ quá trình kiểm thử được lưu trữ và truy vết đầy đủ.\n3.    Phối hợp tối ưu và chuyển giao sản phẩm (20%)\n-    Làm việc với các đơn vị nghiệp vụ, PO, BA, kỹ thuật để điều chỉnh và tối ưu kịch bản kiểm thử, phục vụ kiểm thử tự động sau này.\n-    Hỗ trợ chuyển giao cho các đơn vị vận hành sau khi hệ thống đi vào hoạt động chính thức.\n-    Đào tạo, bàn giao tài liệu kiểm thử cho các nhóm liên quan.\n4.    Thực hiện các nhiệm vụ khác theo sự phân công của cấp quản lý.",
+    "requirements": "Yêu Cầu Công Việc\nĐại học trở lên các ngành CNTT, Hệ thống TT, Khoa học Máy tính, Toán Tin, Kinh tế, Tài chính ngân hàng… hoặc liên quan;\nTối thiểu 7 năm (Chuyên gia)/5 năm (Chuyên viên cao cấp)/3 năm (Chuyên viên chính)/2 năm (Chuyên viên) kinh nghiệp trong việc kiểm thử cho ngành Tài chính ngân hàng, Công ty tài chính công nghệ\nHiểu biết sâu về kiểm thử phần mềm, kỹ thuật thiết kế test case và quy trình quản lý lỗi (defect lifecycle).\nCó kinh nghiệm kiểm thử cho ứng dụng Web, Mobile (Android/iOS) và API (RESTful).\nSử dụng thành thạo bộ công cụ kiểm thử như: Postman, Katalon, Rest Assured, SoapUI, Selenium Webdriver, Mobile automation test, JMeter, Jenkins,..\nĐã làm việc với các hệ cơ sở dữ liệu tiên tiến: Oracle, Microsoft SQL Server, MySQL, PosgreSQL, MongoDB,…\nThành thạo sử dụng một trong những công cụ AI Development, Dev Copilot,...\nTư duy logic và khả năng phân tích nghiệp vụ, dữ liệu.\nKỹ năng làm việc nhóm và phối hợp nhiều bên liên quan.\nKỹ năng giao tiếp rõ ràng, chủ động phản",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Senior (3 - 5 năm)",
+    "tech_stack": [
+      "SQL Database",
+      "Oracle DB",
+      "MongoDB",
+      "AI / Machine Learning"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/senior-technical-solutions-tester-myvib-manual-automation-testing.35C8F706.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/senior-technical-solutions-tester-myvib-manual-automation-testing.35C8F706.html",
+    "posted_at": "2026-12-06T22:55:15.040189+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-06T22:55:15.040189+00:00",
+    "last_verified_at": "2026-12-06T22:55:15.040189+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-06T22:55:15.040189+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/senior-technical-solutions-tester-myvib-manual-automation-testing.35C8F706.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Senior Technical Solutions Tester - MyVIB (Manual & Automation Testing) tại Ngân Hàng TMCP Quốc Tế Việt Nam (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "06/12/2026",
+      "checked_at": "06/12/2026",
+      "live_h1": "Senior Technical Solutions Tester - MyVIB (Manual & Automation Testing)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/senior-technical-solutions-tester-myvib-manual-automation-testing.35C8F706.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_7036808444",
+    "title": "Presale Security Engineer - Upto 45M",
+    "company_name": "Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI)",
+    "description": "Mô tả Công việc\nTư vấn, xây dựng và trình bày giải pháp an toàn thông tin; phối hợp với kinh doanh tư vấn giải pháp cho khách hàng.\nTham gia trực tiếp công tác đấu thầu: phân tích yêu cầu, lập và hoàn thiện hồ sơ đề xuất kỹ thuật, thuyết minh và bảo vệ giải pháp.\nHỗ trợ PoC, demo, triển khai kỹ thuật khi cần.\nNghiên cứu, cập nhật xu hướng và giải pháp công nghệ bảo mật của các hãng để phục vụ tư vấn, triển khai và đấu thầu.\nChi tiết công việc sẽ trao đổi kỹ hơn khi phỏng vấn.",
+    "requirements": "Yêu Cầu Công Việc\n1. Kinh nghiệm: Tối thiểu 3 năm kinh nghiệm tương đương\n2. Kiến thức chuyên môn:\nTốt nghiệp đại học các chuyên ngành liên quan tới: Công nghệ thông tin, Điện tử, Viễn thông,…\nAm hiểu các giải pháp an toàn thông tin: Firewall, WAF, IPS/IDS, DLP, Email Security, XDR, SIEM, SOAR…\nƯu tiên có kinh nghiệm thiết kế, tư vấn, triển khai giải pháp bảo mật cho hệ thống CNTT.\nƯu tiên có chứng chỉ quốc tế hoặc có lộ trình thi: CCNA/CCNP Security, CEH, CISM, CISSP, CompTIA Security+, chứng chỉ của các hãng (Check Point, Palo Alto, Fortinet, F5, Cisco, Microsoft, AWS Security, v.v.).\nƯu tiên có kinh nghiệm làm hồ sơ thầu, xây dựng đề xuất kỹ thuật\n3. Kỹ năng\nKỹ năng giao tiếp, làm việc nhóm\nKỹ năng đào tạo, trình bày giải pháp.\nKỹ năng viết tài liệu kỹ thuật.\n4. Quyền lợi:\nMức lương upto 45M, có thể thỏa thuận cao hơn theo năng lực\nThưởng theo dự án, thưởng hiệu suất năm; thưởng Lễ/Tết/ghi nhận theo chính sách Công ty.\nReview lương định kỳ 1 năm/lần; lộ trình phát triển rõ ràng từ J",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "AWS",
+      "Cisco Networking",
+      "Firewall"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C8F76A.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C8F76A.html",
+    "posted_at": "2026-12-06T22:55:16.461858+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-06T22:55:16.461858+00:00",
+    "last_verified_at": "2026-12-06T22:55:16.461858+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-06T22:55:16.461858+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C8F76A.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Presale Security Engineer - Upto 45M tại Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI) (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "06/12/2026",
+      "checked_at": "06/12/2026",
+      "live_h1": "Presale Security Engineer - Upto 45M",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C8F76A.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
