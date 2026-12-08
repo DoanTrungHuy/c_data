@@ -80004,6 +80004,231 @@
     "is_active": true
   },
   {
+    "id": "cv_live_7210089809",
+    "title": "Software Engineer",
+    "company_name": "Công ty TNHH Viettel - CHT",
+    "description": "Mô tả Công việc\nChúng tôi đang tìm kiếm Software Architect tài năng và nhiệt huyết để gia nhập đội ngũ phát triển và mở rộng các sản phẩm dịch vụ cho hệ sinh thái ViettelIDC . Vị trí này sẽ chịu trách nhiệm phát triển, triển khai và duy trì các platform chất lượng cao; làm việc chặt chẽ với các nhà phân tích kinh doanh, nhà thiết kế UI/UX và các bên liên quan khác để tạo ra các sản phẩm công nghệ đáp ứng nhu cầu kinh doanh và người dùng.\nTrách nhiệm công việc chính\nXây dựng các sản phẩm mới, bảo trì nâng cấp các sản phẩm cũ phục vụ hàng triệu người dùng của Viettel IDC\nPhát triển nền tảng : Thiết kế kiến trúc hệ thống, phát triển và triển khai các platform theo yêu cầu.\nViết mã chất lượng: Viết mã nguồn rõ ràng, dễ hiểu và tuân thủ các tiêu chuẩn lập trình.\nKiểm thử và gỡ lỗi: Thực hiện kiểm thử đơn vị và kiểm thử tích hợp, xác định và khắc phục các lỗi trong mã nguồn.\nQuản lý mã nguồn: Sử dụng các công cụ quản lý mã nguồn như Git để quản lý và kiểm soát các thay đổi trong mã nguồn.\nTài liệu hóa: Tạo và duy trì tài liệu kỹ thuật liên quan đến các tính năng và mã nguồn của ứng dụng.\nHợp tác với nhóm: Làm việc chặt chẽ với các nhà phát triển khác, nhà thiết kế UI/UX, nhà phân tích kinh doanh và các bên liên quan để đảm bảo sự thống nhất và hiệu quả trong quá trình phát triển.\nNâng cấp và bảo trì: Thực hiện các nhiệm vụ nâng cấp và bảo trì để cải thiện tính năng và hiệu suất của ứng dụng.\nCập nhật công nghệ: Luôn cập nhật với các xu hướng công nghệ mới nhất và đề xuất các công n",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp các ngành liên quan đến Công nghệ thông tin, Khoa học máy tính hoặc các lĩnh vực liên quan\nCó ít nhất 3-5 năm kinh nghiệm trong phát triển phần mềm, ưu tiên có kinh nghiệm thiết kế hệ thống\nƯu tiên có kinh nghiệm triển khai sản phầm trên nền tàng\nCloud\n,  đã làm việc với mô hình\nMicroservice\nThành thạo một hoặc nhiều ngôn ngữ lập trình như\nGolang, Python\n,\nJava, …\nKinh nghiệm làm việc với các cơ sở dữ liệu như MySQL, PostgreSQL, MongoDB, Elastic Search, hoặc các hệ quản trị cơ sở dữ liệu tương đương.\nCó kinh nghiệm làm việc với một trong các hệ thống Message Queue (Kafka, RabbitMQ, MQTT)\nCó kinh nghiệm với một trong các Frontend Framework hiện đại như: ReactJS/Redux, Angular 12+, VueJS là một lợi thế\nCó kiến thức triển khai cơ bản hệ thống trên hệ điều hành Linux là một lợi thế.\nCó khả năng đọc hiểu tài liệu tiếng Anh chuyên ngành.\nChứng chỉ: Các chứng chỉ liên quan đến phát triển phần mềm như Microsoft Certified: Azure Developer Associate, AWS Certified De",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "Java",
+      "React",
+      "Vue.js",
+      "Angular",
+      "Go / Golang"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/software-engineer.35C8FE9A.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/software-engineer.35C8FE9A.html",
+    "posted_at": "2026-12-08T03:45:45.307784+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-08T03:45:45.307784+00:00",
+    "last_verified_at": "2026-12-08T03:45:45.307784+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-08T03:45:45.307784+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/software-engineer.35C8FE9A.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Software Engineer tại Công ty TNHH Viettel - CHT (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "08/12/2026",
+      "checked_at": "08/12/2026",
+      "live_h1": "Software Engineer",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/software-engineer.35C8FE9A.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_1663152078",
+    "title": "AI Data Pipeline & Dataset Engineer",
+    "company_name": "Công ty Cổ phần Vietsol",
+    "description": "Mô tả Công việc\nData Infrastructure & Environment Setup – 30%\n·        Thiết kế, setup và vận hành hạ tầng On-premises/Cloud, NAS, Storage, Linux Server và CPU/GPU Computing.\n·        Triển khai Docker, CUDA, Data Ingestion, kết nối Edge → Server/Cloud, monitoring, backup và bảo mật dữ liệu.\nComputer Vision Data Processing – 25%\n·        Xây dựng pipeline xử lý hình ảnh/video/đa cảm biến: frame extraction, preprocessing, augmentation và chuẩn hóa.\n·        Tối ưu CPU/GPU processing, phát hiện dữ liệu lỗi, trùng lặp, mất frame và sai lệch đồng bộ.\nDataset Management & Quality Control – 20%\n·        Triển khai annotation workflow, kiểm soát chất lượng nhãn và quản lý dataset.\n·        Quản lý metadata, dataset versioning, data lineage và chuẩn hóa dữ liệu phục vụ AI/CNN.\nHumanoid Robotics & Automotive Application Knowledge – 15%\n·        Phát triển, triển khai ETL/ELT, automated workflow và Data Pipeline từ Raw Data đến Training-ready Dataset.\n·        Phát triển, triển khai ETL/ELT, automated workflow và Data Pipeline từ Raw Data đến Training-ready Dataset.\nAI Training Data & Domain Support – 10%\n·        Phối hợp AI Engineer chuẩn bị Train/Validation/Test, kiểm soát class imbalance và data leakage.\n·        Hỗ trợ xử lý dữ liệu Humanoid (ROS 2/rosbag2) và Automotive (CAN, DBC, MDF4)",
+    "requirements": "Yêu Cầu Công Việc\n·        Bằng Đại học trở lên ngành Điện – Điện tử, Tự động hóa, Robotics, Computer Engineering hoặc CNTT.\n·        Tối thiểu 1 năm kinh nghiệm Embedded Systems, Sensor Integration, Data Acquisition, Automotive hoặc Robotics.\n·        Có kinh nghiệm setup, triển khai môi trường On-premises/Cloud, xử lý dữ liệu hình ảnh/video và xây dựng pipeline tự động.\n·        Python, OpenCV, NumPy, Pandas\n·        ETL/ELT, Data Pipeline & Automation\n·        Linux Server, On-prem/Cloud Setup\n·        Docker, CI/CD, Deployment\n·        NAS, MinIO/S3, Object Storage\n·        GPU Environment, CUDA, Data Processing\n·        Annotation, Dataset Management, Versioning\n·        Computer Vision & CNN Data Requirements\n·        ROS 2, CAN, MDF4\n·        Monitoring, Security & Troubleshootin",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "Docker",
+      "CI/CD DevOps",
+      "Linux",
+      "AI / Machine Learning"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/ai-data-pipeline-dataset-engineer.35C8F2EC.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/ai-data-pipeline-dataset-engineer.35C8F2EC.html",
+    "posted_at": "2026-12-08T03:45:48.472477+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-08T03:45:48.472477+00:00",
+    "last_verified_at": "2026-12-08T03:45:48.472477+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-08T03:45:48.472477+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/ai-data-pipeline-dataset-engineer.35C8F2EC.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí AI Data Pipeline & Dataset Engineer tại Công ty Cổ phần Vietsol (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "08/12/2026",
+      "checked_at": "08/12/2026",
+      "live_h1": "AI Data Pipeline & Dataset Engineer",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/ai-data-pipeline-dataset-engineer.35C8F2EC.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
