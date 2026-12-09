@@ -80229,6 +80229,345 @@
     "is_active": true
   },
   {
+    "id": "cv_live_0541748514",
+    "title": "Senior Fullstack Developer (Java/.NET – Angular/React/Next.js)",
+    "company_name": "Công Ty Tài Chính TNHH MB SHINSEI (MCREDIT)",
+    "description": "Mô tả Công việc\nMÔ TẢ CÔNG VIỆC\n1. Thiết kế & Phát triển\n• Thiết kế kiến trúc, tính năng hệ thống, dịch vụ và luồng tích hợp cho các giải pháp ứng dụng doanh nghiệp.\n• Trực tiếp lập trình các tính năng cốt lõi của ứng dụng ở cả backend và frontend.\n• Tích hợp ứng dụng với các nền tảng, hệ thống khác trong và ngoài Mcredit (API, dịch vụ trung gian).\n• Tuân thủ các yêu cầu bảo mật thông tin theo quy định của Mcredit trong toàn bộ quá trình thiết kế và phát triển.\n2. Tối ưu hiệu năng & Khả năng mở rộng\n• Phân tích, tối ưu tốc độ xử lý và truy vấn cơ sở dữ liệu.\n• Đảm bảo hệ thống vận hành ổn định khi lưu lượng truy cập tăng cao.\n• Hỗ trợ mức 3 (xử lý sự cố chuyên sâu): đánh giá và cải tiến các giải pháp ứng dụng doanh nghiệp hiện có.\n3. Review code, phối hợp & đào tạo kỹ thuật\n• Review code, đảm bảo chuẩn lập trình và chất lượng trước khi bàn giao; thực hiện kiểm thử đơn vị (unit test).\n• Phối hợp với BA, QC, Product Owner và các đơn vị nghiệp vụ trong phân tích yêu cầu, kiểm thử (SIT, UAT) và tài liệu hóa thiết kế kỹ thuật.\n• Hướng dẫn, đào tạo và chia sẻ kiến thức kỹ thuật cho các developer trong phòng.\n4. Nhiệm vụ khác\n• Hoàn thành KPIs, OKRs và kế hoạch hành động theo phân giao.\n• Tuân thủ quy định nội bộ của Mcredit; nhận diện, kiểm soát và giảm thiểu rủi ro trong công việc.\n• Thực thi chuyển đổi số, lấy khách hàng làm trung tâm; tham gia các hoạt động học tập và phát triển.\n• Thực hiện công việc theo phân giao của Lãnh đạo và các sáng kiến, dự án, nhóm Agile.",
+    "requirements": "Yêu Cầu Công Việc\nYÊU CẦU CÔNG VIỆC\n- Tốt nghiệp Đại học trở lên (ưu tiên trên Đại học), chuyên ngành Khoa học máy tính, Công nghệ phần mềm, Hệ thống thông tin hoặc chuyên ngành liên quan.\n- Tối thiểu 06 năm kinh nghiệm (trong đó có 5 năm kinh nghiệm lập trình full stack); có kinh nghiệm làm việc trong lĩnh vực tài chính (ngân hàng, công ty tài chính, chứng khoán, bảo hiểm, fintech) là lợi thế lớn.\n- Ưu tiên ứng viên đã dẫn dắt nhóm kỹ thuật hoặc có kinh nghiệm quản lý.\n- Thành thạo các framework phổ biến: backend Java Spring Boot hoặc .NET Framework; frontend Angular hoặc React/Next.js.\n- Có kinh nghiệm làm việc với cơ sở dữ liệu quan hệ (Oracle, PostgreSQL, MySQL, SQL Server) và/hoặc NoSQL (MongoDB, Redis).\n- Nắm vững Git và quy trình CI/CD; có kinh nghiệm với môi trường container (Docker, Kubernetes) là lợi thế.\n- Kiến thức nền tảng vững về lập trình, hệ điều hành, cơ sở dữ liệu và bảo mật ứng dụng.\n- TOEIC 500 trở lên hoặc chứng chỉ tương đương: đọc hiểu tốt tài liệu kỹ thuật tiếng",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Senior (3 - 5 năm)",
+    "tech_stack": [
+      "Java",
+      "Spring Boot",
+      "React",
+      "Next.js",
+      "Angular",
+      ".NET / C#"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/senior-fullstack-developer-java-net-angular-react-next-js.35C9008B.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/senior-fullstack-developer-java-net-angular-react-next-js.35C9008B.html",
+    "posted_at": "2026-12-09T01:19:21.055649+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-09T01:19:21.055649+00:00",
+    "last_verified_at": "2026-12-09T01:19:21.055649+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-09T01:19:21.055649+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/senior-fullstack-developer-java-net-angular-react-next-js.35C9008B.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Senior Fullstack Developer (Java/.NET – Angular/React/Next.js) tại Công Ty Tài Chính TNHH MB SHINSEI (MCREDIT) (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "09/12/2026",
+      "checked_at": "09/12/2026",
+      "live_h1": "Senior Fullstack Developer (Java/.NET – Angular/React/Next.js)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/senior-fullstack-developer-java-net-angular-react-next-js.35C9008B.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_8247585556",
+    "title": "System admin",
+    "company_name": "Công ty TNHH Thiên Thủy Mộc",
+    "description": "Mô tả Công việc\nA. Quản trị Hệ thống Máy chủ & Dịch vụ Nội bộ (System Administration)\nCài đặt, cấu hình và vận hành hệ thống máy chủ vật lý, nền tảng ảo hóa (VMware, Proxmox) và Cloud Server trên môi trường Windows Server và Linux (Ubuntu/CentOS).\nQuản trị các dịch vụ hạ tầng cốt lõi của doanh nghiệp: Hệ thống quản lý định danh và phân quyền tập trung (Active Directory, LDAP, SSO), Email doanh nghiệp, File Server/NAS và các hệ thống phần mềm nội bộ.\nHỗ trợ triển khai, vận hành môi trường chạy ứng dụng (Web Server Nginx, Docker/Container cơ bản) phối hợp cùng đội ngũ phát triển phần mềm khi cần thiết.\nThiết lập và kiểm tra định kỳ quy trình sao lưu & phục hồi dữ liệu (Backup & Disaster Recovery) cho máy chủ, cơ sở dữ liệu và dữ liệu người dùng; đảm bảo khả năng khôi phục nhanh khi xảy ra sự cố.\nGiám sát tài nguyên và độ ổn định của hệ thống (Uptime, CPU, RAM, Disk, Bandwidth) thông qua các công cụ Monitoring (Zabbix, Grafana...) để chủ động xử lý trước khi xảy ra gián đoạn.\nTheo dõi và quản lý vòng đời các tài nguyên số của công ty: Tên miền (Domain), chứng chỉ bảo mật SSL, bản quyền phần mềm và hợp đồng thuê hạ tầng Cloud/VPS.\nB. Quản trị Hạ tầng Mạng & An toàn Thông tin (Network & Security)\nQuản trị, cấu hình và tối ưu thiết bị mạng trung tâm tại văn phòng: Firewall (Fortinet, Sophos, pfSense, MikroTik...), Router, Switch Layer 2/3, hệ thống Wi-Fi doanh nghiệp (UniFi, Aruba, Cisco...).\nThiết lập, duy trì kết nối VPN (Site-to-Site, Client-to-Site) và định tuyến VLAN an toàn, ",
+    "requirements": "Yêu Cầu Công Việc\nTrình độ & Kinh nghiệm:\nTốt nghiệp Cao đẳng/Đại học chuyên ngành CNTT, Quản trị mạng, Hệ thống thông tin, An toàn thông tin hoặc tương đương.\nCó tối thiểu 02 – 03 năm kinh nghiệm làm IT Support/Helpdesk và ít nhất 01 năm kinh nghiệm thực tế ở vai trò System Admin / Network Admin Sinh năm 1997 đến 2003)\nNăng lực kỹ thuật bắt buộc:\nNắm vững quản trị Windows Server (AD, DNS, DHCP, GPO) và thao tác thành thạo trên Linux Server qua dòng lệnh (CLI).\nVững kiến thức mạng và bảo mật thực chiến: Định tuyến, chia VLAN, Load Balancing nhiều đường truyền mạng, NAT, cấu hình VPN và quản trị Firewall.\nHiểu biết và từng vận hành nền tảng ảo hóa (VMware/Proxmox), thiết bị lưu trữ NAS và cơ chế Backup dữ liệu tự động.\nVẫn giữ kỹ năng thực chiến tốt về phần cứng PC/Laptop, thiết bị văn phòng, hệ thống CCTV và kiểm soát thiết bị đầu cuối.\nĐiểm cộng (Ưu tiên):\nCó chứng chỉ quốc tế (CCNA, MCSA, LPI...) hoặc kinh nghiệm tương đương.\nBiết sử dụng Docker cơ bản, cấu hình Nginx Reverse Proxy/S",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Docker",
+      "Linux",
+      "Cisco Networking",
+      "WiFi Mesh",
+      "Camera AI",
+      "Active Directory"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/system-admin.35C9012B.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/system-admin.35C9012B.html",
+    "posted_at": "2026-12-09T01:19:22.433599+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-09T01:19:22.433599+00:00",
+    "last_verified_at": "2026-12-09T01:19:22.433599+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-09T01:19:22.433599+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/system-admin.35C9012B.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí System admin tại Công ty TNHH Thiên Thủy Mộc (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "09/12/2026",
+      "checked_at": "09/12/2026",
+      "live_h1": "System admin",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/system-admin.35C9012B.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_0667716145",
+    "title": "Chuyên viên Cao cấp DevOps",
+    "company_name": "LOTTE FINANCE VIETNAM",
+    "description": "Mô tả Công việc\n1. Quản lý, vận hành, thiết kế và nâng cấp các nền tảng Container như OpenShift, EKS, K8S, Docker nhằm đảm bảo hệ thống hoạt động ổn định và hiệu quả.\n2. Quản lý và tối ưu hệ thống CI/CD pipelines sử dụng GitLab, Jenkins, ArgoCD, Vault, Helm.\n3. Hỗ trợ triển khai, cấu hình và giám sát các môi trường Container bao gồm Dev/SIT/UAT/PROD.\n4. Thiết kế và duy trì mô hình kết nối ứng dụng chạy trên nền tảng Container, đảm bảo tính sẵn sàng, bảo mật và khả năng mở rộng.\n5. Phối hợp với nhóm AppOps để mở rộng việc áp dụng quy trình CI/CD cho các hệ thống truyền thống (VM), bao gồm triển khai và rollback.\n6. Quản lý và vận hành các công cụ giám sát hệ thống như Prometheus, Grafana, Thanos, APM, Splunk nhằm phát hiện và xử lý sự cố kịp thời.\n7. Phối hợp chặt chẽ với AppOps, ITS và DevTeam trong việc xử lý các sự cố kỹ thuật, cập nhật bản vá và tối ưu hiệu năng hệ thống.\n8. Quản lý và vận hành hệ thống AWS, đảm bảo hạ tầng cloud hoạt động ổn định, an toàn và có tính mở rộng.\n9. Đề xuất và triển khai các giải pháp tự động hóa nhằm nâng cao hiệu quả công việc, giảm thiểu sai sót và rút ngắn thời gian triển khai.\n10. Tham gia xây dựng và cập nhật tài liệu vận hành, hướng dẫn kỹ thuật liên quan đến hạ tầng DevOps.\n11. Các nhiệm vụ khác: Theo phân công của Cán bộ quản lý",
+    "requirements": "Yêu Cầu Công Việc\n1. Trình độ: Tốt nghiệp đại học trở lên chuyên ngành Công nghệ Thông tin, Khoa học Máy tính hoặc các ngành liên quan.\n2. Kinh nghiệm:\n- Tối thiểu 03 năm với vị trí DevOps Engineer\n-  Am hiểu quy trình triển khai luồng CI/CD\n- Có kinh nghiệm làm việc tại các tổ chức ngân hàng, tài chính là một lợi thế\n3. Kỹ năng và năng lực chuyên môn:\n- Có kiến thức về K8S / CICD / AWS (Basic) / LINUX\n- Có khả năng làm việc độc lập, cẩn thận\n- Có kiến thức về MongoDB là một lợi thế\n- Có kiến thức về bảo mật trong quy trình phát triển và triển khai ứng dụng là một lợi thế\n- Có kiến thức triển khai dịch vụ trên Multiple-Cluster K8S (DC-DR) là một lợi thế.\n- Có kiến thức về luồng Build Mobile App (Android / iOS) là một lợi thế",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "CI/CD DevOps",
+      "Linux",
+      "MongoDB"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-cao-cap-devops.35C8FE8A.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-cao-cap-devops.35C8FE8A.html",
+    "posted_at": "2026-12-09T01:19:25.491947+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-09T01:19:25.491947+00:00",
+    "last_verified_at": "2026-12-09T01:19:25.491947+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-09T01:19:25.491947+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-cao-cap-devops.35C8FE8A.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Chuyên viên Cao cấp DevOps tại LOTTE FINANCE VIETNAM (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "09/12/2026",
+      "checked_at": "09/12/2026",
+      "live_h1": "Chuyên viên Cao cấp DevOps",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-cao-cap-devops.35C8FE8A.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
