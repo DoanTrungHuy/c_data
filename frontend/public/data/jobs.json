@@ -81450,6 +81450,114 @@
     "is_active": true
   },
   {
+    "id": "cv_live_6782785308",
+    "title": "Logistics Data Analyst",
+    "company_name": "Công Ty TNHH CJ Foods Việt Nam",
+    "description": "Mô tả Công việc\nA. Logistics Data Management & Analysis\n- Collect, consolidate, validate and maintain logistics data from internal systems and external service providers.\n- Analyze logistics costs by shipment, transportation mode, supplier, route, warehouse and product category.\n- Monitor ocean freight, inland transportation, port charges, warehousing, demurrage and detention costs.\n- Analyze shipment lead times, container utilization, transportation efficiency and delivery performance.\n- Identify cost variances, inefficiencies and opportunities for logistics cost reduction.\nB. Reporting & Performance Monitoring\n- Develop and maintain logistics dashboards using Excel, Power BI or other analytical tools.\n- Prepare periodic logistics performance reports and management presentations.\n- Monitor logistics cost per MT / CBM / container, freight cost variance against budget, on-time delivery, shipment lead time, container utilization, and demurrage/detention costs.\n- Highlight performance gaps, investigate root causes and recommend corrective actions.\nC. Cost Optimization & Process Improvement\n- Support logistics budgeting and forecasting activities.\n- Conduct logistics cost benchmarking and trend analysis.\n- Evaluate transportation routes, shipping options and warehouse performance.\n- Identify opportunities for process automation and reporting digitalization.\n- Work with Procurement, Planning, Finance and Warehouse teams to improve logistics efficiency.",
+    "requirements": "Yêu Cầu Công Việc\n- Bachelor's degree in Logistics, Supply Chain Management, Business Analytics, Finance or a related field.\n- 2 -> 5 years of experience in logistics analysis, supply chain operations or data analytics.\n- Advanced Excel skills; Power BI knowledge is preferred.\n- Strong analytical, numerical and problem-solving capabilities.\n- Experience working with large datasets and developing management dashboards.\n- Understanding of import logistics and international transportation is an advantage.\n- Good communication skills and English proficiency.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Power BI / Tableau"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/logistics-data-analyst.35C90890.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/logistics-data-analyst.35C90890.html",
+    "posted_at": "2026-12-14T10:22:18.603226+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-14T10:22:18.603226+00:00",
+    "last_verified_at": "2026-12-14T10:22:18.603226+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-14T10:22:18.603226+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/logistics-data-analyst.35C90890.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Logistics Data Analyst tại Công Ty TNHH CJ Foods Việt Nam (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "14/12/2026",
+      "checked_at": "14/12/2026",
+      "live_h1": "Logistics Data Analyst",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/logistics-data-analyst.35C90890.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
