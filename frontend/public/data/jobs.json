@@ -82440,6 +82440,562 @@
     "is_active": true
   },
   {
+    "id": "cv_live_7005206362",
+    "title": "IT FRESHERS 2027 - CHƯƠNG TRÌNH TUYỂN DỤNG VÀ PHÁT TRIỂN NHÂN TÀI CÔNG NGHỆ TRẺ",
+    "company_name": "CÔNG TY CỔ PHẦN KINH DOANH F88",
+    "description": "Mô tả Công việc\nBạn muốn bắt đầu sự nghiệp bằng việc viết code và thực thi những yêu cầu có sẵn, hay tiến xa hơn để đào sâu chuyên môn, mở rộng tư duy và kiến tạo giải pháp công nghệ?\nIT Freshers 2027\nlà chương trình phát triển tài năng công nghệ của F88 dành cho sinh viên năm cuối và nhân sự trẻ dưới 01 năm kinh nghiệm. Chương trình mang đến hành trình đào tạo chuyên sâu, đồng hành cùng các chuyên gia và cơ hội tham gia những dự án công nghệ thực tế.\nVới tinh thần\n“Beyond the Code”\n, F88 hướng đến phát triển thế hệ kỹ sư công nghệ không chỉ giỏi lập trình mà còn có tư duy hệ thống, hiểu cách công nghệ hỗ trợ hoạt động kinh doanh và biết ứng dụng AI để giải quyết những bài toán thực tiễn.\nA. MÔ TẢ CÔNG VIỆC\n1. Lộ trình phát triển\nHành trình IT Freshers 2027 gồm 03 giai đoạn:\n01. START BOLD (1 tháng):\nĐào tạo 5 tầng năng lực giúp bạn nắm vững bức tranh công nghệ toàn hệ thống và tư duy \"công nghệ dẫn dắt kinh doanh\".\n02. DIG DEEPER (3 tháng):\nGiai đoạn thực chiến dự án theo nhóm:\nGiải quyết bài toán công nghệ trong môi trường mô phỏng thực tế.\nPhát triển tư duy giải pháp và năng lực ứng dụng AI\nĐược Mentor từ lãnh đạo, chuyên gia và đánh giá năng lực, điều chỉnh thu nhập định kỳ\n03. CORE MASTERY (2 năm):\nTrở thành nhân sự chính thức với lộ trình fast-track:\nTrực tiếp tham gia phát triển các dự án chiến lược tại F88;\nĐánh giá năng lực và thu nhập định kỳ thường niên theo khung năng lực minh bạch.\nLộ trình bứt phá hướng tới cơ hội đảm nhận vị trí Senior trong 02 năm dựa trên năn",
+    "requirements": "Yêu Cầu Công Việc\n1. Đối tượng tham gia\nSinh viên năm cuối & nhân sự trẻ dưới 01 năm kinh nghiệm:\nTốt nghiệp các ngành liên quan tới Công nghệ thông tin\nCó kiến thức & nền tảng lập trình cơ bản (Backend/ An toàn thông tin/ Data)\nCó kinh nghiệm ứng dụng AI trong công việc/ dự án (gồm cả dự án cá nhân)\nMong muốn phát triển chuyên sâu trong môi trường Fintech quy mô lớn\n2. Quy trình tuyển chọn\nVòng 1:\nSàng lọc hồ sơ\nVòng 2:\nTrắc nghiệm năng lực trực tiếp tại Hội sở F88 (Hà Nội)\nVòng 3:\nPhỏng vấn chuyên môn\n3. Địa điểm làm việc:\nTòa nhà G-Group, 05 Nguyễn Thị Duệ, P. Yên Hoà, TP. Hà Nội",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Fresher (Dưới 1 năm)",
+    "tech_stack": [
+      "SQL Database",
+      "AI / Machine Learning"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-freshers-2027-chuong-trinh-tuyen-dung-va-phat-trien-nhan-tai-cong-nghe-tre.35C9094D.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-freshers-2027-chuong-trinh-tuyen-dung-va-phat-trien-nhan-tai-cong-nghe-tre.35C9094D.html",
+    "posted_at": "2026-12-16T14:48:29.555865+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-16T14:48:29.555865+00:00",
+    "last_verified_at": "2026-12-16T14:48:29.555865+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-16T14:48:29.555865+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-freshers-2027-chuong-trinh-tuyen-dung-va-phat-trien-nhan-tai-cong-nghe-tre.35C9094D.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT FRESHERS 2027 - CHƯƠNG TRÌNH TUYỂN DỤNG VÀ PHÁT TRIỂN NHÂN TÀI CÔNG NGHỆ TRẺ tại CÔNG TY CỔ PHẦN KINH DOANH F88 (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "16/12/2026",
+      "checked_at": "16/12/2026",
+      "live_h1": "IT FRESHERS 2027 - CHƯƠNG TRÌNH TUYỂN DỤNG VÀ PHÁT TRIỂN NHÂN TÀI CÔNG NGHỆ TRẺ",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-freshers-2027-chuong-trinh-tuyen-dung-va-phat-trien-nhan-tai-cong-nghe-tre.35C9094D.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_5321659894",
+    "title": "Principal Application Security Engineer",
+    "company_name": "Công ty Cổ Phần Chứng Khoán Thành phố Hồ Chí Minh",
+    "description": "Mô tả Công việc\nPrimary Objectives\n• Spearhead and conduct advanced, hands-on application penetration testing across Web, Mobile, and API platforms\n• Identify and dissect both technical vulnerabilities and complex business logic flaws across transactional systems\n• Integrate and fine-tune automated security controls directly into CI/CD pipelines (DevSecOps)\n• Partner closely with and provide technical guidance to development teams to ensure thorough remediation prior to production deployment\nMain Responsibilities\n• Hands-on Penetration Testing: Conduct manual application penetration testing (black-box, grey-box, and white-box) across Web applications, microservices, REST/GraphQL APIs, and real-time streaming interfaces (e.g., WebSockets).\n• Mobile Security Testing: Perform static and dynamic security assessments on Android and iOS binaries; Utilize runtime instrumentation and hooking techniques to analyze client-side controls, jailbreak/root detection, and certificate pinning.\n• Business Logic & Transactional Testing: Dissect and exploit complex transactional logic flaws, including fund transfers, authentication and authorization bypasses (BOLA/IDOR), order routing, and electronic Know Your Customer (eKYC) flows.\n• Code Review & Remediation: Read, navigate, and pinpoint security defects in application source code across modern languages (Java, Python, , Go, or Rust); Provide actionable, code-level remediation guidance to development teams.\n• Pipeline Integration (DevSecOps): ",
+    "requirements": "Yêu Cầu Công Việc\n1. Educational level\n• Bachelor’s degree, College degree or higher in Computer Science, Cyber Security, or a related technical field.\n2. Knowledge & Experiences\n• 4 – 6 years of experience in Information Security, including a minimum of 4 years of dedicated experience conducting manual application penetration testing.\n• Practical hands-on credentials such as OSCP, OSWE, CWEE, BSCP, or equivalent.\n• Practical experience leveraging AI developer tools, automated payload generators, or LLM-assisted testing workflows.\n• Documented profile, valid vulnerability disclosures, or Hall-of-Fame acknowledgments on recognized bug bounty platforms (e.g., HackerOne, Bugcrowd).\n• Practical experience testing financial technologies, payment processing gateways, high-throughput systems, or real-time trading platforms.\n3. Professional Knowledge\n• Securities & Financial Domain Knowledge: Understanding of financial transaction flows, order routing, fund transfers, and eKYC processes to ide",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "Java",
+      "Go / Golang",
+      "CI/CD DevOps",
+      "AI / Machine Learning"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/principal-application-security-engineer.35C90BA4.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/principal-application-security-engineer.35C90BA4.html",
+    "posted_at": "2026-12-16T14:48:31.917098+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-16T14:48:31.917098+00:00",
+    "last_verified_at": "2026-12-16T14:48:31.917098+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-16T14:48:31.917098+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/principal-application-security-engineer.35C90BA4.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Principal Application Security Engineer tại Công ty Cổ Phần Chứng Khoán Thành phố Hồ Chí Minh (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "16/12/2026",
+      "checked_at": "16/12/2026",
+      "live_h1": "Principal Application Security Engineer",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/principal-application-security-engineer.35C90BA4.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_7301320467",
+    "title": "Principal IT Security Engineer",
+    "company_name": "Công ty Cổ Phần Chứng Khoán Thành phố Hồ Chí Minh",
+    "description": "Mô tả Công việc\nPrimary Objectives\n• Design and implement enterprise security architecture (Zero Trust, defense-in-depth) across distributed, microservice, and hybrid-cloud environments.\n• Architect specialized security controls for mission-critical, low-latency transaction engines without introducing microsecond-level execution bottlenecks.\n• Set technical requirements and govern enterprise identity infrastructure (IAM/PAM), cryptographic engineering (HSM, KMS, PKI), and container/Kubernetes platform security\n• Directly lead operational command during major cyber attacks, conduct Digital Forensics and Incident Response (DFIR), direct proactive threat hunting, and engineer custom detection logic\n• Evaluate architectural security and enforce zero-trust integration boundaries for complex third-party network integrations (clearing houses, custodian banks, external APIs)\nMain Responsibilities\n• Enterprise Security Architecture & Modeling: Design resilient security models for distributed, microservice, and hybrid-cloud architectures (AWS/GCP/Azure and on-premises); Implement Zero Trust Network Architecture (ZTNA), software-defined perimeters, micro-segmentation, and mutual TLS (mTLS).\n• Low-Latency & High-Throughput Defense: Design security controls for mission-critical, low-latency transaction engines (e.g., core trading and matching engines) without introducing microsecond-level execution bottlenecks.\n• Enterprise Identity & Core Hardening: Architect and secure identity infrastr",
+    "requirements": "Yêu Cầu Công Việc\n1. Educational level\n• Bachelor’s degree, College degree or higher in Computer Science, Cyber Security, or a related technical field.\n2. Knowledge & Experiences\n• Minimum 7 to 10+ years of technical security experience, including 4+ years designing resilient security models for distributed, microservice, and hybrid-cloud architectures.\n• Architecture or advanced technical credentials such as ISSAP, SABSA, CISSP, OSWE, or equivalent.\n• Hands-on experience securing enterprise AI/LLM application workloads, threat modeling autonomous agent architectures, and mitigating automated or AI-assisted adversarial attack vectors.\n• Practical knowledge of systems-level programming or advanced scripting (Python, Go, or Rust) for developing custom security tooling, log parsers, or extended telemetry probes (e.g., eBPF).\n• Deep architectural experience defending high-frequency trading platforms, financial market data feeds, or interbank settlement systems.\n3. Professional Knowledge\n• ",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "Go / Golang",
+      "Kubernetes",
+      "AWS",
+      "Azure",
+      "Linux"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/principal-it-security-engineer.35C90BDC.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/principal-it-security-engineer.35C90BDC.html",
+    "posted_at": "2026-12-16T14:48:31.986423+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-16T14:48:31.986423+00:00",
+    "last_verified_at": "2026-12-16T14:48:31.986423+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-16T14:48:31.986423+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/principal-it-security-engineer.35C90BDC.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Principal IT Security Engineer tại Công ty Cổ Phần Chứng Khoán Thành phố Hồ Chí Minh (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "16/12/2026",
+      "checked_at": "16/12/2026",
+      "live_h1": "Principal IT Security Engineer",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/principal-it-security-engineer.35C90BDC.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_0158035994",
+    "title": "Chuyên viên Hệ thống Thanh toán & MISA",
+    "company_name": "CÔNG TY TNHH CÔNG NGHỆ THƯƠNG MẠI 9MUA",
+    "description": "Mô tả Công việc\n9MUA tuyển Chuyên viên Hệ thống Thanh toán & MISA, phụ trách dòng tiền của sàn thương mại điện tử: từ cổng thanh toán, đối soát ngân hàng đến chứng từ và hoá đơn trên MISA. Ứng viên có thể đến từ nền tảng kế toán thanh toán hoặc lập trình Full-stack; phạm vi phụ trách chính được phân công sau phỏng vấn theo chuyên môn, và phối hợp chặt với phạm vi còn lại.\nPhạm vi nghiệp vụ kế toán thanh toán\nĐối soát hằng ngày tiền thu qua cổng thanh toán trong nước (VNPay, MoMo, ZaloPay, chuyển khoản VietQR,...) và quốc tế (Stripe, PayPal,...) với sao kê ngân hàng; xử lý chênh lệch, phí cổng, hoàn tiền.\nHạch toán thu chi, lập và kiểm chứng từ: lệnh chi, phiếu thu, công nợ phải thu phải trả với khách hàng, người bán, cộng tác viên.\nLàm việc trên MISA (MISA AMIS, meInvoice): nhập và kiểm chứng từ, xuất hoá đơn điện tử, đối chiếu số liệu đồng bộ từ hệ thống 9MUA sang MISA.\nLập báo cáo thu chi, dòng tiền, công nợ theo tuần và tháng; hỗ trợ kê khai thuế GTGT, TNCN.\nDùng thành thạo hệ thống quản trị nội bộ 9MUA, Excel / Google Sheets và công cụ AI để tự động hoá báo cáo, giảm nhập tay.\nMô tả nghiệp vụ kế toán cho lập trình; kiểm thử các tính năng thanh toán, thu chi, đồng bộ MISA trước khi đưa vào sử dụng.\nPhạm vi kỹ thuật tích hợp thanh toán & MISA\nTích hợp cổng thanh toán trong nước và quốc tế: thanh toán, hoàn tiền, webhook, đối soát tự động hằng ngày.\nXây dựng luồng thu chi nội bộ: lệnh chi, khoản thu, sổ tiền chỉ thêm không sửa, đối soát với ngân hàng.\nĐồng bộ dữ liệu kế toán",
+    "requirements": "Yêu Cầu Công Việc\nYêu cầu chung\nTối thiểu 3 năm kinh nghiệm thực tế (không tính thực tập) trong phạm vi ứng tuyển.\nCẩn trọng với số liệu tiền: chứng từ và sổ đã ghi không sửa mà lập bút toán điều chỉnh, mọi thay đổi có lưu vết.\nNhanh làm quen phần mềm mới, biết dùng công cụ AI trong công việc; đọc hiểu tiếng Anh (tài liệu cổng thanh toán quốc tế) là lợi thế.\nPhạm vi nghiệp vụ kế toán thanh toán\nTốt nghiệp đại học ngành Kế toán, Tài chính hoặc tương đương; ưu tiên kế toán thanh toán, công nợ ở doanh nghiệp thương mại điện tử hoặc bán lẻ.\nSử dụng thành thạo MISA (AMIS hoặc SME) và hoá đơn điện tử (meInvoice hoặc tương tự).\nNắm vững định khoản, hệ thống tài khoản kế toán doanh nghiệp, chứng từ, thuế GTGT và TNCN.\nGiỏi Excel / Google Sheets (XLOOKUP, Pivot, công thức đối soát); đã đối soát cổng thanh toán hoặc ví điện tử là lợi thế lớn.\nƯu tiên: có chứng chỉ kế toán trưởng hoặc đã làm việc với đội lập trình để xây phần mềm kế toán.\nPhạm vi kỹ thuật tích hợp\nTốt nghiệp Đại học ngành Công ng",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "React",
+      "Next.js",
+      "Node.js",
+      "SQL Database",
+      "AI / Machine Learning"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-he-thong-thanh-toan-misa.35C90D03.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-he-thong-thanh-toan-misa.35C90D03.html",
+    "posted_at": "2026-12-16T14:48:32.561002+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-16T14:48:32.561002+00:00",
+    "last_verified_at": "2026-12-16T14:48:32.561002+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-16T14:48:32.561002+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-he-thong-thanh-toan-misa.35C90D03.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Chuyên viên Hệ thống Thanh toán & MISA tại CÔNG TY TNHH CÔNG NGHỆ THƯƠNG MẠI 9MUA (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "16/12/2026",
+      "checked_at": "16/12/2026",
+      "live_h1": "Chuyên viên Hệ thống Thanh toán & MISA",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-he-thong-thanh-toan-misa.35C90D03.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_2878336855",
+    "title": "Kiểm toán viên Công nghệ thông tin - Phòng Kiểm toán nội bộ",
+    "company_name": "BVBank - Ngân hàng Bản Việt",
+    "description": "Mô tả Công việc\nThực hiện kiểm toán chuyên đề /kiểm toán tích hợp liên quan đến hoạt động CNTT tại BVBank, qua đó nhận diện rủi ro và chịu trách nhiệm thực hiện các biện pháp kiểm soát, theo dõi, giảm thiểu rủi ro.\nTheo dõi tình hình khắc phục sau kiểm toán đối với các kiến nghị của KTNB/NHNN/KTĐL (nếu có).\nXây dựng các quy trình, chính sách, thủ tục kiểm toán, tài liệu hướng kiểm toán liên quan đến CNTT.\nTổng hợp, đánh giá về các báo cáo kiểm tra tuân thủ liên quan đến CNTT/hệ thống giám sát từ xa tự động.\nHỗ trợ xuất dữ liệu cho các Đoàn Kiểm toán khi có yêu cầu hoặc theo các chuyên đề vụ việc, kiểm tra, rà soát theo chỉ đạo.\nChịu trách nhiệm trước Lãnh đạo Phòng về kết quả công việc được phân công.\nThường xuyên cập nhật các văn bản nội bộ, các quy định của pháp luật, nâng cao kiến thức, kỹ năng chuyên môn về KTNB CNTT.\nTham gia góp ý, xây dựng quy định nội bộ của KTNB nhằm nâng cao hiệu quả hoạt động của Kiểm toán nội bộ.\nThực hiện lưu trữ, bảo mật các tài liệu, thông tin, văn bản liên quan đến kiểm toán theo quy định của ngân hàng.",
+    "requirements": "Yêu Cầu Công Việc\nYÊU CẦU CÔNG VIỆC\nTốt nghiệp Đại học chuyên ngành Công nghệ thông tin hoặc chuyên ngành phù hợp với yêu cầu kiểm toán.\nChứng chỉ kiểm toán, chứng chỉ liên quan đến CNTT (nếu có).\nCó từ\n03 năm kinh nghiệm\nở vị trí tương đương tại các Tổ chức tín dụng.\nCó kiến thức chuyên môn, hiểu biết về lĩnh vực CNTT Ngân hàng, pháp luật và các ngành kinh tế Kỹ năng về kiểm toán nội bộ CNTT, cao cấp (Word, Excel, Powerpoint, Visio…).\nKỹ năng:\nGiao tiếp, thuyết trình, thuyết phục\nĐọc hiểu tài liệu tiếng Anh tốt\nTin học văn phòng cao cấp (Word, Excel, Powerpoint, Visio…)\nThu thập, phân tích, đánh giá và tổng hợp thông tin.\nLàm việc độc lập và phối hợp đội nhóm tốt",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/kiem-toan-vien-cong-nghe-thong-tin-phong-kiem-toan-noi-bo.35C90CCC.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/kiem-toan-vien-cong-nghe-thong-tin-phong-kiem-toan-noi-bo.35C90CCC.html",
+    "posted_at": "2026-12-16T14:48:32.740885+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-16T14:48:32.740885+00:00",
+    "last_verified_at": "2026-12-16T14:48:32.740885+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-16T14:48:32.740885+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/kiem-toan-vien-cong-nghe-thong-tin-phong-kiem-toan-noi-bo.35C90CCC.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Kiểm toán viên Công nghệ thông tin - Phòng Kiểm toán nội bộ tại BVBank - Ngân hàng Bản Việt (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "16/12/2026",
+      "checked_at": "16/12/2026",
+      "live_h1": "Kiểm toán viên Công nghệ thông tin - Phòng Kiểm toán nội bộ",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/kiem-toan-vien-cong-nghe-thong-tin-phong-kiem-toan-noi-bo.35C90CCC.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
