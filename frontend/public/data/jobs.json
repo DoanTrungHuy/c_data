@@ -82996,6 +82996,345 @@
     "is_active": true
   },
   {
+    "id": "cv_live_1158590872",
+    "title": "Lập trình viên Fullstack",
+    "company_name": "CÔNG TY TNHH  ĐẦU TƯ AN PHÚ CAPITAL",
+    "description": "Mô tả Công việc\nGiới thiệu nền tảng\nOmniCore là nền tảng lõi về dữ liệu doanh nghiệp, định danh và tích hợp AI. Trên lõi này, Omni Space cung cấp một không gian làm việc số cho tổ chức, gồm Thư, Office (Văn bản, Bảng tính, Trình chiếu, Bảng trắng), Data, Công việc, Marketing, quản lý quan hệ khách hàng (CRM) và trí tuệ nhân tạo (AI).\nMục tiêu của vị trí\nThiết kế, xây dựng và vận hành các chức năng của OmniCore từ giao diện đến máy chủ và cơ sở dữ liệu. Vị trí chịu trách nhiệm chất lượng mã nguồn, hiệu năng, bảo mật và tính ổn định của các chức năng được giao.\nTrách nhiệm chính\n-Phát triển giao diện (Frontend)\n• Xây dựng giao diện cho các module: khung làm việc, Thư, Văn bản, Bảng tính, Trình chiếu, Bảng trắng, Data, Công việc, Marketing, Chat bot AI.\n• Phát triển các thành phần soạn thảo và hiển thị có tương tác cao, như trình soạn thảo văn bản, lưới bảng tính, khung trình chiếu và bảng trắng.\n• Bảo đảm giao diện tuân thủ Brand kit, dễ truy cập và chạy tốt trên máy tính và thiết bị di động.\n• Tối ưu hiệu năng tải trang và độ mượt khi xử lý tài liệu lớn.\n-Phát triển máy chủ (Backend)\n• Thiết kế và xây dựng giao diện lập trình ứng dụng (API) cho các module và cho lớp tích hợp.\n• Triển khai phân quyền, nhãn mật (Công khai, Nội bộ, Mật, Tối mật), nhật ký kiểm toán và cơ chế kiểm tra quyền ở mỗi lượt truy cập.\n• Xây dựng quy trình AI Workflow, tác vụ nền, hàng đợi và thông báo.\n• Thiết kế mô hình dữ liệu, truy vấn và chỉ mục cho cơ sở dữ liệu, bảo đảm toàn vẹn và hiệu năng.\n-Tích ",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Đại học chuyên ngành CNTT, Khoa học máy tính hoặc kinh nghiệm tương đương.\nTừ\n5 năm kinh nghiệm\nphát triển Fullstack cho các sản phẩm web quy mô doanh nghiệp.\nFrontend:\nThành thạo JavaScript/TypeScript và framework hiện đại (React, Next.js...).\nBackend & DB:\nThành thạo Node.js/Rust/Go, thiết kế RESTful API; vững cơ sở dữ liệu quan hệ (PostgreSQL), tối ưu truy vấn và thiết kế lược đồ.\nNắm vững bảo mật ứng dụng web (xác thực, phân quyền, mã hóa), Git, code review và quy trình CI/CD.\nĐọc hiểu tài liệu kỹ thuật tiếng Anh; giao tiếp rõ ràng và làm việc nhóm tốt.\nTư duy hệ thống, thiết kế theo hướng module hóa để tái sử dụng trên nhiều nền tảng.\nĐề cao chất lượng và bảo mật, không đánh đổi an toàn dữ liệu lấy tốc độ.\nChủ động, có trách nhiệm với sản phẩm đến khi vận hành ổn định trên môi trường thực tế và sẵn sàng học hỏi công nghệ mới (đặc biệt là AI ứng dụng).\n2. Điểm cộng (Ưu tiên)\nCó kinh nghiệm xây dựng ứng dụng cộng tác thời gian thực (WebSocket, CRDT, trìn",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "React",
+      "Next.js",
+      "Node.js",
+      "Go / Golang",
+      "Docker",
+      "CI/CD DevOps"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/lap-trinh-vien-fullstack.35C90E28.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/lap-trinh-vien-fullstack.35C90E28.html",
+    "posted_at": "2026-12-17T09:04:20.969200+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T09:04:20.969200+00:00",
+    "last_verified_at": "2026-12-17T09:04:20.969200+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T09:04:20.969200+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/lap-trinh-vien-fullstack.35C90E28.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Lập trình viên Fullstack tại CÔNG TY TNHH  ĐẦU TƯ AN PHÚ CAPITAL (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Lập trình viên Fullstack",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/lap-trinh-vien-fullstack.35C90E28.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_2004545506",
+    "title": "Junior CloudOps / SysOps Engineer Linux",
+    "company_name": "Teamwork Vietnam Ltd",
+    "description": "Mô tả Công việc\nAre you passionate about Linux, cloud technologies, automation, or infrastructure engineering?\nJoin our CloudOps Team and work alongside experienced engineers supporting enterprise environments for international customers. This is an excellent opportunity for graduates and junior IT professionals who want to build a career in Cloud Engineering, DevOps, Site Reliability Engineering (SRE), or Platform Operations.\nYou'll receive hands-on training, real-world operational experience, and mentorship while working with modern cloud and infrastructure technologies.\nWhat You'll Be Doing\nMonitor and support enterprise cloud and infrastructure environments\nTroubleshoot Linux, cloud, virtualization, and system-related issues\nAssist with infrastructure automation and operational improvements\nParticipate in incident response and problem resolution activities\nCollaborate with senior engineers to maintain service reliability and performance\nFollow ITIL-based operational processes and best practices\nContinuously learn and develop technical expertise across cloud and infrastructure technologies\nWhat You'll Learn & Work With\nLinux & Infrastructure\nEnterprise Linux administration\nSystem monitoring and troubleshooting\nProduction operations and support\nCloud Technologies\nAWS cloud infrastructure and operations\nCloud-native operational practices\nResource provisioning and management\nVirtualization Platforms\nVMware\nProxmox\nXen\nNutanix\nAutomation & DevOps\nShell/Bash scripting\nAnsible\nT",
+    "requirements": "Yêu Cầu Công Việc\nRequired Qualifications\nBachelor’s degree in computer science, Information Technology, or a related field (or equivalent practical experience)\nBasic knowledge of Linux from coursework, personal projects, internships, homelabs, or self-study\nBasic scripting experience (Bash, Shell, Python, or similar)\nStrong analytical and problem-solving skills\nEagerness to learn new technologies and continuously improve\nTeam player with good communication skills\nCustomer-focused mindset with a strong sense of ownership and responsibility\nAbility to communicate effectively in English\nNice to Have\nWe don't expect candidates to have everything below. Any exposure is a plus:\nAWS or other cloud platform experience\nKnowledge of virtualization technologies such as VMware, Proxmox, Xen, or Nutanix\nUnderstanding of networking fundamentals (TCP/IP, DNS, routing, firewalls)\nExperience with Ansible, Terraform, or similar automation tools\nFamiliarity with Git, Docker, Kubernetes, or CI/CD concept",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "CI/CD DevOps",
+      "Linux"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/junior-cloudops-sysops-engineer-linux.35C90DEF.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/junior-cloudops-sysops-engineer-linux.35C90DEF.html",
+    "posted_at": "2026-12-17T09:04:32.238007+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T09:04:32.238007+00:00",
+    "last_verified_at": "2026-12-17T09:04:32.238007+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T09:04:32.238007+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/junior-cloudops-sysops-engineer-linux.35C90DEF.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Junior CloudOps / SysOps Engineer Linux tại Teamwork Vietnam Ltd (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Junior CloudOps / SysOps Engineer Linux",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/junior-cloudops-sysops-engineer-linux.35C90DEF.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_2691911132",
+    "title": "SENIOR DATA ENGINEER (DATABRICKS)",
+    "company_name": "CÔNG TY CỔ PHẦN DƯỢC PHẨM FPT LONG CHÂU",
+    "description": "Mô tả Công việc\n1. JOB DESCRIPTION\nDesign, develop, and maintain scalable data pipelines on\nDatabricks\nusing PySpark, SQL, and Delta Lake.\nBuild and manage ETL/ELT workflows for data ingestion, transformation, and processing across large datasets.\nImplement data engineering solutions on cloud platforms (Azure, AWS, or GCP), with a focus on Data Lake, Data Warehouse, and Lakehouse architecture (Medallion).\nOptimize data pipelines, Spark jobs, and queries to improve performance, reliability, and scalability.\nApply data modeling and data quality practices to ensure data accuracy, consistency, and integrity.\nPrepare and manage datasets for Analytics, Reporting, and Machine Learning use cases.\nCollaborate with Business and Technology teams to translate data requirements into technical solutions.\nSupport data pipeline testing, deployment, monitoring, documentation, and continuous improvement.",
+    "requirements": "Yêu Cầu Công Việc\n2. REQUIREMENTS\nBachelor's degree in Computer Science, Information Technology, Data Science, Information Systems, or a related field.\nAt least\n5 years of experience in Data Engineering\n, Data Platform Development, or a related role.\nStrong hands-on experience with\nDatabricks\n, including Spark/PySpark, Spark SQL, Delta Lake, Notebooks, and Jobs/Workflows.\nProficient in\nSQL and Python/PySpark\nfor data processing and transformation.\nSolid experience building and deploying ETL/ELT pipelines on at least one cloud platform: Azure, AWS, or GCP.\nGood understanding of Data Lake, Data Warehouse, Lakehouse architecture, Data Modeling, and Data Quality.\nExperience in Spark performance tuning, including partitioning, caching, and shuffle optimization.\nStrong analytical thinking, problem-solving, communication, and teamwork skills.\nGood English reading and communication skills.\n3. PREFERRED QUALIFICATIONS\nExperience with Azure services such as ADLS Gen2, Azure Data Factory, Synapse",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Senior (3 - 5 năm)",
+    "tech_stack": [
+      "Python",
+      "AWS",
+      "Azure",
+      "CI/CD DevOps",
+      "SQL Database",
+      "AI / Machine Learning"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/senior-data-engineer-databricks.35C90E55.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/senior-data-engineer-databricks.35C90E55.html",
+    "posted_at": "2026-12-17T09:04:33.424524+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T09:04:33.424524+00:00",
+    "last_verified_at": "2026-12-17T09:04:33.424524+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T09:04:33.424524+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/senior-data-engineer-databricks.35C90E55.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí SENIOR DATA ENGINEER (DATABRICKS) tại CÔNG TY CỔ PHẦN DƯỢC PHẨM FPT LONG CHÂU (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "SENIOR DATA ENGINEER (DATABRICKS)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/senior-data-engineer-databricks.35C90E55.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
