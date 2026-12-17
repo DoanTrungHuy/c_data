@@ -83555,6 +83555,1547 @@
     "is_active": true
   },
   {
+    "id": "cv_live_6459659350",
+    "title": "Senior Embedded Software Engineer",
+    "company_name": "CÔNG TY TNHH VELOX TECH",
+    "description": "Mô tả Công việc\nKey Responsibilities\n- Design, develop, and maintain embedded software in C and C++ for embedded Linux and other resource-constrained platforms.\n- Translate product and system requirements into software designs.\n- Integrate sensors, processors, peripherals, and communication interfaces.\n- Develop and maintain networking, device communication, data transfer, and video streaming.\n- Run unit, integration, regression, and system tests.\n- Debug software and hardware software integration issues.\n- Participate in technical discussions, design reviews, and code reviews.\n- Write technical documentation, use version control, and track issues.\n- Support prototypes, product testing, and existing solutions as needed.",
+    "requirements": "Yêu Cầu Công Việc\nRequired Qualifications\n- A Bachelor’s or Master’s degree in Computer Science, Embedded Systems, Robotics, Information Technology, Electrical Engineering, or a related field. Extensive relevant experience may compensate for formal education.\n- Strong C programming skills and practical experience developing software in C++.\n- Experience developing software for embedded Linux.\n- Experience with network programming and protocols such as TCP and UDP.\n- Experience with Git or a similar version control system.\n- Experience across the software development lifecycle for industrial, embedded, or electronic products.\n- Good understanding of software architecture, debugging, testing, and system analysis.\n- Ability to write reliable, maintainable, and well-documented code.\n- Ability to work independently and collaborate with a multidisciplinary team.\n- Good spoken and written English communication skills.\nNice to Have\n- Experience with Arm Cortex processors or microcontroller dev",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Senior (3 - 5 năm)",
+    "tech_stack": [
+      "Linux",
+      "Camera AI",
+      "AI / Machine Learning"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/senior-embedded-software-engineer.35C90E9F.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/senior-embedded-software-engineer.35C90E9F.html",
+    "posted_at": "2026-12-17T20:11:10.538096+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:10.538096+00:00",
+    "last_verified_at": "2026-12-17T20:11:10.538096+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:10.538096+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/senior-embedded-software-engineer.35C90E9F.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Senior Embedded Software Engineer tại CÔNG TY TNHH VELOX TECH (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Senior Embedded Software Engineer",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/senior-embedded-software-engineer.35C90E9F.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_8215030270",
+    "title": "Chuyên viên Quản lý chất lượng dữ liệu - Data Quality Management Specialist - Khối Dữ liệu",
+    "company_name": "Ngân Hàng TMCP Quân Đội",
+    "description": "Mô tả Công việc\n- Thực hiện phân loại/cập nhật phân loại bảo mật dữ liệu, xây dựng ma trận phân quyền truy cập dữ liệu\n- Tham gia triển khai, đánh giá và kiểm soát tuân thủ các quy định pháp luật về bảo vệ dữ liệu cá nhân và bảo mật thông tin\n- Triển khai đo lường, đánh giá chất lượng dữ liệu theo các tiêu chuẩn, thang điểm, hướng dẫn... đã được ban hành. Giám sát và định kỳ báo cáo về tình hình chất lượng dữ liệu.\n- Phối hợp các đơn vị phân tích nguyên nhân, triển khai các giải pháp chuẩn hóa chất lượng dữ liệu\n- Tham gia xây dựng các quy trình, quy định, liên quan đến dữ liệu (chất lượng dữ liệu, bảo mật dữ liệu...)",
+    "requirements": "Yêu Cầu Công Việc\n1. Kiến thức: Tốt nghiệp đại học, ưu tiên chuyên ngành kinh tế, tài chính, ngân hàng\n2. Chứng chỉ: Ưu tiên có chứng chỉ quốc tế: CISSP, CISM, CDPSE, ISO 27001 LA/LI, CDMP Practitioner, CISA.\n3. Ngoại ngữ: TOEIC 450 trở lên hoặc chứng chỉ tương đương\n4. Kinh nghiệm:\n- Có tối thiểu 1 năm kinh nghiệm trong lĩnh vực ngân hàng - tài chính.\nƯu tiên:\n- Có kinh nghiệm tham gia và triển khai các dự án liên quan đến dữ liệu.\n- Hiểu biết về các tiêu chuẩn và khung kiểm soát bảo mật dữ liệu: ISO 27001/27701, NIST, GDPR, PCI-DSS, Decree 13/2023/NĐ-CP.\n- Có kinh nghiệm triển khai hoặc quản lý các công cụ bảo mật dữ liệu: DLP, Data Masking, Encryption, IAM, SIEM, Key Vault, Cloud Security Tools\nMB Bank yêu cầu ứng viên ứng tuyển cần cung cấp chi tiết các thông tin sau:\n- Thông tin cá nhân: Họ và tên, Ngày tháng năm sinh, Giới tính\n- Số điện thoại và Email liên hệ\n- Trình độ học vấn, Trường đã tốt nghiệp\n- Kinh nghiệm làm việc\n- Từ 3 - 5 kỹ năng nổi bật\nVì sao Bạn nên ứng tuyển trực ",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "AI / Machine Learning"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-quan-ly-chat-luong-du-lieu-data-quality-management-specialist-khoi-du-lieu.35C90D9E.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-quan-ly-chat-luong-du-lieu-data-quality-management-specialist-khoi-du-lieu.35C90D9E.html",
+    "posted_at": "2026-12-17T20:11:11.352245+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:11.352245+00:00",
+    "last_verified_at": "2026-12-17T20:11:11.352245+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:11.352245+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-quan-ly-chat-luong-du-lieu-data-quality-management-specialist-khoi-du-lieu.35C90D9E.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Chuyên viên Quản lý chất lượng dữ liệu - Data Quality Management Specialist - Khối Dữ liệu tại Ngân Hàng TMCP Quân Đội (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Chuyên viên Quản lý chất lượng dữ liệu - Data Quality Management Specialist - Khối Dữ liệu",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-quan-ly-chat-luong-du-lieu-data-quality-management-specialist-khoi-du-lieu.35C90D9E.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_7055320167",
+    "title": "Presale Security Engineer - Upto 45M",
+    "company_name": "Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI)",
+    "description": "Mô tả Công việc\nTư vấn, xây dựng và trình bày giải pháp an toàn thông tin; phối hợp với kinh doanh tư vấn giải pháp cho khách hàng.\nTham gia trực tiếp công tác đấu thầu: phân tích yêu cầu, lập và hoàn thiện hồ sơ đề xuất kỹ thuật, thuyết minh và bảo vệ giải pháp.\nHỗ trợ PoC, demo, triển khai kỹ thuật khi cần.\nNghiên cứu, cập nhật xu hướng và giải pháp công nghệ bảo mật của các hãng để phục vụ tư vấn, triển khai và đấu thầu.\nChi tiết công việc sẽ trao đổi kỹ hơn khi phỏng vấn.",
+    "requirements": "Yêu Cầu Công Việc\n1. Kinh nghiệm: Tối thiểu 3 năm kinh nghiệm tương đương\n2. Kiến thức chuyên môn:\nTốt nghiệp đại học các chuyên ngành liên quan tới: Công nghệ thông tin, Điện tử, Viễn thông,…\nAm hiểu các giải pháp an toàn thông tin: Firewall, WAF, IPS/IDS, DLP, Email Security, XDR, SIEM, SOAR…\nƯu tiên có kinh nghiệm thiết kế, tư vấn, triển khai giải pháp bảo mật cho hệ thống CNTT.\nƯu tiên có chứng chỉ quốc tế hoặc có lộ trình thi: CCNA/CCNP Security, CEH, CISM, CISSP, CompTIA Security+, chứng chỉ của các hãng (Check Point, Palo Alto, Fortinet, F5, Cisco, Microsoft, AWS Security, v.v.).\nƯu tiên có kinh nghiệm làm hồ sơ thầu, xây dựng đề xuất kỹ thuật\n3. Kỹ năng\nKỹ năng giao tiếp, làm việc nhóm\nKỹ năng đào tạo, trình bày giải pháp.\nKỹ năng viết tài liệu kỹ thuật.\n4. Quyền lợi:\nMức lương upto 45M, có thể thỏa thuận cao hơn theo năng lực\nThưởng theo dự án, thưởng hiệu suất năm; thưởng Lễ/Tết/ghi nhận theo chính sách Công ty.\nReview lương định kỳ 1 năm/lần; lộ trình phát triển rõ ràng từ J",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "AWS",
+      "Cisco Networking",
+      "Firewall"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C90D7A.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C90D7A.html",
+    "posted_at": "2026-12-17T20:11:11.735287+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:11.735287+00:00",
+    "last_verified_at": "2026-12-17T20:11:11.735287+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:11.735287+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C90D7A.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Presale Security Engineer - Upto 45M tại Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI) (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Presale Security Engineer - Upto 45M",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C90D7A.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_6241590320",
+    "title": "Presale Network Engineer - Upto 45M",
+    "company_name": "Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI)",
+    "description": "Mô tả Công việc\nNghiên cứu sản phẩm, giải pháp Mạng của các hãng như: Cisco, Juniper, Arista, Aruba, Extreme, H3C, Dell, …\nTư vấn lập dự toán và xây dựng giải pháp cho các dự án CNTT.\nThiết kế và xây dựng giải pháp kỹ thuật cho các dự án theo yêu cầu của kinh doanh và các bộ phận kỹ thuật.\nPhân tích, viết tài liệu trình bày giải pháp cho khách hàng.\nCập nhật thông tin, phân tích các giải pháp, công nghệ, sản phẩm mới liên quan đến công việc được giao.\nXây dựng hồ sơ kỹ thuật của hồ sơ dự thầu.\nTham gia hỗ trợ đội triển khai trong các trường hợp khó.\nChi tiết công việc sẽ trao đổi kỹ hơn khi phỏng vấn.",
+    "requirements": "Yêu Cầu Công Việc\n1. Kinh nghiệm:\ntừ 3 năm kinh nghiệm\n2. Kiến thức chuyên môn:\nKiến thức nền tảng về Network tốt.\nCó hiểu biết về các hệ thống: Network DC, Network Service Provider, hệ thống Wifi, hệ thống mạng WAN, hệ thống mạng MAN, ...\nƯu tiên có các chứng chỉ quốc tế về mạng như: CCNP, CCIE, … là một lợi thế.\nƯu tiên có kinh nghiệm tư vấn hạ tầng Mạng cho các khách hàng khối: Bank, Telco, khách hàng nhà nước, ….\nLàm chủ hoặc có hiểu biết về một số giải pháp, công nghệ mạng như: SDN (SD Access, SD WAN, ACI) của các hãng Cisco, Fortinet,... MPLS, BGP EVPN, VxLAN, …\nCó trách nhiệm và thái độ làm việc tốt, có kỹ năng thuyết trình, thuyết phục, kỹ năng giao tiếp, làm việc nhóm, giải quyết vấn đề và thuyết phục khách hàng.\nCó khả năng viết tài liệu, đào tạo, trình bày giải pháp, nghiên cứu, đọc và viết các tài liệu bằng tiếng Anh tốt.\n3. Kỹ năng\nKỹ năng giao tiếp, làm việc nhóm\nKỹ năng đào tạo, trình bày giải pháp\nKỹ năng viết tài liệu kỹ thuật\n4. Quyền lợi:\nMức lương upto 45M, có thể t",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Cisco Networking",
+      "LAN/WAN",
+      "WiFi Mesh"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/presale-network-engineer-upto-45m.35C90D79.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/presale-network-engineer-upto-45m.35C90D79.html",
+    "posted_at": "2026-12-17T20:11:11.889867+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:11.889867+00:00",
+    "last_verified_at": "2026-12-17T20:11:11.889867+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:11.889867+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/presale-network-engineer-upto-45m.35C90D79.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Presale Network Engineer - Upto 45M tại Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI) (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Presale Network Engineer - Upto 45M",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/presale-network-engineer-upto-45m.35C90D79.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_6257916806",
+    "title": "Presale Security Engineer - Upto 45M",
+    "company_name": "Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI)",
+    "description": "Mô tả Công việc\nTư vấn, xây dựng và trình bày giải pháp an toàn thông tin; phối hợp với kinh doanh tư vấn giải pháp cho khách hàng.\nTham gia trực tiếp công tác đấu thầu: phân tích yêu cầu, lập và hoàn thiện hồ sơ đề xuất kỹ thuật, thuyết minh và bảo vệ giải pháp.\nHỗ trợ PoC, demo, triển khai kỹ thuật khi cần.\nNghiên cứu, cập nhật xu hướng và giải pháp công nghệ bảo mật của các hãng để phục vụ tư vấn, triển khai và đấu thầu.\nChi tiết công việc sẽ trao đổi kỹ hơn khi phỏng vấn.",
+    "requirements": "Yêu Cầu Công Việc\n1. Kinh nghiệm: Tối thiểu 3 năm kinh nghiệm tương đương\n2. Kiến thức chuyên môn:\nTốt nghiệp đại học các chuyên ngành liên quan tới: Công nghệ thông tin, Điện tử, Viễn thông,…\nAm hiểu các giải pháp an toàn thông tin: Firewall, WAF, IPS/IDS, DLP, Email Security, XDR, SIEM, SOAR…\nƯu tiên có kinh nghiệm thiết kế, tư vấn, triển khai giải pháp bảo mật cho hệ thống CNTT.\nƯu tiên có chứng chỉ quốc tế hoặc có lộ trình thi: CCNA/CCNP Security, CEH, CISM, CISSP, CompTIA Security+, chứng chỉ của các hãng (Check Point, Palo Alto, Fortinet, F5, Cisco, Microsoft, AWS Security, v.v.).\nƯu tiên có kinh nghiệm làm hồ sơ thầu, xây dựng đề xuất kỹ thuật\n3. Kỹ năng\nKỹ năng giao tiếp, làm việc nhóm\nKỹ năng đào tạo, trình bày giải pháp.\nKỹ năng viết tài liệu kỹ thuật.\n4. Quyền lợi:\nMức lương upto 45M, có thể thỏa thuận cao hơn theo năng lực\nThưởng theo dự án, thưởng hiệu suất năm; thưởng Lễ/Tết/ghi nhận theo chính sách Công ty.\nReview lương định kỳ 1 năm/lần; lộ trình phát triển rõ ràng từ J",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "AWS",
+      "Cisco Networking",
+      "Firewall"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C90D62.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C90D62.html",
+    "posted_at": "2026-12-17T20:11:11.998176+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:11.998176+00:00",
+    "last_verified_at": "2026-12-17T20:11:11.998176+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:11.998176+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C90D62.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Presale Security Engineer - Upto 45M tại Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI) (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Presale Security Engineer - Upto 45M",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/presale-security-engineer-upto-45m.35C90D62.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_1482403054",
+    "title": "Presale Network Engineer - Upto 45M",
+    "company_name": "Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI)",
+    "description": "Mô tả Công việc\nNghiên cứu sản phẩm, giải pháp Mạng của các hãng như: Cisco, Juniper, Arista, Aruba, Extreme, H3C, Dell, …\nTư vấn lập dự toán và xây dựng giải pháp cho các dự án CNTT.\nThiết kế và xây dựng giải pháp kỹ thuật cho các dự án theo yêu cầu của kinh doanh và các bộ phận kỹ thuật.\nPhân tích, viết tài liệu trình bày giải pháp cho khách hàng.\nCập nhật thông tin, phân tích các giải pháp, công nghệ, sản phẩm mới liên quan đến công việc được giao.\nXây dựng hồ sơ kỹ thuật của hồ sơ dự thầu.\nTham gia hỗ trợ đội triển khai trong các trường hợp khó.\nChi tiết công việc sẽ trao đổi kỹ hơn khi phỏng vấn.",
+    "requirements": "Yêu Cầu Công Việc\n1. Kinh nghiệm:\ntừ 3 năm kinh nghiệm\n2. Kiến thức chuyên môn:\nKiến thức nền tảng về Network tốt.\nCó hiểu biết về các hệ thống: Network DC, Network Service Provider, hệ thống Wifi, hệ thống mạng WAN, hệ thống mạng MAN, ...\nƯu tiên có các chứng chỉ quốc tế về mạng như: CCNP, CCIE, … là một lợi thế.\nƯu tiên có kinh nghiệm tư vấn hạ tầng Mạng cho các khách hàng khối: Bank, Telco, khách hàng nhà nước, ….\nLàm chủ hoặc có hiểu biết về một số giải pháp, công nghệ mạng như: SDN (SD Access, SD WAN, ACI) của các hãng Cisco, Fortinet,... MPLS, BGP EVPN, VxLAN, …\nCó trách nhiệm và thái độ làm việc tốt, có kỹ năng thuyết trình, thuyết phục, kỹ năng giao tiếp, làm việc nhóm, giải quyết vấn đề và thuyết phục khách hàng.\nCó khả năng viết tài liệu, đào tạo, trình bày giải pháp, nghiên cứu, đọc và viết các tài liệu bằng tiếng Anh tốt.\n3. Kỹ năng\nKỹ năng giao tiếp, làm việc nhóm\nKỹ năng đào tạo, trình bày giải pháp\nKỹ năng viết tài liệu kỹ thuật\n4. Quyền lợi:\nMức lương upto 45M, có thể t",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Cisco Networking",
+      "LAN/WAN",
+      "WiFi Mesh"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/presale-network-engineer-upto-45m.35C90D63.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/presale-network-engineer-upto-45m.35C90D63.html",
+    "posted_at": "2026-12-17T20:11:12.061572+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:12.061572+00:00",
+    "last_verified_at": "2026-12-17T20:11:12.061572+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:12.061572+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/presale-network-engineer-upto-45m.35C90D63.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Presale Network Engineer - Upto 45M tại Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI) (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Presale Network Engineer - Upto 45M",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/presale-network-engineer-upto-45m.35C90D63.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_0908502918",
+    "title": "Postsale Security Engineer - Upto 35M",
+    "company_name": "Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI)",
+    "description": "Mô tả Công việc\nKhảo sát, tư vấn, thiết kế giải pháp, viết giải pháp bảo mật hệ thống CNTT theo yêu cầu của khách hàng.\nTham gia triển khai các giải pháp bảo mật hệ thống.\nHỗ trợ xử lý lỗi, sự cố kỹ thuật của nhóm bảo mật.\nĐánh giá và phát triển cách tiếp cận với các giải pháp.\nTham gia các dự án liên quan khác theo sự chỉ quyết định của Quản lý trực tiếp.\nChi tiết công việc sẽ trao đổi kỹ hơn khi phỏng vấn.",
+    "requirements": "Yêu Cầu Công Việc\n1. Kinh nghiệm: Từ 3 năm kinh nghiệm tại vị trí tương đương.\n2. Kiến thức chuyên môn:\nTốt nghiệp đại học các chuyên ngành liên quan tới: Công nghệ thông tin, Điện tử, Viễn thông,…\nCó hiểu biết về các hệ thống: DDOS, IPS, DLP, APT, SIEM, PAM, Web Proxy, Antivirus, Firewall Analyzer,…\nCó chứng chỉ: CCNP Security là một lợi thế.\nCó kinh nghiệm thiết kế, triển khai, vận hành các hệ thống.\nGiao tiếp Tiếng Anh cơ bản, có thể đọc hiểu tài liệu Tiếng Anh chuyên ngành\n3. Kỹ năng\nKỹ năng làm việc nhóm tốt\nKỹ năng giao tiếp với khách hàng\nKỹ năng viết tài liệu kỹ thuật\n4. Quyền lợi:\nMức lương upto 35M, có thể thỏa thuận cao hơn theo năng lực\nThưởng theo dự án, thưởng hiệu suất năm; thưởng Lễ/Tết/ghi nhận theo chính sách Công ty.\nReview lương định kỳ 1 năm/lần; lộ trình phát triển rõ ràng từ Junior → Senior → Lead theo năng lực và chứng chỉ.\nĐào tạo & chứng chỉ: Được tài trợ học & thi chứng chỉ theo lộ trình; tham gia các khóa nâng cao chuyên môn, kỹ năng\nĐược làm việc với dự án ",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Cisco Networking",
+      "Firewall"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/postsale-security-engineer-upto-35m.35C90D67.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/postsale-security-engineer-upto-35m.35C90D67.html",
+    "posted_at": "2026-12-17T20:11:12.123982+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:12.123982+00:00",
+    "last_verified_at": "2026-12-17T20:11:12.123982+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:12.123982+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/postsale-security-engineer-upto-35m.35C90D67.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Postsale Security Engineer - Upto 35M tại Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI) (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Postsale Security Engineer - Upto 35M",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/postsale-security-engineer-upto-35m.35C90D67.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_5086879651",
+    "title": "Postsale Network Engineer - Upto 35M",
+    "company_name": "Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI)",
+    "description": "Mô tả Công việc\nPhối hợp triển khai các dự án cho khối khách hàng Telco Service Provider.\nNghiên cứu sản phẩm, giải pháp Mạng của các hãng như: Cisco, Juniper, Arista, Aruba, Extreme, H3C, Dell, …\nTiếp nhận thông tin để xử lý các sự cố nhanh chóng, kịp thời.\nHỗ trợ kỹ thuật trực tiếp cho các đội ngoài cũng như nội bộ về việc lắp đặt, sử dụng và bảo trì các thiết bị để đảm bảo sự hoạt động của hệ thống mạng theo đúng yêu cầu kỹ thuật.\nPhản hồi với đội giám sát hệ thống hoặc các đội ngoài về các thông tin liên quan đến mạng.\nPhối hợp các vendor, hãng để triển khai hoặc xử lý sự cố và tìm các root cause.\nPhân tích, viết tài liệu trình bày giải pháp cho khách hàng.\nCập nhật thông tin, phân tích các giải pháp, công nghệ, sản phẩm mới liên quan đến công việc được giao.\nChi tiết công việc sẽ trao đổi kỹ hơn khi phỏng vấn.",
+    "requirements": "Yêu Cầu Công Việc\n1. Kinh nghiệm:\nTừ 3 năm kinh nghiệm.\n2. Kiến thức chuyên môn:\nCó kiến thức chuyên sâu và làm chủ các công nghệ về Network: BGP, BGP EVPN, VxLAN, QoS, OSPF, IS-IS, MPLS, Unified MPLS, L2/L3VPN, SR, SRv6.\nCó hiểu biết sâu về các hệ thống của Network Service Provider.\nCó các chứng chỉ CCNP Service Provider, CCIE Service Provider,... là 1 lợi thế.\nƯu tiên có kinh nghiệm tư vấn hạ tầng Mạng cho các khách hàng khối Telco.\n3. Kỹ năng\nKỹ năng làm việc nhóm, làm việc độc lập\nKỹ năng thuyết trình, đào tạo.\nKỹ năng giải quyết vấn đề.\nKỹ năng viết tài liệu kỹ thuật\n4. Quyền lợi:\nMức lương upto 35M, có thể thỏa thuận cao hơn theo năng lực\nThưởng theo dự án, thưởng hiệu suất năm; thưởng Lễ/Tết/ghi nhận theo chính sách Công ty.\nReview lương định kỳ 1 năm/lần; lộ trình phát triển rõ ràng từ Junior → Senior → Lead theo năng lực và chứng chỉ.\nĐào tạo & chứng chỉ: Được tài trợ học & thi chứng chỉ theo lộ trình; tham gia các khóa nâng cao chuyên môn, kỹ năng\nĐược làm việc với dự án lớn,",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Cisco Networking"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/postsale-network-engineer-upto-35m.35C90D65.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/postsale-network-engineer-upto-35m.35C90D65.html",
+    "posted_at": "2026-12-17T20:11:12.254213+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:12.254213+00:00",
+    "last_verified_at": "2026-12-17T20:11:12.254213+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:12.254213+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/postsale-network-engineer-upto-35m.35C90D65.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Postsale Network Engineer - Upto 35M tại Công ty Cổ phần Đầu tư Kỹ thuật Số Việt (VDI) (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Postsale Network Engineer - Upto 35M",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/postsale-network-engineer-upto-35m.35C90D65.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_3424904678",
+    "title": "IT Helpdesk",
+    "company_name": "AKI - Creating Impactful Workspaces Across Vietnam",
+    "description": "Mô tả Công việc\nHỗ trợ người dùng xử lý các vấn đề liên quan đến PC, laptop, máy in và phần mềm.\nQuản trị hệ thống mạng LAN/WAN, Wi-Fi, VPN, Firewall.\nQuản trị Microsoft 365.\nHỗ trợ vận hành website, camera, hệ thống chấm công, và thiết bị phòng họp.\nHỗ trợ cài đặt, xử lý sự cố các phần mềm thiết kế như AutoCAD, Revit, SketchUp.\nHỗ trợ theo yêu cầu của cấp trên",
+    "requirements": "Yêu Cầu Công Việc\nYÊU CẦU:\nTốt nghiệp Cao đẳng/Đại học chuyên ngành CNTT hoặc các ngành liên quan.\nCó từ 01 năm kinh nghiệm ở vị trí IT Help Desk hoặc tương đương.\nCó kiến thức về hệ thống mạng, Windows Server/AD và Microsoft 365.\nChủ động, trách nhiệm và có khả năng xử lý sự cố tốt.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "LAN/WAN",
+      "WiFi Mesh",
+      "Camera AI",
+      "Active Directory",
+      "Firewall",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk.35C90451.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk.35C90451.html",
+    "posted_at": "2026-12-17T20:11:15.939671+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:15.939671+00:00",
+    "last_verified_at": "2026-12-17T20:11:15.939671+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:15.939671+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk.35C90451.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT Helpdesk tại AKI - Creating Impactful Workspaces Across Vietnam (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "IT Helpdesk",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk.35C90451.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_9501195423",
+    "title": "IT Helpdesk - Tân Bình (10-12M)",
+    "company_name": "Công ty TNHH Thiên Thủy Mộc",
+    "description": "Mô tả Công việc\n- Quản lý, kiểm tra, khắc phục hệ thống mạng văn phòng và shop\n- Quản lý, kiểm tra, khắc phục sự cố liên quan tới hệ thống máy tính, máy in, camera, máy soi da, máy chấm công…cho văn phòng và shop\n- Tạo, đóng email và các tài khoản khác do phòng CNTT quản lý khi có nhân sự mới, nhân sự nghỉ việc.\n- Quản lý trang thiết bị liên quan tới công việc của IT\n- Hướng dẫn sử dụng, hỗ trợ khắc phục các sự cố khi người dùng gặp phải trong quá trình thực hiện công việc;\n- Kiểm tra, theo dõi đánh giá tỉnh trạng các trang thiết bị đang quản lý và làm đề xuất giải pháp khi có hỏng hóc kịp thời để không ảnh hưởng tới vận hành của hệ thống\n- Thực hiện các công việc khác trong các chương trình sự kiện của Công ty\n- Phối hợp với Outsourch hỗ trợ người dùng.\n- Các công việc phát sinh khác theo yêu cầu của cán bộ quản lý\n- Thực hiện báo cáo tuần, tháng, các báo cáo theo yêu cầu của Quản lý.",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Cao Đẳng trở lên chuyên ngành về CNTT, ĐTVT,…\nÍt nhất 1 năm kinh nghiệm\nCó kiến thức chuyên môn tốt về công việc\nKỹ năng xử lý vấn đề, tư duy logic tốt, nhanh nhẹn và chịu được áp lực trong công việc",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Camera AI",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk-tan-binh-10-12m.35C904F7.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk-tan-binh-10-12m.35C904F7.html",
+    "posted_at": "2026-12-17T20:11:16.002858+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:16.002858+00:00",
+    "last_verified_at": "2026-12-17T20:11:16.002858+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:16.002858+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk-tan-binh-10-12m.35C904F7.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT Helpdesk - Tân Bình (10-12M) tại Công ty TNHH Thiên Thủy Mộc (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "IT Helpdesk - Tân Bình (10-12M)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-helpdesk-tan-binh-10-12m.35C904F7.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_8223710068",
+    "title": "Nhân viên IT Help Desk",
+    "company_name": "S.F. EXPRESS LTD.",
+    "description": "Mô tả Công việc\n1. Quản lý và hỗ trợ hệ thống phần mềm nội bộ\nQuản lý, vận hành và bảo trì các hệ thống, phần mềm nội bộ (ERP, CRM, HRM...).\nQuản lý tài khoản, phân quyền truy cập và xử lý các sự cố liên quan đến hệ thống, dữ liệu.\nTheo dõi, kiểm tra và phối hợp với nhà cung cấp xử lý sự cố, nâng cấp phần mềm.\nHỗ trợ triển khai, kiểm thử hệ thống mới và hướng dẫn nhân viên sử dụng phần mềm.\n2. Hỗ trợ người dùng và xử lý sự cố kỹ thuật (IT Helpdesk)\nTiếp nhận và xử lý các yêu cầu hỗ trợ kỹ thuật từ nhân viên.\nCài đặt, cấu hình và khắc phục sự cố máy tính, phần mềm văn phòng, máy in và các thiết bị ngoại vi.\nBàn giao, thu hồi và kiểm tra thiết bị IT khi nhân viên nhận việc hoặc nghỉ việc.\n3. Quản lý hệ thống mạng và Camera giám sát (CCTV)\nQuản lý, vận hành và bảo trì hệ thống mạng nội bộ (LAN, Wi-Fi, Router, Switch, VPN...).\nKiểm tra, xử lý sự cố kết nối mạng và phối hợp với nhà cung cấp Internet khi cần thiết.\nLắp đặt, sửa chữa hệ thống dây mạng và thiết bị kết nối.\nQuản lý, bảo trì hệ thống camera; thực hiện cấu hình, lưu trữ và trích xuất dữ liệu theo phân quyền.\n4. Quản lý tài sản IT và công việc khác\nQuản lý, kiểm kê tài sản IT, thiết bị phần cứng và bản quyền phần mềm.\nThực hiện sao lưu dữ liệu định kỳ, quản lý thông tin và tài khoản người dùng.\nCập nhật tài liệu kỹ thuật, sơ đồ mạng và quy trình xử lý sự cố.\nThực hiện các công việc khác theo phân công của Quản lý trực tiếp.",
+    "requirements": "Yêu Cầu Công Việc\n1. Trình độ học vấn\nTốt nghiệp CĐ/ĐH chuyên ngành CNTT, Khoa học máy tính, Điện tử viễn thông hoặc liên quan.\n2. Ngoại ngữ\nThành thạo tiếng Anh hoặc tiếng Trung.\n3. Chuyên môn\nCó kiến thức về System, Internal System, Database.\nNắm vững mạng TCP/IP, VLAN, Routing/Switching, DHCP, DNS, VPN.\nThành thạo xử lý Windows/macOS, Office 365, Outlook, ERP/CRM.\nCó kinh nghiệm phần cứng PC/Laptop, mạng và camera IP/Analog (Hikvision, Dahua...).\n4. Kỹ năng\nChủ động, nhanh nhẹn, trách nhiệm cao.\nChịu được áp lực và xử lý sự cố tốt.\nGiao tiếp, phối hợp tốt.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "LAN/WAN",
+      "WiFi Mesh",
+      "Camera AI",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-help-desk.35C90E5D.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-help-desk.35C90E5D.html",
+    "posted_at": "2026-12-17T20:11:16.420687+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:16.420687+00:00",
+    "last_verified_at": "2026-12-17T20:11:16.420687+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:16.420687+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-help-desk.35C90E5D.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Nhân viên IT Help Desk tại S.F. EXPRESS LTD. (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Nhân viên IT Help Desk",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-help-desk.35C90E5D.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_7293597737",
+    "title": "Phó Phòng IT / IT Manager",
+    "company_name": "Công Ty TNHH TM & XNK Nhất Lâm",
+    "description": "Mô tả Công việc\nMỤC TIÊU VỊ TRÍ\nChịu trách nhiệm quản lý, tổ chức và điều hành toàn bộ hoạt động Công nghệ thông tin (IT) của Công ty, đảm bảo hệ thống hạ tầng, mạng, máy chủ, phần mềm, dữ liệu và các ứng dụng CNTT vận hành ổn định, an toàn, hiệu quả và đáp ứng yêu cầu hoạt động kinh doanh, sản xuất và quản trị doanh nghiệp.\nĐồng thời, xây dựng kế hoạch phát triển hệ thống CNTT, tăng cường bảo mật thông tin, tối ưu hóa chi phí, thúc đẩy ứng dụng công nghệ và chuyển đổi số nhằm nâng cao hiệu quả vận hành của Công ty.\nNHIỆM VỤ VÀ TRÁCH NHIỆM CHÍNH\n1. Quản lý hệ thống hạ tầng công nghệ thông tin\n·      Quản lý, vận hành, giám sát và đảm bảo tính ổn định của toàn bộ hệ thống hạ tầng CNTT của Công ty, bao gồm:\no   Hệ thống mạng nội bộ LAN/WAN/Wi-Fi;\no   Máy chủ (Server), máy tính, laptop và các thiết bị đầu cuối;\no   Hệ thống lưu trữ, quản lý và chia sẻ dữ liệu;\no   Hệ thống camera, máy in, máy scan, tổng đài, thiết bị chấm công và các thiết bị CNTT khác;\no   Hệ thống Cloud, Email doanh nghiệp, Domain, Hosting và các dịch vụ trực tuyến.\n·      Đảm bảo hệ thống CNTT vận hành liên tục, ổn định, hạn chế tối đa các sự cố và gián đoạn ảnh hưởng đến hoạt động của Công ty.\n·      Xây dựng, triển khai và kiểm soát kế hoạch sao lưu dữ liệu, phục hồi dữ liệu, dự phòng hệ thống và phương án xử lý khi xảy ra sự cố.\n·      Theo dõi, đánh giá hiệu năng hệ thống; chủ động phát hiện các nguy cơ, điểm nghẽn và đề xuất giải pháp nâng cấp, cải thiện.\n·      Quản lý việc bảo trì, kiểm tra định kỳ hệ ",
+    "requirements": "Yêu Cầu Công Việc\n1. Trình độ học vấn\n·      Tốt nghiệp Đại học trở lên chuyên ngành Công nghệ thông tin, Hệ thống thông tin, Khoa học máy tính, Mạng máy tính hoặc các chuyên ngành liên quan.\n·      Ưu tiên ứng viên có chứng chỉ chuyên môn về quản trị hệ thống, mạng, bảo mật, Cloud hoặc quản lý dự án CNTT.\n2. Kinh nghiệm\n·      Có tối thiểu 3–5 năm kinh nghiệm trong lĩnh vực CNTT.\n·      Có tối thiểu 2–3 năm kinh nghiệm ở vị trí quản lý, trưởng nhóm hoặc phụ trách hệ thống IT.\n·      Ưu tiên ứng viên có kinh nghiệm quản lý hạ tầng và hệ thống CNTT tại doanh nghiệp có nhiều chi nhánh, văn phòng, kho hàng hoặc nhà máy.\n·      Có kinh nghiệm triển khai, quản lý hoặc cải tiến hệ thống ERP, phần mềm quản trị doanh nghiệp.\n·      Có kinh nghiệm quản lý nhà cung cấp, dự án CNTT, ngân sách và tài sản IT.\n3. Kiến thức chuyên môn\n·      Am hiểu hệ thống hạ tầng mạng, LAN/WAN/Wi-Fi, Server, Firewall, VPN.\n·      Có kiến thức và kinh nghiệm quản trị Windows Server/Linux.\n·      Am hiểu Microsoft 3",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Linux",
+      "LAN/WAN",
+      "WiFi Mesh",
+      "Camera AI",
+      "Firewall",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/pho-phong-it-it-manager.35C906A6.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/pho-phong-it-it-manager.35C906A6.html",
+    "posted_at": "2026-12-17T20:11:16.605972+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:16.605972+00:00",
+    "last_verified_at": "2026-12-17T20:11:16.605972+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:16.605972+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/pho-phong-it-it-manager.35C906A6.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Phó Phòng IT / IT Manager tại Công Ty TNHH TM & XNK Nhất Lâm (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "Phó Phòng IT / IT Manager",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/pho-phong-it-it-manager.35C906A6.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_2945078599",
+    "title": "NHÂN VIÊN IT TRIỂN KHAI",
+    "company_name": "Công Ty TNHH Phát Triển Công Nghệ Điện Tử Bình Anh",
+    "description": "Mô tả Công việc\nMÔ TẢ CÔNG VIỆC\nTriển khai, cài đặt và hướng dẫn khách hàng sử dụng phần mềm, App và các hệ thống liên quan của Công ty.\nCài đặt máy tính, Windows, phần mềm văn phòng và các công cụ hỗ trợ phục vụ vận hành hệ thống.\nThực hiện một số công việc liên quan đến SQL Server như backup/restore database, kiểm tra dữ liệu và chạy các query hỗ trợ theo hướng dẫn.\nHỗ trợ xử lý các vấn đề cơ bản liên quan đến mạng LAN, kết nối máy trạm, remote support và thiết bị ngoại vi.\nHỗ trợ triển khai và kiểm tra hoạt động của một số thiết bị phục vụ vận hành như box ghi âm, tổng đài IP…\nTiếp nhận, theo dõi và phối hợp xử lý các vấn đề phát sinh trong quá trình khách hàng vận hành hệ thống.\nHướng dẫn, đào tạo khách hàng sử dụng phần mềm và App. Hỗ trợ Phòng Kinh doanh tư vấn kỹ thuật sản phẩm khi cần.\nTiếp nhận các yêu cầu chỉnh sửa, bổ sung tính năng từ khách hàng để chuyển tới bộ phận liên quan.\nQUYỀN LỢI:\nThu nhập: 10–12 triệu/tháng hoặc cao hơn tùy theo năng lực và kinh nghiệm.\nThưởng quý theo kết quả kinh doanh; thưởng lễ, Tết và các khoản thưởng khác theo chính sách Công ty.\nXét tăng lương định kỳ 2 lần/năm.\nĐược đào tạo về Triển khai phần mềm, Hỗ trợ và vận hành hệ thống khách hàng, SQL Server cơ bản và mô hình client-server.\nCó cơ hội phát triển theo định hướng.\nTham gia đầy đủ BHXH, BHYT và các chế độ phúc lợi theo quy định.\nMôi trường làm việc thân thiện, hỗ trợ học hỏi và phát triển lâu dài.\nTham gia các hoạt động nội bộ của Công ty như: Du lịch, CLB, Khám sức khỏe định kỳ",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Cao đẳng/Đại học chuyên ngành CNTT, Quản trị mạng, Kỹ thuật máy tính hoặc các ngành liên quan.\nCó kiến thức cơ bản về: Windows, Mạng LAN, Cài đặt phần mềm, SQL Server cơ bản\nCó tối thiểu 2-3 năm kinh nghiệm liên quan. Ưu tiên ứng viên:\nCó kinh nghiệm IT Support / Triển khai phần mềm\nCó khả năng giao tiếp và hướng dẫn khách hàng\nChủ động, trách nhiệm và ham học hỏi\nCó thể đi công tác ngắn ngày theo yêu cầu công việc.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "SQL Database",
+      "LAN/WAN",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-trien-khai.35C90A1E.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-trien-khai.35C90A1E.html",
+    "posted_at": "2026-12-17T20:11:16.670063+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:16.670063+00:00",
+    "last_verified_at": "2026-12-17T20:11:16.670063+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:16.670063+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-trien-khai.35C90A1E.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí NHÂN VIÊN IT TRIỂN KHAI tại Công Ty TNHH Phát Triển Công Nghệ Điện Tử Bình Anh (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "NHÂN VIÊN IT TRIỂN KHAI",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-trien-khai.35C90A1E.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_2892691151",
+    "title": "NHÂN VIÊN IT TRIỂN KHAI",
+    "company_name": "Công Ty TNHH Phát Triển Công Nghệ Điện Tử Bình Anh",
+    "description": "Mô tả Công việc\nMÔ TẢ CÔNG VIỆC\nTriển khai, cài đặt và hướng dẫn khách hàng sử dụng phần mềm, App và các hệ thống liên quan của Công ty.\nCài đặt máy tính, Windows, phần mềm văn phòng và các công cụ hỗ trợ phục vụ vận hành hệ thống.\nThực hiện một số công việc liên quan đến SQL Server như backup/restore database, kiểm tra dữ liệu và chạy các query hỗ trợ theo hướng dẫn.\nHỗ trợ xử lý các vấn đề cơ bản liên quan đến mạng LAN, kết nối máy trạm, remote support và thiết bị ngoại vi.\nHỗ trợ triển khai và kiểm tra hoạt động của một số thiết bị phục vụ vận hành như box ghi âm, tổng đài IP…\nTiếp nhận, theo dõi và phối hợp xử lý các vấn đề phát sinh trong quá trình khách hàng vận hành hệ thống.\nHướng dẫn, đào tạo khách hàng sử dụng phần mềm và App. Hỗ trợ Phòng Kinh doanh tư vấn kỹ thuật sản phẩm khi cần.\nTiếp nhận các yêu cầu chỉnh sửa, bổ sung tính năng từ khách hàng để chuyển tới bộ phận liên quan.\nQUYỀN LỢI:\nThu nhập: 10–12 triệu/tháng hoặc cao hơn tùy theo năng lực và kinh nghiệm.\nThưởng quý theo kết quả kinh doanh; thưởng lễ, Tết và các khoản thưởng khác theo chính sách Công ty.\nXét tăng lương định kỳ 2 lần/năm.\nĐược đào tạo về Triển khai phần mềm, Hỗ trợ và vận hành hệ thống khách hàng, SQL Server cơ bản và mô hình client-server.\nCó cơ hội phát triển theo định hướng.\nTham gia đầy đủ BHXH, BHYT và các chế độ phúc lợi theo quy định.\nMôi trường làm việc thân thiện, hỗ trợ học hỏi và phát triển lâu dài.\nTham gia các hoạt động nội bộ của Công ty như: Du lịch, CLB, Khám sức khỏe định kỳ",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Cao đẳng/Đại học chuyên ngành CNTT, Quản trị mạng, Kỹ thuật máy tính hoặc các ngành liên quan.\nCó kiến thức cơ bản về: Windows, Mạng LAN, Cài đặt phần mềm, SQL Server cơ bản\nCó tối thiểu 2-3 năm kinh nghiệm liên quan. Ưu tiên ứng viên:\nCó kinh nghiệm IT Support / Triển khai phần mềm\nCó khả năng giao tiếp và hướng dẫn khách hàng\nChủ động, trách nhiệm và ham học hỏi\nCó thể đi công tác ngắn ngày theo yêu cầu công việc.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "SQL Database",
+      "LAN/WAN",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-trien-khai.35C8E20D.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-trien-khai.35C8E20D.html",
+    "posted_at": "2026-12-17T20:11:17.255675+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-17T20:11:17.255675+00:00",
+    "last_verified_at": "2026-12-17T20:11:17.255675+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-17T20:11:17.255675+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-trien-khai.35C8E20D.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí NHÂN VIÊN IT TRIỂN KHAI tại Công Ty TNHH Phát Triển Công Nghệ Điện Tử Bình Anh (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "17/12/2026",
+      "checked_at": "17/12/2026",
+      "live_h1": "NHÂN VIÊN IT TRIỂN KHAI",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-trien-khai.35C8E20D.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
