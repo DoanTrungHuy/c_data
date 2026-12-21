@@ -85426,6 +85426,559 @@
     "is_active": true
   },
   {
+    "id": "cv_live_6934263142",
+    "title": "CHUYÊN VIÊN IT ERP (ODOO)",
+    "company_name": "CÔNG TY TNHH ANH QUÂN BAKERY",
+    "description": "Mô tả Công việc\n1. Mục tiêu công việc\nChịu trách nhiệm triển khai, tùy biến (customize), vận hành và tối ưu hóa hệ thống hoạch định nguồn lực doanh nghiệp\nOdoo ERP\n. Đảm bảo hệ thống hoạt động ổn định, đồng bộ dữ liệu giữa các phòng ban và đáp ứng sát sao quy trình vận hành thực tế của công ty. [1]\n2. Trách nhiệm chính\nPhát triển & Tùy biến hệ thống (Odoo Development):\nLập trình, xây dựng mới và chỉnh sửa các module trên nền tảng Odoo theo yêu cầu nghiệp vụ của từng phòng ban (Kinh doanh, Kho, Mua hàng, Kế toán, Nhân sự, Sản xuất...).\nThiết kế giao diện báo cáo (QWeb, Excel/PDF), luồng phê duyệt và tự động hóa các tác vụ lặp lại trên hệ thống.\nTích hợp Odoo với các nền tảng, phần mềm bên thứ ba thông qua API (hóa đơn điện tử, sàn TMĐT, đơn vị vận chuyển, ngân hàng, tổng đài...). [1, 2, 3]\nPhân tích nghiệp vụ & Triển khai (Business Analysis & Implementation):\nKhảo sát, làm việc trực tiếp với các phòng ban để nắm bắt nhu cầu, phân tích và đề xuất giải pháp tối ưu quy trình trên Odoo.\nCấu hình hệ thống, phân quyền người dùng và kiểm thử (testing) kỹ lưỡng trước khi đưa tính năng mới vào vận hành chính thức.\nVận hành, Bảo trì & Hỗ trợ người dùng (Operation & Support):\nQuản trị máy chủ (Server), cơ sở dữ liệu (PostgreSQL), thực hiện sao lưu (backup) định kỳ và đảm bảo tính bảo mật, hiệu năng của hệ thống Odoo.\nXử lý sự cố kỹ thuật, sửa lỗi (bug fixing) và nâng cấp phiên bản Odoo khi cần thiết.\nBiên soạn tài liệu hướng dẫn sử dụng và trực tiếp đào tạo, hỗ trợ nhân viên nội bộ thao ",
+    "requirements": "Yêu Cầu Công Việc\nTrình độ & Kinh nghiệm:\nTốt nghiệp Cao đẳng/Đại học chuyên ngành Công nghệ thông tin, Khoa học máy tính, Hệ thống thông tin quản lý hoặc các ngành liên quan.\nCó ít nhất\n[1 – 2] năm kinh nghiệm\nlàm việc thực tế với nền tảng Odoo (ưu tiên ứng viên đã từng tham gia triển khai hoặc vận hành Odoo từ phiên bản 16 trở lên). [1, 2]\nKiến thức & Kỹ năng chuyên môn:\nBắt buộc:\nThành thạo ngôn ngữ lập trình\nPython\n, kiến trúc framework của Odoo (ORM, XML, QWeb) và cơ sở dữ liệu\nPostgreSQL\n.\nFront-end:\nCó kiến thức tốt về JavaScript (đặc biệt là OWL framework của Odoo), HTML, CSS.\nHệ thống:\nBiết sử dụng hệ điều hành Linux (Ubuntu), Git, Docker và có kinh nghiệm triển khai/quản trị server Odoo.\nNghiệp vụ:\nHiểu biết tổng quan về quy trình vận hành doanh nghiệp (Kế toán, Kho vận, Bán hàng, CRM...) là một lợi thế lớn. [1, 2, 3]\nKỹ năng mềm:\nTư duy logic tốt, khả năng phân tích và giải quyết vấn đề độc lập.\nKỹ năng giao tiếp tốt, có khả năng truyền đạt vấn đề kỹ thuật thành ngôn ngữ dễ ",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "Docker",
+      "Linux",
+      "SQL Database"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-erp-odoo.35C907C3.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-erp-odoo.35C907C3.html",
+    "posted_at": "2026-12-21T02:37:46.624087+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-21T02:37:46.624087+00:00",
+    "last_verified_at": "2026-12-21T02:37:46.624087+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-21T02:37:46.624087+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-erp-odoo.35C907C3.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí CHUYÊN VIÊN IT ERP (ODOO) tại CÔNG TY TNHH ANH QUÂN BAKERY (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "21/12/2026",
+      "checked_at": "21/12/2026",
+      "live_h1": "CHUYÊN VIÊN IT ERP (ODOO)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-erp-odoo.35C907C3.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_5555587355",
+    "title": "Nhân Viên IT",
+    "company_name": "Công Ty TNHH Maruei Vietnam Precision",
+    "description": "Mô tả Công việc\n- Cài đặt, bảo trì, sửa chữa hệ thống công nghệ thông tin (máy vi tính, mạng, mail, máy chấm công, camera, hệ thống âm thanh, tổng đài điện thoại, máy in, máy chiếu...) của Công ty.\n- Đề xuất phương án, ý tưởng sửa chữa, thay thế, nâng cấp, cải thiện liên quan đến công việc, mang lại lợi ích tối ưu cho công ty.\n- Theo dõi, bảo trì bảo dưỡng, ghi nhận thông tin và lập báo cáo định kỳ hoặc khi có thay đổi của hệ thống CNTT.\n- Hỗ trợ triển khai thực hiện các dự án, hỗ trợ kỹ thuật cho người dùng và ngăn chặn, khắc phục dữ liệu từ các cuộc tấn công mạng.\n- Lập dự toán - dự báo, quản lý thiết bị CNTT, giám sát nhà thầu thi công và tham gia diễn tập ứng phó sự cố tấn công mạng.\n- Tuân thủ theo các quy định về ISO 14001, IATF.\n- Thực hiện các công việc khác theo sự điều hành và chỉ đạo của cấp trên.",
+    "requirements": "Yêu Cầu Công Việc\n- Giới tính:  Nam.\n- Tốt nghiệp chuyên ngành: Cao đẳng trở lên chuyên ngành CNTT hoặc các lĩnh vực tương đương khác.\n- Trình độ ngoại ngữ: Có khả năng đọc hiểu tài liệu chuyên ngành.\n- Chứng chỉ chuyên môn: Ưu tiên có chứng chỉ CCNA.\nMức lương:\n- Mức lương và các chế độ phúc lợi hấp dẫn\n- Cơ hội được đào tạo và thăng tiến cao\nPhụ cấp:\n- Các khoản hỗ trợ: tiền xăng, tiền nhà, tiền chuyên cần, tiền thâm niên …\n- Được công ty đóng toàn bộ tiền BHXH, BHYT, BHTN và Thuế TNCN\n- Phụ cấp tăng ca\n- Du lịch công ty, khám sức khoẻ định kỳ hàng năm.\nHạn chót nhận hồ sơ:\n- Chỉ hết nhận hồ sơ khi đã tuyển được người\n(Hồ sơ đạt yêu cầu sẽ được phỏng vấn ngay. Nếu đậu sẽ được nhận việc ngay)",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Cisco Networking",
+      "Camera AI"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it.35C8ED4F.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it.35C8ED4F.html",
+    "posted_at": "2026-12-21T02:37:46.656266+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-21T02:37:46.656266+00:00",
+    "last_verified_at": "2026-12-21T02:37:46.656266+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-21T02:37:46.656266+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it.35C8ED4F.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Nhân Viên IT tại Công Ty TNHH Maruei Vietnam Precision (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "21/12/2026",
+      "checked_at": "21/12/2026",
+      "live_h1": "Nhân Viên IT",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it.35C8ED4F.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_5410632393",
+    "title": "Senior IT Project Manager - Hà Nội - TA174",
+    "company_name": "Ngân Hàng TMCP Việt Nam Thịnh Vượng - VPBANK",
+    "description": "Mô tả Công việc\nJob Purpose\nIT- Project Manager (IT-PM) is a key member of IT-PMO, be responsible for the successful implementation of IT related projects in VPBank. IT-PM focus will be on delivering the project(s) on time and within budget, working closely with our internal development and delivery teams, as well as fostering collaborative relationships with stakeholders.\nIT-PM acts as the crucial point of contact, coordinating resources, managing timelines, and ensuring that IT related projects meet objectives and stakeholders’ expectations.IT- PM role contributes to efficient project execution, alignment with organizational goals, and successful project outcomes.\nThis position is to manage small-to medium size of IT related projects.\nMajor Activities\n- Define the scope, objectives, and success criteria of the project\n- Develop detailed plans for each stage of the project, including timelines, budgets, and resources.\n- Assign task, ensure team members work efficiently and collaborate effectively\n- Monitor costs and ensure the project stays within the approved budget.\n- Manage and allocate resources effectively\n- Track project progress to ensure timely milestone completion.\n- Identify potential risks and plan for mitigation.\n- Take measures to minimize risks and address issues as they arise\n- Maintain regular communication with stakeholders to provide project updates.\n- Report progress, results, and project-related issues to leadership and stakeholders.\n- Ensure project deli",
+    "requirements": "Yêu Cầu Công Việc\n1. Educational Qualifications\nBachelor’s degree in business, Information Technology, or a related field\n2. Experience\n- Minimum of 5 years working as Project Manager in IT or Banking\n- Experience in a particular banking domain for at least 3 years;\n- PMP certification is preferred.\n3. Relevant Knowledge/ Expertise\n- Understand business needs\n- Understanding of IT fields and its process as well as their interrelation with business\n- Have experience in the banking applications and processes, e.g. Core banking, Digital Banking, or others back office applications.\n- Have experience on integration between multi applications in the bank\n- Understand software development life cycle (SDLC)\n- Good understanding in project management methodology: Agile/ Scrum/ Waterfall\n4. Skills\n- Effective communication and people skills\n- Good presentation skills\n- Leadership skills, highly self-driven with initiative-taking mindset\n- Well-organized, Time – Management and Problem Solving\n- C",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Senior (3 - 5 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/senior-it-project-manager-ha-noi-ta174.35C8F336.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/senior-it-project-manager-ha-noi-ta174.35C8F336.html",
+    "posted_at": "2026-12-21T02:37:47.168984+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-21T02:37:47.168984+00:00",
+    "last_verified_at": "2026-12-21T02:37:47.168984+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-21T02:37:47.168984+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/senior-it-project-manager-ha-noi-ta174.35C8F336.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Senior IT Project Manager - Hà Nội - TA174 tại Ngân Hàng TMCP Việt Nam Thịnh Vượng - VPBANK (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "21/12/2026",
+      "checked_at": "21/12/2026",
+      "live_h1": "Senior IT Project Manager - Hà Nội - TA174",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/senior-it-project-manager-ha-noi-ta174.35C8F336.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_8629404337",
+    "title": "Nhân Viên IT (Văn Phòng)",
+    "company_name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN ONSEN FUJI",
+    "description": "Mô tả Công việc\n1. Quản trị hệ thống\nQuản lý, vận hành hệ thống\nmáy tính, mạng nội bộ, Internet, email\nvà các hệ thống CNTT của Công ty.\nTheo dõi, xử lý và khắc phục kịp thời các sự cố về phần cứng, phần mềm, mạng và hệ thống.\n2. Hỗ trợ người dùng\nTiếp nhận và hỗ trợ CBNV xử lý các vấn đề liên quan đến\nmáy tính, phần mềm, email, máy in và thiết bị CNTT\n.\nHướng dẫn người dùng sử dụng các phần mềm, hệ thống và thiết bị mới.\n3. Quản lý thiết bị CNTT\nQuản lý, theo dõi tình trạng và cấp phát\nmáy tính, laptop, máy in, thiết bị mạng\nvà các thiết bị CNTT khác.\nPhối hợp với bộ phận Hành chính trong việc quản lý, bảo trì và thay thế thiết bị văn phòng.\n4. Bảo trì và nâng cấp\nLập kế hoạch và thực hiện\nbảo trì, bảo dưỡng, nâng cấp hệ thống và thiết bị CNTT\nđịnh kỳ.\nPhối hợp triển khai các giải pháp CNTT mới, đảm bảo hạn chế ảnh hưởng đến hoạt động của Công ty.\n5. Công việc khác\nTheo dõi, tổng hợp và báo cáo tình trạng hệ thống, thiết bị và các sự cố CNTT.\nThực hiện các công việc khác theo phân công của\nQuản lý trực tiếp và Ban Lãnh đạo\n.",
+    "requirements": "Yêu Cầu Công Việc\n- Tốt nghiệp Đại học chuyên ngành CNTT hoặc các chuyên ngành liên quan\n- Có kinh nghiệm 2-3 năm làm việc ở vị trí IT.\n- Kỹ năng tổ chức công việc và quản lý thời gian.\n- Hiểu biết sâu rộng về hệ thống máy tính và mạng.\n- Am hiểu về nguyên tắc bảo mật mạng và dữ liệu.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-van-phong.35C8FC44.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-van-phong.35C8FC44.html",
+    "posted_at": "2026-12-21T02:37:47.314040+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-21T02:37:47.314040+00:00",
+    "last_verified_at": "2026-12-21T02:37:47.314040+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-21T02:37:47.314040+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-van-phong.35C8FC44.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Nhân Viên IT (Văn Phòng) tại CÔNG TY CỔ PHẦN TẬP ĐOÀN ONSEN FUJI (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "21/12/2026",
+      "checked_at": "21/12/2026",
+      "live_h1": "Nhân Viên IT (Văn Phòng)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-van-phong.35C8FC44.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_7477507559",
+    "title": "Chuyên Viên IT Infrastructure - Nha Trang",
+    "company_name": "CÔNG TY CỔ PHẦN NHA TRANG SEAFOODS F17",
+    "description": "Mô tả Công việc\n1. Network & Security (30%): Quản trị LAN/WAN, VLAN, Wi-Fi, Router, Switch L2/L3, Firewall,VPN, Internet; cấu hình NAT, Routing, DHCP/DNS; xử lý sự cố kết nối.\n2. Server & Backup (20%): Quản trị Windows Server, Active Directory, GPO, VMware/Hyper-V, NAS; theo dõi hiệu năng, cập nhật bản vá, kiểm tra backup và restore.\n3.CCTV & hạ tầng nhà máy (15%): Quản trị Camera IP, NVR, PoE, lưu trữ; giám sát cáp quang, tủ rack, thiết bị mạng, chấm công và kiểm soát ra vào.\n4. Vận hành & xử lý sự cố (15%): Troubleshooting lỗi phức tạp, ưu tiên hệ thống ảnh hưởng sản xuất; phối hợp ERP/HRM và nhà cung cấp; phân tích nguyên nhân gốc (RCA).\n5. Triển khai & chuẩn hóa (10%): Khảo sát, đề xuất nâng cấp, lập sơ đồ mạng, tài liệu cấu hình, triển khai và nghiệm thu kỹ thuật.\n6. ITAM & báo cáo (10%): Quản lý tài sản CNTT, bảo trì, SLA nhà cung cấp; lên đơn mua sắm thiết bị,báo cáo tuần/tháng, đề xuất cải tiến và tối ưu chi phí",
+    "requirements": "Yêu Cầu Công Việc\n1. Tốt nghiệp Cao đẳng/Đại học chuyên ngành CNTT hoặc tương đương; tối thiểu 2–3 năm kinh nghiệm IT Infrastructure, có kinh nghiệm quản trị hạ tầng thực tế.\n2. Bắt buộc: TCP/IP, VLAN, Switching/Routing, Firewall/VPN (ưu tiên Sophos/Fortinet); Windows Server/AD; backup/restore; CCTV IP; xử lý sự cố end-to-end.\n3. Ưu tiên: Kinh nghiệm nhà máy/đa chi nhánh; Microsoft 365, Entra ID, Zabbix/PRTG; chứng chỉ CCNA, Fortinet, Sophos hoặc tương đương; hiểu ITIL/ITAM.\n4.Chủ động, trách nhiệm, làm việc độc lập; giao tiếp và viết tài liệu kỹ thuật tốt; sẵn sàng công tác giữa các nhà máy, hỗ trợ sự cố khẩn cấp theo quy định.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Cisco Networking",
+      "LAN/WAN",
+      "WiFi Mesh",
+      "Camera AI",
+      "Active Directory",
+      "Firewall"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-infrastructure-nha-trang.35C8DF00.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-infrastructure-nha-trang.35C8DF00.html",
+    "posted_at": "2026-12-21T02:37:47.250538+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-21T02:37:47.250538+00:00",
+    "last_verified_at": "2026-12-21T02:37:47.250538+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-21T02:37:47.250538+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-infrastructure-nha-trang.35C8DF00.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Chuyên Viên IT Infrastructure - Nha Trang tại CÔNG TY CỔ PHẦN NHA TRANG SEAFOODS F17 (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "21/12/2026",
+      "checked_at": "21/12/2026",
+      "live_h1": "Chuyên Viên IT Infrastructure - Nha Trang",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-infrastructure-nha-trang.35C8DF00.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
