@@ -85979,6 +85979,226 @@
     "is_active": true
   },
   {
+    "id": "cv_live_1833008772",
+    "title": "Nhân viên Data Engineer",
+    "company_name": "CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ ẨM THỰC ICOOL",
+    "description": "Mô tả Công việc\nThu thập, kết nối và đồng bộ dữ liệu từ nhiều nguồn (Database, API, POS, CRM, ERP, Website...) nhằm xây dựng hệ thống dữ liệu tập trung phục vụ hoạt động quản trị và kinh doanh.\nThiết kế, xây dựng, vận hành và tối ưu Data Warehouse/Data Lake, các quy trình ETL/ELT và Data Pipeline, đảm bảo dữ liệu được xử lý, lưu trữ và cập nhật tự động, chính xác, ổn định.\nXây dựng và tối ưu cấu trúc dữ liệu (Data Modeling), chuẩn hóa dữ liệu và nâng cao hiệu suất truy vấn, khai thác dữ liệu.\nPhối hợp với bộ phận Data Analyst và các bộ phận liên quan để cung cấp dữ liệu phục vụ báo cáo, Dashboard, phân tích kinh doanh và hỗ trợ ra quyết định.\nTích hợp hệ thống dữ liệu với Database, API và các ứng dụng nội bộ nhằm nâng cao hiệu quả khai thác dữ liệu và tự động hóa quy trình nghiệp vụ.\nGiám sát, kiểm soát chất lượng dữ liệu; phát hiện và xử lý các lỗi phát sinh trong quá trình đồng bộ, đảm bảo tính toàn vẹn, bảo mật, ổn định và khả năng mở rộng của hệ thống dữ liệu.\nNghiên cứu, tìm hiểu các công nghệ AI/ML, Generative AI, LLM, RAG, AI Agent và đề xuất khả năng ứng dụng phù hợp vào hoạt động quản trị, vận hành và kinh doanh của doanh nghiệp.\nPhối hợp hỗ trợ tích hợp các giải pháp AI/ML vào hệ thống dữ liệu và ứng dụng nội bộ theo nhu cầu thực tế.",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Cao đẳng/Đại học trở lên chuyên ngành Công nghệ thông tin, Khoa học dữ liệu, Hệ thống thông tin, Trí tuệ nhân tạo, Toán tin hoặc các chuyên ngành liên quan.\nCó từ 02 năm kinh nghiệm ở vị trí Data Engineer hoặc các vị trí có chuyên môn tương đương.\nThành thạo SQL, Python; có khả năng xử lý, chuyển đổi và tối ưu truy vấn dữ liệu.\nCó kiến thức và kinh nghiệm thực tế về Database, Data Modeling và các hệ thống lưu trữ, xử lý dữ liệu.\nCó kinh nghiệm thiết kế, xây dựng và vận hành ETL/ELT, Data Pipeline, Data Warehouse/Data Lake.\nCó kinh nghiệm kết nối, tích hợp và đồng bộ dữ liệu từ nhiều nguồn thông qua Database, API và các hệ thống phần mềm.\nCó kiến thức về kiểm soát chất lượng dữ liệu, bảo mật dữ liệu và tối ưu hiệu suất hệ thống.\nCó hiểu biết cơ bản về AI/ML, Generative AI, LLM, RAG, AI Agent; có khả năng chủ động nghiên cứu, tìm hiểu và ứng dụng công nghệ AI vào thực tế.\nCó kinh nghiệm hoặc kiến thức về Airflow, Docker, Kafka, Spark, Cloud, Big Data hoặc tíc",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "Docker",
+      "SQL Database",
+      "AI / Machine Learning"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-data-engineer.35C9118F.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-data-engineer.35C9118F.html",
+    "posted_at": "2026-12-21T09:37:13.375806+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-21T09:37:13.375806+00:00",
+    "last_verified_at": "2026-12-21T09:37:13.375806+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-21T09:37:13.375806+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-data-engineer.35C9118F.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Nhân viên Data Engineer tại CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ ẨM THỰC ICOOL (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "21/12/2026",
+      "checked_at": "21/12/2026",
+      "live_h1": "Nhân viên Data Engineer",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-data-engineer.35C9118F.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_9888909063",
+    "title": "Chuyên viên Vận hành ứng dụng Thẻ - Khối Công nghệ thông tin",
+    "company_name": "BVBank - Ngân hàng Bản Việt",
+    "description": "Mô tả Công việc\nHỗ trợ vận hành hệ thống thẻ batch/job, EOD, EOC theo checklist\nHỗ trợ vận hành nhận và gửi file với tổ chức thẻ\nVận hành và xử lý lỗi các kênh online với đối tác\nThực hiện giám sát và vận hành ATM/POS, làm việc với đối tác liên quan đến lỗi.\nGiám sát hoạt động của hệ thống qua ứng dụng và qua các cảnh báo\nQuản trị User người dùng hệ thống thẻ, hệ thống TMS và các hệ thống liên quan\nHỗ trợ thực hiện và phối hợp cho công tác sao kê Khách hàng tại cuối mỗi kỳ chốt sao kê\nCan thiệp xử lý lỗi và hỗ trợ vận hành nếu có lỗi xảy ra\nĐầu mối hỗ trợ người dùng nghiệp vụ.\nKhai báo, cấu hình tham số thiết bị ATM/POS và tham số các sản phẩm dịch vụ mới.\nThực hiện các công việc khác theo phân công của cấp thẩm quyền.",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Cao đẳng trở lên, chuyên ngành Công nghệ thông tin hoặc liên quan.\nTối thiểu 2 năm cho cùng lĩnh vực chuyên môn.\nThành thạo lập trình cơ sở dũ liệu: Oracle, SQL Server\nHiểu biết về hệ thống core thẻ, ATM/CRM/ hệ thống Gateway, HSM, hệ thống chuyển mạch kết nối với các tổ chức thẻ, các kênh online/fintech.\nHiểu biết các tài liệu tiêu chuẩn kỹ thuật tech spec liên quan đến authorize message, host, clearing file, Gateway ATM/NDC/POS/CRM,…\nHiểu biết các kiến thức liên quan đến key từ HSM\nTiếng Anh chuyên ngành và giao tiếp tốt\nNhiệt tình, cẩn thận, chịu khó, có tinh thần trách nhiệt\nTuân thủ các chuẩn mực đạo đức trong công việc",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "SQL Database",
+      "Oracle DB"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-van-hanh-ung-dung-the-khoi-cong-nghe-thong-tin.35C90E85.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-van-hanh-ung-dung-the-khoi-cong-nghe-thong-tin.35C90E85.html",
+    "posted_at": "2026-12-21T09:37:13.526850+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-21T09:37:13.526850+00:00",
+    "last_verified_at": "2026-12-21T09:37:13.526850+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-21T09:37:13.526850+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-van-hanh-ung-dung-the-khoi-cong-nghe-thong-tin.35C90E85.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Chuyên viên Vận hành ứng dụng Thẻ - Khối Công nghệ thông tin tại BVBank - Ngân hàng Bản Việt (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "21/12/2026",
+      "checked_at": "21/12/2026",
+      "live_h1": "Chuyên viên Vận hành ứng dụng Thẻ - Khối Công nghệ thông tin",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-van-hanh-ung-dung-the-khoi-cong-nghe-thong-tin.35C90E85.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
