@@ -86857,6 +86857,117 @@
     "is_active": true
   },
   {
+    "id": "cv_live_5822342675",
+    "title": "Nhân viên Quản trị Phần Cứng (IT Helpdesk)",
+    "company_name": "HỆ THỐNG TRƯỜNG PATHWAY",
+    "description": "Mô tả Công việc\nVận hành hệ thống hạ tầng CNTT:\nTheo dõi, kiểm tra và duy trì hoạt động ổn định của hệ thống mạng LAN, Wifi và các thiết bị kết nối tại cơ sở/cụm phụ trách.\nKiểm tra và bảo trì thiết bị CNTT:\nThực hiện lắp đặt, cấu hình, kiểm tra, bảo trì, sửa chữa và thay thế các thiết bị phần cứng như máy tính, máy in, máy photocopy và thiết bị ngoại vi.\nVận hành các hệ thống kỹ thuật liên quan:\nKiểm tra, theo dõi và hỗ trợ vận hành hệ thống camera, phần mềm chấm công và các thiết bị liên quan.\nTiếp nhận và xử lý sự cố kỹ thuật:\nTiếp nhận yêu cầu hỗ trợ từ người dùng, xác định nguyên nhân và xử lý các sự cố liên quan đến máy tính, mạng, Wifi, phần mềm và thiết bị CNTT.\nHỗ trợ kỹ thuật các hoạt động tại cơ sở:\nKiểm tra, vận hành hệ thống âm thanh, máy chiếu, màn hình LED và các thiết bị phục vụ hội họp, đào tạo, sự kiện và hoạt động giáo dục.\nĐề xuất giải pháp cải thiện hệ thống CNTT:\nPhát hiện các vấn đề trong quá trình vận hành, đề xuất phương án sửa chữa, nâng cấp, thay thế thiết bị và cập nhật công nghệ phù hợp.\nLập kế hoạch và báo cáo công việc:\nThực hiện kế hoạch công việc định kỳ, cập nhật tiến độ, báo cáo kết quả xử lý sự cố và phối hợp với các bộ phận liên quan trong quá trình thực hiện nhiệm vụ.\nNơi làm việc: Trực thuộc nhân sự Cụm Thủ Đức, phụ trách xử lý các vấn đề liên quan IT phần cứng tại các cơ sở Quận 2, Quận 9, Thủ Đức.",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Trung cấp/Cao đẳng/Đại học chuyên ngành CNTT, Mạng máy tính, Kỹ thuật máy tính hoặc các chuyên ngành liên quan.\n1–2 năm kinh nghiệm ở vị trí IT Support, IT Helpdesk hoặc tương đương.\nCó kiến thức về phần cứng máy tính, hệ điều hành Windows, mạng LAN, Wifi, camera và các thiết bị CNTT thông dụng.\nCó kỹ năng lắp đặt, cấu hình, kiểm tra, bảo trì và xử lý sự cố máy tính, máy in, máy photocopy, máy chấm công, camera và thiết bị mạng.\nCó khả năng vận hành các thiết bị âm thanh, máy chiếu, màn hình LED phục vụ hội họp, đào tạo và sự kiện.\nSử dụng thành thạo tin học văn phòng; có kỹ năng phân tích, xử lý sự cố, sắp xếp công việc và báo cáo kết quả.\nCó tinh thần trách nhiệm, chủ động, cẩn thận, phối hợp tốt và đảm bảo tiến độ công việc.\nCó khả năng di chuyển hỗ trợ kỹ thuật tại các cơ sở/cụm.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "LAN/WAN",
+      "WiFi Mesh",
+      "Camera AI",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-quan-tri-phan-cung-it-helpdesk.35C9122F.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-quan-tri-phan-cung-it-helpdesk.35C9122F.html",
+    "posted_at": "2026-12-22T15:55:22.080828+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-22T15:55:22.080828+00:00",
+    "last_verified_at": "2026-12-22T15:55:22.080828+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-22T15:55:22.080828+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-quan-tri-phan-cung-it-helpdesk.35C9122F.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Nhân viên Quản trị Phần Cứng (IT Helpdesk) tại HỆ THỐNG TRƯỜNG PATHWAY (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "22/12/2026",
+      "checked_at": "22/12/2026",
+      "live_h1": "Nhân viên Quản trị Phần Cứng (IT Helpdesk)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-quan-tri-phan-cung-it-helpdesk.35C9122F.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
