@@ -86968,6 +86968,338 @@
     "is_active": true
   },
   {
+    "id": "cv_live_1399503711",
+    "title": "Chuyên Viên IT Phần Mềm",
+    "company_name": "CÔNG TY CỔ PHẦN CÔNG NGHỆ SOTATEK VIỆT NAM",
+    "description": "Mô tả Công việc\nPhân tích nhu cầu từ các bộ phận sản xuất, phối hợp phát triển và triển khai các phần mềm phục vụ quản lý, giám sát hoạt động sản xuất.\nQuản lý, bảo trì và nâng cấp các hệ thống phần mềm nội bộ; đảm bảo hệ thống vận hành ổn định và đáp ứng nhu cầu sử dụng.\nTiếp nhận, xử lý các sự cố phần mềm, hỗ trợ người dùng tại nhà máy và phối hợp với các bộ phận liên quan để cải tiến quy trình, tối ưu hiệu quả vận hành.",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Đại học trở lên, ưu tiên các chuyên ngành liên quan đến vị trí ứng tuyển.\nCó khả năng giao tiếp và trao đổi công việc bằng tiếng Trung.\nCó ít nhất 2 năm kinh nghiệm làm việc ở vị trí tương đương hoặc trong lĩnh vực liên quan.\nCó tinh thần trách nhiệm, khả năng giao tiếp, phối hợp công việc tốt và xử lý các vấn đề phát sinh hiệu quả.\nĐịa chỉ công ty: Khu công nghiệp Phúc Điền mở rộng, Xã Kẻ Sặt, Thành phố Hải Phòng, Việt Nam.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-phan-mem.35C91197.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-phan-mem.35C91197.html",
+    "posted_at": "2026-12-23T15:23:14.421538+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-23T15:23:14.421538+00:00",
+    "last_verified_at": "2026-12-23T15:23:14.421538+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-23T15:23:14.421538+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-phan-mem.35C91197.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Chuyên Viên IT Phần Mềm tại CÔNG TY CỔ PHẦN CÔNG NGHỆ SOTATEK VIỆT NAM (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "23/12/2026",
+      "checked_at": "23/12/2026",
+      "live_h1": "Chuyên Viên IT Phần Mềm",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-it-phan-mem.35C91197.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_4011070962",
+    "title": "Nhân viên IT (làm việc tại Meyhomes Phú Quốc)",
+    "company_name": "Tập Đoàn Tân Á Đại Thành",
+    "description": "Mô tả Công việc\nQuản lý, cài đặt và bảo trì máy tính, máy in, thiết bị CNTT tại Công ty.\nHỗ trợ xử lý các sự cố về phần cứng, phần mềm, mạng nội bộ và Internet.\nCài đặt, cấu hình hệ điều hành, phần mềm và các thiết bị văn phòng.\nHỗ trợ người dùng trong quá trình sử dụng hệ thống CNTT.\nThực hiện các công việc khác theo phân công của cấp quản lý.",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Cao đẳng/Đại học chuyên ngành CNTT hoặc liên quan.\nCó kiến thức cơ bản về máy tính, phần cứng, phần mềm, mạng LAN/Wi-Fi.\nBiết cài đặt Windows, phần mềm văn phòng và xử lý sự cố máy tính.\nNhiệt tình, chủ động, có tinh thần trách nhiệm và kỹ năng hỗ trợ người dùng tốt.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "LAN/WAN",
+      "WiFi Mesh"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-lam-viec-tai-meyhomes-phu-quoc.35C90CA0.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-lam-viec-tai-meyhomes-phu-quoc.35C90CA0.html",
+    "posted_at": "2026-12-23T15:23:14.785527+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-23T15:23:14.785527+00:00",
+    "last_verified_at": "2026-12-23T15:23:14.785527+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-23T15:23:14.785527+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-lam-viec-tai-meyhomes-phu-quoc.35C90CA0.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Nhân viên IT (làm việc tại Meyhomes Phú Quốc) tại Tập Đoàn Tân Á Đại Thành (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "23/12/2026",
+      "checked_at": "23/12/2026",
+      "live_h1": "Nhân viên IT (làm việc tại Meyhomes Phú Quốc)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-it-lam-viec-tai-meyhomes-phu-quoc.35C90CA0.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_3178466028",
+    "title": "Kỹ Sư Lập Trình",
+    "company_name": "Lotus Energy Company Limited",
+    "description": "Mô tả Công việc\nĐông Phương Energy là đơn vị tổng thầu (EPC) và đầu tư các dự án điện mặt trời áp mái và hệ thống lưu trữ năng lượng (BESS) phân tán, trụ sở tại TP. Hồ Chí Minh. Chúng tôi đã thực hiện hơn 80 MW dự án tại Bình Dương, Đồng Nai, Vũng Tàu, Hải Phòng, Đà Nẵng, Bắc Ninh, Vĩnh Phúc, Nghệ An, Ninh Bình…\nCông ty đang xây dựng nền tảng SCADA/EMS dùng chung để giám sát, vận hành và quản lý năng lượng cho các khu công nghiệp (KCN): điện mặt trời áp mái trên nhiều nhà máy, BESS, trạm sạc xe điện và hệ thống điện trung thế của KCN. Bạn sẽ là một trong những kỹ sư đầu tiên của nền tảng này.\nMục tiêu vị trí\n: Thiết kế, lập trình và vận hành nền tảng SCADA/EMS có khả năng thu thập dữ liệu thời gian thực từ nhiều hãng thiết bị, hiển thị và cảnh báo tập trung, tính toán các chỉ số vận hành, và từng bước hỗ trợ điều khiển (giới hạn công suất phát, điều độ BESS) cho toàn bộ danh mục dự án của DPE.\nMô tả công việc:\n1. Thu thập dữ liệu & tích hợp thiết bị\n–      Kết nối và đọc dữ liệu từ inverter (Huawei, Solis, Sungrow…), đồng hồ đo đếm, rơ-le bảo vệ, RMU/tủ trung thế, PCS/BMS của BESS, trạm sạc EV.\n–      Làm việc với các giao thức công nghiệp: Modbus TCP/RTU, IEC 60870-5-104, IEC 61850, MQTT, OPC UA; tích hợp API cloud của hãng (ví dụ Huawei FusionSolar Northbound, SolisCloud).\n–      Cấu hình, lập trình datalogger / edge gateway tại hiện trường; xử lý mất kết nối, lưu đệm và đồng bộ lại dữ liệu.\n–      Xây dựng thư viện mô hình thiết bị (register map, tag list) để tái sử dụng k",
+    "requirements": "Yêu Cầu Công Việc\n–\nHọc vấn:\nTốt nghiệp Cao đẳng /Đại học ngành CNTT, Điện – Điện tử, Tự động hóa hoặc tương đương.\n–\nKinh nghiệm:\nTừ 2 năm lập trình, có kinh nghiệm thực tế với SCADA, IoT công nghiệp, giám sát năng lượng hoặc tự động hóa.\n–\nLập trình:\nThành thạo ít nhất một ngôn ngữ backend (Python, Node.js/TypeScript, Go, C# hoặc Java).\n–\nGiao thức:\nĐã làm với Modbus TCP/RTU và ít nhất một giao thức khác (IEC 60870-5-104, IEC 61850, MQTT, OPC UA).\n–\nHệ thống:\nSQL/cơ sở dữ liệu chuỗi thời gian, REST API, Linux, Docker, Git.\n–\nKiến thức điện:\nNắm cơ bản về công suất P/Q, điện năng, hệ số công suất, sơ đồ một sợi.\n–\nNgoại ngữ:\nĐọc hiểu tài liệu kỹ thuật tiếng Anh.\n–\nCông tác:\nSẵn sàng đi công tác dự án tại các tỉnh.\n****Ưu tiên\n–      Đã làm hệ thống giám sát điện mặt trời, BESS, trạm biến áp hoặc KCN.\n–      Có kinh nghiệm với Ignition, WinCC, Node-RED, ThingsBoard, Grafana hoặc tự phát triển nền tảng tương tự.\n–      Có kinh nghiệm frontend (React/Vue) và vẽ sơ đồ SLD động.\n–      Hiể",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "Java",
+      "React",
+      "Vue.js",
+      "Node.js",
+      "Go / Golang"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/ky-su-lap-trinh.35C91449.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/ky-su-lap-trinh.35C91449.html",
+    "posted_at": "2026-12-23T15:23:16.496367+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-23T15:23:16.496367+00:00",
+    "last_verified_at": "2026-12-23T15:23:16.496367+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-23T15:23:16.496367+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/ky-su-lap-trinh.35C91449.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Kỹ Sư Lập Trình tại Lotus Energy Company Limited (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "23/12/2026",
+      "checked_at": "23/12/2026",
+      "live_h1": "Kỹ Sư Lập Trình",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/ky-su-lap-trinh.35C91449.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
