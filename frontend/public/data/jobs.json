@@ -87300,6 +87300,447 @@
     "is_active": true
   },
   {
+    "id": "cv_live_5314159424",
+    "title": "Chuyên viên Bảo mật Công nghệ thông tin - Khối Công nghệ thông tin",
+    "company_name": "BVBank - Ngân hàng Bản Việt",
+    "description": "Mô tả Công việc\nTriển khai, vận hành và giám sát các hệ thống bảo mật (SIEM, IDS/IPS, DLP) nhằm phát hiện và ngăn chặn các cuộc tấn công mạng.\nThực hiện phân tích sâu về các sự cố bảo mật, xác định nguyên nhân gốc rễ và đề xuất biện pháp khắc phục.\nKiểm tra, đánh giá và cập nhật các chính sách và quy trình bảo mật, nhằm bảo vệ hệ thống và dữ liệu của ngân hàng.\nTham gia nghiên cứu, đề xuất và triển khai các giải pháp bảo mật mới phù hợp với chiến lược bảo mật của ngân hàng.\nTương tác với các đội ngũ phát triển, vận hành và hạ tầng để đảm bảo rằng các thay đổi hệ thống được tuân thủ theo quy chuẩn bảo mật.\nThực hiện các hoạt động kiểm tra xâm nhập định kỳ, đánh giá lỗ hổng, và xây dựng biện pháp bảo vệ.\nCập nhật tài liệu và hướng dẫn bảo mật cho các hệ thống, và đào tạo nhân viên mới trong nhóm.\nGiám sát việc tuân thủ các chính sách an toàn thông tin từ các bên liên quan và báo cáo kết quả định kỳ cho cấp quản lý.\nThực hiện các công việc khác theo phân công của cấp thẩm quyền.",
+    "requirements": "Yêu Cầu Công Việc\nBằng cấp/Chứng chỉ:\nĐại học ngành CNTT, An toàn Thông tin, hoặc tương đương.\nCó các chứng chỉ bảo mật như CEH, CompTIA Security+, hoặc tương đương\nKiến thức:\nAm hiểu sâu về bảo mật mạng, bao gồm cấu hình và quản lý các thiết bị an ninh như firewall, IDS/IPS, và VPN.\nCó kiến thức về các giao thức mạng (TCP/IP, HTTP, SSL/TLS) và các phương pháp tấn công phổ biến.\nKinh nghiệm:\nTối thiểu 2 năm kinh nghiệm làm việc trong lĩnh vực bảo mật thông tin, đặc biệt là quản lý và vận hành các hệ thống bảo mật.\nĐã có kinh nghiệm xử lý các sự cố an ninh và thực hiện kiểm tra xâm nhập cho các hệ thống lớn.\nĐã từng tham gia vào các dự án triển khai hệ thống bảo mật lớn và phức tạp.\nKỹ năng:\nKỹ năng phân tích log, điều tra và xử lý sự cố bảo mật chuyên sâu.\nKỹ năng nghiên cứu, tìm hiểu về các công nghệ bảo mật mới nhất và ứng dụng chúng vào hệ thống của tổ chức.\nKỹ năng giao tiếp tốt, có thể trình bày kết quả phân tích và đề xuất bảo mật cho lãnh đạo và các bên liên quan.\nThành thạo sử ",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Firewall"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-bao-mat-cong-nghe-thong-tin-khoi-cong-nghe-thong-tin.35C90E84.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-bao-mat-cong-nghe-thong-tin-khoi-cong-nghe-thong-tin.35C90E84.html",
+    "posted_at": "2026-12-24T07:28:19.853454+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-24T07:28:19.853454+00:00",
+    "last_verified_at": "2026-12-24T07:28:19.853454+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-24T07:28:19.853454+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-bao-mat-cong-nghe-thong-tin-khoi-cong-nghe-thong-tin.35C90E84.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Chuyên viên Bảo mật Công nghệ thông tin - Khối Công nghệ thông tin tại BVBank - Ngân hàng Bản Việt (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "24/12/2026",
+      "checked_at": "24/12/2026",
+      "live_h1": "Chuyên viên Bảo mật Công nghệ thông tin - Khối Công nghệ thông tin",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-bao-mat-cong-nghe-thong-tin-khoi-cong-nghe-thong-tin.35C90E84.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_3171128175",
+    "title": "Junior SAP & IT Infrastructure consultant",
+    "company_name": "Teamwork Vietnam Ltd",
+    "description": "Mô tả Công việc\nAre you passionate about IT infrastructure, operating systems, databases, and emerging technologies? Do you enjoy understanding how complex IT systems work and solving technical challenges?\nWould you like to develop your expertise in enterprise IT environments, SAP technologies, and cloud platforms?\nWe are looking for a\nJunior SAP & IT Infrastructure Consultant\nto join our technical team.\nThis position is an excellent opportunity for young IT professionals and recent graduates who want to build a career in IT infrastructure and enterprise technologies.\nYour Role and Responsibilities\nWorking closely with experienced colleagues and technical teams, you will participate in the administration, maintenance, and evolution of our IT infrastructure and SAP environments.\nYour responsibilities will progressively include:\nIT Infrastructure & System Administration\nAdminister, maintain, and troubleshoot operating systems, particularly Windows Server and Linux/UNIX environments.\nMonitor system performance, availability, and resource utilization.\nInvestigate and resolve technical incidents and infrastructure issues.\nDevelop your knowledge of virtualization, networking, storage, and infrastructure technologies.\nParticipate in infrastructure improvements and automation initiatives.\nDatabase Administration\nSupport and maintain enterprise databases such as Microsoft SQL Server, Oracle, DB2, and SAP HANA.\nLearn database monitoring, administration, backup, recovery, and performanc",
+    "requirements": "Yêu Cầu Công Việc\nWe are looking for potential, technical curiosity, and a strong foundation in IT rather than extensive professional experience.\nEducation & Technical Skills\nBachelor's degree or higher in Computer Science, Information Technology, Computer Engineering, or a related field.\nGood understanding of IT fundamentals, including operating systems, networking, and computer architecture.\nHands-on experience or academic knowledge of at least one operating system: Windows, Linux, or UNIX.\nBasic knowledge of databases and SQL.\nFamiliarity with scripting languages such as PowerShell, Bash, or Python is an advantage.\nKnowledge of virtualization technologies, networking, or cloud platforms (AWS, Azure, etc.) is a plus.\nFamiliarity with SQL Server, Oracle, DB2, or SAP HANA is an advantage.\nPrevious SAP experience is welcome but absolutely not required.\nMost importantly, you should have:\nA genuine interest in IT infrastructure and enterprise technologies.\nStrong logical and analytical th",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "AWS",
+      "Azure",
+      "Linux",
+      "SQL Database",
+      "Oracle DB"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/junior-sap-it-infrastructure-consultant.35C915FE.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/junior-sap-it-infrastructure-consultant.35C915FE.html",
+    "posted_at": "2026-12-24T07:28:17.705817+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-24T07:28:17.705817+00:00",
+    "last_verified_at": "2026-12-24T07:28:17.705817+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-24T07:28:17.705817+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/junior-sap-it-infrastructure-consultant.35C915FE.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Junior SAP & IT Infrastructure consultant tại Teamwork Vietnam Ltd (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "24/12/2026",
+      "checked_at": "24/12/2026",
+      "live_h1": "Junior SAP & IT Infrastructure consultant",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/junior-sap-it-infrastructure-consultant.35C915FE.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_9187224274",
+    "title": "Nhân viên phát triển hệ thống",
+    "company_name": "Công ty TNHH Sài Gòn Stec",
+    "description": "Mô tả Công việc\n・Cài đặt máy tính\n・Cài đặt phần mềm ứng dụng\n・Triển khai hệ thống mạng\n・ Kiểm tra máy tính định kỳ\n・Bảo trì hệ thống mạng, máy tính, máy in, thiết bị truyền thông\n・Backup dữ liệu",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp đại học IT và các chuyên ngành liên quan\nCó ít nhất 1 năm kinh nghiệm bảo trì mạng máy tính\nTiếng Anh giao tiếp, đọc hiểu tài liệu tiếng Anh\nSử dụng thành thạo MS Office và phần mềm liên quan\n・Tư duy logic, kỹ năng phán đoán, giải quyết vấn đề\n・Kiến thức về hệ thống mạng",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-phat-trien-he-thong.35C915DC.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-phat-trien-he-thong.35C915DC.html",
+    "posted_at": "2026-12-24T07:28:18.086684+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-24T07:28:18.086684+00:00",
+    "last_verified_at": "2026-12-24T07:28:18.086684+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-24T07:28:18.086684+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-phat-trien-he-thong.35C915DC.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Nhân viên phát triển hệ thống tại Công ty TNHH Sài Gòn Stec (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "24/12/2026",
+      "checked_at": "24/12/2026",
+      "live_h1": "Nhân viên phát triển hệ thống",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-phat-trien-he-thong.35C915DC.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_1866151214",
+    "title": "Chuyên viên chính/Chuyên viên Quản trị Mạng - Khối Công nghệ thông tin",
+    "company_name": "BVBank - Ngân hàng Bản Việt",
+    "description": "Mô tả Công việc\nCài đặt, nâng cấp cấu hình, tối ưu, vận hành phần cứng và phần mềm các thiết bị mạng (WAN/LAN/SWITCHCORE, ...), các thiết bị bảo mật (Firewall, IPS/IDS, APT, NAC, …). Khắc phục hệ thống mạng/bảo mật khi có lỗi xảy ra\nLập lịch bảo trì các thiết bị/phần mềm mạng\nThường xuyên backup cấu hình thiết bị mạng/bảo mật\nTạo tài liệu hướng dẫn chi tiết liên quan đến các thiết bị/phần mềm đang vận hành\nPhối hợp với các thành viên trong nhóm hoàn thành tốt các công việc liên quan vận hành xử lý sự cố\nHỗ trợ các dự án của nhóm, các dự án được phân công\nBáo cáo định kỳ hoạt động hệ thống mạng hàng tháng cho cấp trên trực tiếp Kiểm kê tài sản thiết bị mạng/bảo mật định kỳ\nThực hiện các công việc khác theo phân công của cấp thẩm quyền.",
+    "requirements": "Yêu Cầu Công Việc\nTốt nghiệp Đại học, chuyên ngành CNTT;\n02 năm kinh nghiệm\nchuyên môn hoặc tương đương;\nƯu tiên có chứng chỉ … MCSA, MCSE, CCNA, CCNP, CEH, Security+ …;\nKiến thức nền tảng vững chắc về giao thức TCP/IP và dịch vụ mạng;\nHiểu rõ về các hệ thống giám sát, theo dõi, phân tích kết nối/lưu lượng dữ liệu qua đường truyền mạng;\nHiểu rõ được cấu hình, tính năng, an toàn bảo mật của các thiết bị mạng/bảo mật;\nCó tinh thần trách nhiệm.\nNăng động, nhiệt tình, không ngại khó.\nTrung thực, cẩn thận, chính xác\nChịu khó học tập trao dồi chuyên môn, chịu được áp lực công việc.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Cisco Networking",
+      "LAN/WAN",
+      "Firewall"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-chinh-chuyen-vien-quan-tri-mang-khoi-cong-nghe-thong-tin.35C90FEC.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-chinh-chuyen-vien-quan-tri-mang-khoi-cong-nghe-thong-tin.35C90FEC.html",
+    "posted_at": "2026-12-24T07:28:29.750873+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-24T07:28:29.750873+00:00",
+    "last_verified_at": "2026-12-24T07:28:29.750873+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-24T07:28:29.750873+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-chinh-chuyen-vien-quan-tri-mang-khoi-cong-nghe-thong-tin.35C90FEC.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Chuyên viên chính/Chuyên viên Quản trị Mạng - Khối Công nghệ thông tin tại BVBank - Ngân hàng Bản Việt (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "24/12/2026",
+      "checked_at": "24/12/2026",
+      "live_h1": "Chuyên viên chính/Chuyên viên Quản trị Mạng - Khối Công nghệ thông tin",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-chinh-chuyen-vien-quan-tri-mang-khoi-cong-nghe-thong-tin.35C90FEC.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
