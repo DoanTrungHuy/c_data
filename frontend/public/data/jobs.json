@@ -87741,6 +87741,119 @@
     "is_active": true
   },
   {
+    "id": "cv_live_9297043214",
+    "title": "Devops",
+    "company_name": "Công Ty Cổ Phần Vacxin Việt Nam",
+    "description": "Mô tả Công việc\n· Quản trị hệ thống ảo hóa trên nền tảng VMWare vSphere.\n· Quản trị hệ thống mạng switch, router, firewall…\n· Thiết lập và duy trì hệ thống tự động hóa liên tục (CI/CD) để triển khai ứng dụng một cách tự động và liên tục.\n· Xây dựng và duy trì các pipeline CI/CD cho phát triển, kiểm thử và sản xuất.\n· Quản lý và giám sát hệ thống để đảm bảo hiệu suất, sẵn sàng và ổn định.\n· Triển khai và quản lý các công cụ DevOps như Docker, Kubernetes, Jenkins, Ansible, Terraform, và các công cụ tương tự.\n· Tối ưu hóa quá trình phát triển và triển khai bằng cách tự động hóa các quy trình.\n· Thực hiện giám sát, bảo mật và sao lưu hệ thống để đảm bảo an toàn và bảo mật dữ liệu.\n· Hỗ trợ và tư vấn cho các nhóm phát triển về các vấn đề liên quan đến môi trường phát triển và triển khai.\n· Xây dựng các quy trình liên quan đến hệ thống công nghệ thông tin.\n· Thực hiện các công việc khác theo sự phân công của các cấp quản lý.",
+    "requirements": "Yêu Cầu Công Việc\n·       Tốt nghiệp CĐ/ĐH chuyên ngành Công nghệ thông tin\n·       Kinh nghiệm làm việc trong môi trường DevOps và quản lý hệ thống.\n·       Kiến thức nền tảng vững chắc về giao thức TCP/IP và dịch vụ mạng.\n·       Có kiến thức sâu về các hệ điều hành CentOS/Red Hat Enterprise Linux và Window Server\n·       Có kinh nghiệm làm việc ít nhất với một trong các hệ thống Database: MySQL, Postgres, MS SQL\n·       Có kinh nghiệm hoặc hiểu biết với các hệ thống NoSQL: Redis, Elasticsearch, MongoDB và các hệ thống Message broker: Kafka, RabbitMQ\n·       Có kinh nghiệm làm việc với các ngôn ngữ Bash script, Python, Powershell\n·       Có kinh nghiệm làm việc với các Hệ thống Proxy/Load balancer: Haproxy, Nginx, Api Gateway\n·       Có kiến thức hoặc kinh nghiệm về Docker/K8S, Git, Gitlab, Puppet, Ansible, CI/CD là lợi thế\n·       Có tư duy tối ưu hệ thống, logic tốt, tìm hiểu công nghệ mới nhanh chóng\n·       Có khả năng đọc hiểu tài liệu tiếng Anh chuyên ngành\n·       Hiểu biết vữ",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "CI/CD DevOps",
+      "Linux",
+      "SQL Database"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/devops.35C91564.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/devops.35C91564.html",
+    "posted_at": "2026-12-24T15:04:56.701896+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-24T15:04:56.701896+00:00",
+    "last_verified_at": "2026-12-24T15:04:56.701896+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-24T15:04:56.701896+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/devops.35C91564.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Devops tại Công Ty Cổ Phần Vacxin Việt Nam (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "24/12/2026",
+      "checked_at": "24/12/2026",
+      "live_h1": "Devops",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/devops.35C91564.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
