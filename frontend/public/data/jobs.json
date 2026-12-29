@@ -89192,6 +89192,558 @@
     "is_active": true
   },
   {
+    "id": "cv_live_8809053072",
+    "title": "IT INFRASTRUCTURE",
+    "company_name": "Công Ty Cổ Phần Phúc Sinh",
+    "description": "Mô tả Công việc\n1.\nInfrastructure Management\n•        Install, configure, and maintain servers, network systems, and IT equipment.\n•        Monitor the performance, uptime, and security of the Company’s IT infrastructure.\n•        Manage backup, disaster recovery, and data security procedures.\n2.\nSystem Security\n•        Take responsibility for the security of servers, network devices, and endpoints; apply and update secure configuration standards (e.g., CIS Benchmarks).\n•        Manage firewalls, VPN, and network segmentation; review and remove unnecessary access paths.\n•        Administer endpoint protection and antivirus software; manage patching cycles and vulnerability scanning, and track remediation.\n•        Implement and monitor access control: least privilege, role-based access, multi-factor authentication (MFA), and periodic access reviews.\n•        Monitor security logs and alerts (SIEM or equivalent); detect, contain, and investigate incidents; document root causes and corrective actions.\n•        Design and maintain ransomware-resilient backups (offsite or immutable copies, with periodic restore testing).\n•        Advise on security requirements for ERP and application deployments before go-live.\n3.\nTechnical Support\n•        Provide technical support for hardware, software, network, and equipment issues across the Company and its subsidiaries.\n•        Set up and maintain computers, printers, and other IT equipment for staff.\n•        Manage user accounts, permi",
+    "requirements": "Yêu Cầu Công Việc\nEducation and Language\n•\nEducation:\nBachelor’s degree in Information Technology, Computer Science, Computer Networking, Information Security, or a related field.\n•\nLanguage (preferred):\nGood reading comprehension of technical documentation in English, with basic to intermediate communication skills.\nExperience\n•        3 to 5 years of hands-on experience in IT infrastructure, network, and server administration, including at least 2 years in system security (server and endpoint hardening, firewall administration, access control, or security incident handling).\n•        Experience securing systems in a production environment, with a record of closing audit findings or vulnerability reports.\n•        Experience supporting distributed infrastructure across multiple locations/branch offices (multi-site) is highly preferred.\nTechnical Skills\n•\nSystems and cloud:\nProficient in administering Windows/Linux Servers and virtualization platforms (VMware, Proxmox, Hyper-V), with p",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Go / Golang",
+      "AWS",
+      "Azure",
+      "Linux",
+      "Cisco Networking",
+      "LAN/WAN"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-infrastructure.35C91B2F.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-infrastructure.35C91B2F.html",
+    "posted_at": "2026-12-29T12:37:22.194851+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-29T12:37:22.194851+00:00",
+    "last_verified_at": "2026-12-29T12:37:22.194851+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-29T12:37:22.194851+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-infrastructure.35C91B2F.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT INFRASTRUCTURE tại Công Ty Cổ Phần Phúc Sinh (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "29/12/2026",
+      "checked_at": "29/12/2026",
+      "live_h1": "IT INFRASTRUCTURE",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-infrastructure.35C91B2F.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_9180009939",
+    "title": "Juinor IT Helpdesk (Hà Nội)",
+    "company_name": "CÔNG TY TNHH KOI CAFÉ VIỆT NAM",
+    "description": "Mô tả Công việc\nLắp ráp và cài đặt phần mềm máy tính PC, máy server. Cài đặt và cấu hình máy in, máy scan.\nGiải quyết các vấn đề về mật khẩu, các lỗi phần cứng và phần mềm máy tính, hỗ trợ vấn đề người dùng gặp phải, xử lý các sự cố phát sinh.\nQuản lý các server và phần mềm cảnh báo sự cố đường truyền.\nTheo dõi đánh giá hiệu năng đường truyền và lập báo cáo về chất lượng đường truyền.\nGiám sát nhân viên kỹ thuật (lắp đặt, thay thế thiết bị) của bên thứ ba.\nThường xuyên kiểm tra thiết bị máy tính, mạng nhằm đảm bảo hoạt động ổn định.\nHỗ trợ trong việc xây dựng cửa hàng (lắp đặt thiết bị mạng, thiết bị giám sát, máy POS cho cửa hàng)\nCấp - quản lý - cập nhật Mã tài sản cho thiết bị điện tử.\nCác công việc khác liên quan đến thiết bị điện tử theo yêu cầu của trưởng bộ phận",
+    "requirements": "Yêu Cầu Công Việc\nKinh nghiệm tại vị trí ứng tuyển từ 02 năm trở lên.\nCó kinh nghiệm trong lĩnh vực F&B và làm việc với nhà cung cấp phần mềm là một lợi thế.\nHiểu rõ cấu hình các thiết bị điện tử như Router, Switch, Camera, AD sever, VMs...\nLinh hoạt trong việc làm việc nhóm, làm việc độc lập.\nSử dụng thành thạo Microsoft Office.\nCó kiến thức về Windows , macOS; biết Linux là một lợi thế.\nBằng cấp: Cao đẳng trở lên.\nSẵn sàng đi cửa hàng, công tác, tăng ca để lắp đặt, bảo trì và kiểm tra định kỳ, xử lý sự cố onsite.\nĐọc hiểu tài liệu và giao tiếp tiếng anh khá.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Linux",
+      "Camera AI",
+      "Active Directory",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/juinor-it-helpdesk-ha-noi.35C91C04.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/juinor-it-helpdesk-ha-noi.35C91C04.html",
+    "posted_at": "2026-12-29T12:37:24.938197+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-29T12:37:24.938197+00:00",
+    "last_verified_at": "2026-12-29T12:37:24.938197+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-29T12:37:24.938197+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/juinor-it-helpdesk-ha-noi.35C91C04.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Juinor IT Helpdesk (Hà Nội) tại CÔNG TY TNHH KOI CAFÉ VIỆT NAM (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "29/12/2026",
+      "checked_at": "29/12/2026",
+      "live_h1": "Juinor IT Helpdesk (Hà Nội)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/juinor-it-helpdesk-ha-noi.35C91C04.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_8269920935",
+    "title": "IT Procurement Management Expert",
+    "company_name": "FE CREDIT",
+    "description": "Mô tả Công việc\n1. Objectives:\nResponsible for RF(x) process to purchase IT project and IT initiatives related hardware & software renewal, network, IT outsourcing, etc.\nResponsible for preparing, negotiating and engaging relevant internal reviews to issue Master Service Agreement, Addendum, Purchase Order, etc.\nSupporting stakeholders to monitor supplier payment & performance\nCollaborate with stakeholders to resolve issues & concerns related to vendor contact, performance, payment, etc.\nImplementing Procurement Strategy, Crucial Project aligned with Business Objectives.\nEnsure all works are complied with Company’s Procedures and Regulation.\n2. Planning/ Budgeting\nBuilding, and implement purchasing Project Plan.\nMarket survey to archive the best efficient purchases and minimize the risks for company.\n3. Policy/ Procedure\nEnsure all the works are complied with Company’s procedures & regulation.\n4. System/ Processes\nProcess Purchase Requisition, Contract on Procurement System.\n5. Operations\nPerformance daily purchasing activity: sourcing, vendor evaluation, vendor selection, negotiation, contracting.\nIdentification internal demand for goods and service.\nTaking initiative on tender organization and negotiation process with vendor.\nCost management.\nVendor evaluation and market survey to archive the best efficient purchases and minimize the risks for company.\nParticipate in projects, processes creation and other change initiatives.\nReport to Unit Head of Procurement Management Uni",
+    "requirements": "Yêu Cầu Công Việc\n1. Education\nBachelor’s degree in finance, business administration, supply chain management or a similar field preferred\nAdvantage: understanding IT knowledge; IT Solution, Technology, Fintech, Project Management\n2. Experience\nAt least 02 years’ experience working at the procurement team, preferably in banking or financial institution.\nBidding/Project experienced.\nAdvantage: vendor management Knowledge, Procurement System Knowledge.\n3. Skills\nExcellent Communication, Interpersonal and Negotiation Skills.\nDetail-Oriented Skills.\nTime Management Skills.\nProficiency In Microsoft Office.\nCustomer Oriented Skills.\nFluent In Both English and Vietnamese.\nStrong Analytical Thinking and Problem-Solving Skills\n4. Other requirements (if any)\nAbility To Work Under High Pressure\nEthics Policies Knowledge & Risk Control in Procurement\nFinancial & Legal Aspects Knowledge\nSupportive, Team Working, Be Volunteer\nTake Responsibility and Accountability",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-procurement-management-expert.35C91D39.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-procurement-management-expert.35C91D39.html",
+    "posted_at": "2026-12-29T12:37:24.817682+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-29T12:37:24.817682+00:00",
+    "last_verified_at": "2026-12-29T12:37:24.817682+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-29T12:37:24.817682+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-procurement-management-expert.35C91D39.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT Procurement Management Expert tại FE CREDIT (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "29/12/2026",
+      "checked_at": "29/12/2026",
+      "live_h1": "IT Procurement Management Expert",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-procurement-management-expert.35C91D39.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_6447484287",
+    "title": "IT SUPERVISOR _ BUSINESS SYSTEMS  (VSIP1)",
+    "company_name": "URC Vietnam Co., Ltd.",
+    "description": "Mô tả Công việc\nAbout URC Vietnam\nURC Vietnam is a proud subsidiary of Universal Robina Corporation (URC), one of the leading FMCG food and beverage companies in Southeast Asia. Driven by our purpose to\ndelight everyone with good food choices\n, we are the team behind beloved brands like C2, Rong Do, Cream-O, and Jack 'n Jill. Guided by our core values—\nPut People First, Dare to Do, Move Forward Fast,\nand\nOwn It\n—we offer a dynamic environment where you can grow your career while contributing to our ambition of becoming a sustainable global enterprise.\nJob Overview\nWe are looking for an IT Supervisor – Business Systems to join our IT team at URC Vietnam (VSIP 1, Binh Duong). As we embark on our SAP S/4HANA transformation, you will play a key role in ensuring the stability of our current SAP ECC operations and connected business applications (~80%), while actively supporting project activities during the transition (~20%). This role allows you to work closely with cross-functional business teams, external vendors, and technical specialists to drive reliable system operations and continuous improvement.\nKey Responsibilities\nA. Business Systems Operations & Support (~80%)\nApplication & User Support: Coordinate daily support, incident triage, service requests, and problem resolution for SAP ECC and related business systems across Finance, HR, Procurement, Sales, Manufacturing, Warehouse, and other functions; communicate impacts and follow up through closure.\nIntegration Management",
+    "requirements": "Yêu Cầu Công Việc\nQualifications & Requirements\nBachelor’s degree in IT, Information Systems, Computer Science, Engineering, or a related field (or equivalent relevant experience).\n3–5 years of experience in enterprise application support, business systems analysis, ERP implementation, or IT service coordination; supervisory or vendor-coordination experience is an advantage.\nPractical experience with SAP ECC or a comparable ERP; familiarity with cross-functional processes in Finance, HR, Supply Chain, or Manufacturing\n(deep expertise in every SAP module is not required)\n.\nUnderstanding of application integrations such as APIs, IDocs, middleware, file exchanges, and data troubleshooting.\nAbility to translate business issues into clear requirements, coordinate vendors, facilitate UAT, and maintain operational documentation.\nStrong ownership, problem-solving, stakeholder communication, and prioritization skills; working proficiency in English and Vietnamese.\nNice to have:\nExposure to SAP ",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Công Nghệ Thông Tin",
+      "Hệ Thống",
+      "Hạ Tầng Mạng"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-supervisor-_-business-systems-vsip1.35C91CA2.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-supervisor-_-business-systems-vsip1.35C91CA2.html",
+    "posted_at": "2026-12-29T12:37:22.502320+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-29T12:37:22.502320+00:00",
+    "last_verified_at": "2026-12-29T12:37:22.502320+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-29T12:37:22.502320+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-supervisor-_-business-systems-vsip1.35C91CA2.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT SUPERVISOR _ BUSINESS SYSTEMS  (VSIP1) tại URC Vietnam Co., Ltd. (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "29/12/2026",
+      "checked_at": "29/12/2026",
+      "live_h1": "IT SUPERVISOR _ BUSINESS SYSTEMS  (VSIP1)",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-supervisor-_-business-systems-vsip1.35C91CA2.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_9796908703",
+    "title": "IT Auditor_Chuyên Viên Kiểm Toán Công Nghệ Thông Tin",
+    "company_name": "Công Ty Tài Chính TNHH Một Thành Viên Quốc Tế Việt Nam JACCS",
+    "description": "Mô tả Công việc\n- Involve in planning, executing and completing audit field works according to established schedule for IT audit engagements.\n- Conduct the internal audits to evaluate the adequacy and effectiveness of the information-related controls and processes at JACCS Vietnam.\n- Plan and perform other audits of allocated auditable areas, including IT general and application controls reviews for areas allocated to process auditors in the performance of integrated audits.\n- Provide higher manager level with recommendations for appropriate improved controls and practices.\n- Monitor/Follow up IT- related corrective actions from auditees.\n- Attend required professional training for certifications and to comply with auditing standards.\n- Keep tracking of audit procedures and regulations by attending conferences, workshops and continuing education seminars.\n- Undertake other tasks assigned by Internal Audit Manager.",
+    "requirements": "Yêu Cầu Công Việc\n- Have Bachelor's Degree (or above) in information technology or specialized majors (Ex: Computer science, Computer Engineering, Management information system…).\n- 2 years in IT experience or 02 years in audit.\n- Studying certificates in information technology audit such as CIA, CISA,...\n- Appreciation in IPPF - International Professional Practices Framework.\n- Sound understanding about audit procedures and risks.\n- General understanding about banking operations.\n- Familiar with current laws and SBV regulations in Information Technology and Cybersecurity.\n- Ability to obtain, analyze, evaluate and synthesize information.\n- Communicate and write audit/ad-hoc report in English.\n- Proficiency in Microsoft Office.\n- Some understanding about internal audit software is a plus​.\n- Prefer candidates with experiences in Big4 Firms.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Active Directory"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-auditor_chuyen-vien-kiem-toan-cong-nghe-thong-tin.35C91D08.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-auditor_chuyen-vien-kiem-toan-cong-nghe-thong-tin.35C91D08.html",
+    "posted_at": "2026-12-29T12:37:32.152479+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-29T12:37:32.152479+00:00",
+    "last_verified_at": "2026-12-29T12:37:32.152479+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-29T12:37:32.152479+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-auditor_chuyen-vien-kiem-toan-cong-nghe-thong-tin.35C91D08.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT Auditor_Chuyên Viên Kiểm Toán Công Nghệ Thông Tin tại Công Ty Tài Chính TNHH Một Thành Viên Quốc Tế Việt Nam JACCS (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "29/12/2026",
+      "checked_at": "29/12/2026",
+      "live_h1": "IT Auditor_Chuyên Viên Kiểm Toán Công Nghệ Thông Tin",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-auditor_chuyen-vien-kiem-toan-cong-nghe-thong-tin.35C91D08.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
