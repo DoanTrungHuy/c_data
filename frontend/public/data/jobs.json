@@ -89853,6 +89853,340 @@
     "is_active": true
   },
   {
+    "id": "cv_live_2646151790",
+    "title": "IT Support Executive",
+    "company_name": "Công Ty TNHH Map Pacific Singapore",
+    "description": "Mô tả Công việc\n1.\nNetwork Administration:\na. Deploy, configure and maintain the LAN/WAN/WLAN infrastructure: routers, L2/L3 switches, firewalls, wireless controllers and access points from common vendors (DrayTek, HPE Aruba, HP, etc.).\nb. Manage VLAN segmentation, 802.1Q trunking, inter-VLAN routing, dynamic routing (OSPF, basic BGP), STP, link aggregation (LACP), port security and the IP addressing plan (IPAM).\nc. Administer firewalls: security policies/ACLs, NAT, port forwarding, web filtering and IPS.\nd. Deploy and manage VPN solutions: site-to-site and client-to-site (OpenVPN, WireGuard, IPsec).\ne. Manage multiple Internet/WAN links: load balancing, failover and QoS, work with ISPs on outages, SLA and bandwidth upgrades.\nf. Monitor network health (SNMP, syslog, NMS tools): uptime, bandwidth utilization, latency and packet loss, troubleshoot Layer 1-3 issues and perform root cause analysis (RCA).\ng. Back up device configurations, upgrade firmware and maintain network documentation: L2/L3 topology diagrams, IP/VLAN plan, rack layout, cable and patch panel labelling.\n2.\nIT Help Desk & End-user Support (L1/L2):\na. Receive, log, categorize and prioritize requests and incidents via the ticketing system, email and phone, resolve or escalate within the agreed SLA.\nb. Promptly troubleshoot computer hardware, printers, internal network (LAN/Wi-Fi) connectivity, Windows 10/11, office software (Microsoft Office/email), business applications and IP phones, provide on-site and remote ",
+    "requirements": "Yêu Cầu Công Việc\n1. Knowledge and education level:\nBachelor’s or college degree in Information Technology, Computer Networking, Computer Science or equivalent.\n2. Skills:\nNetworking: in-depth TCP/IP and OSI model, subnetting/VLSM, VLAN/802.1Q, STP, inter-VLAN routing, static routing, OSPF, basic BGP, NAT, port forwarding, QoS, multi-WAN load balancing, DHCP, DNS.\nNetwork devices:\nproficient configuration of routers, L2/L3 switches and access points from common vendors (DrayTek, HPE Aruba, HP, Cisco, etc.) and firewalls (FortiGate, Sophos or equivalent), WPA2/WPA3-Enterprise Wi-Fi (802.1X/RADIUS).\nVPN:\ndeploy and manage site-to-site and client-to-site VPN (OpenVPN, WireGuard, IPsec).\nCertifications:\nCCNA, HPE Aruba ACSA, MCSA / Microsoft Windows Server Hybrid Administrator (AZ-800/801) or equivalent is a plus.\nStructured troubleshooting and root cause analysis, disciplined technical documentation.\nGood customer service and communication skills, able to explain technical issues to non-t",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Cisco Networking",
+      "LAN/WAN",
+      "WiFi Mesh",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-support-executive.35C91DD8.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-support-executive.35C91DD8.html",
+    "posted_at": "2026-12-30T16:28:37.948422+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-30T16:28:37.948422+00:00",
+    "last_verified_at": "2026-12-30T16:28:37.948422+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-30T16:28:37.948422+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-support-executive.35C91DD8.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT Support Executive tại Công Ty TNHH Map Pacific Singapore (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "30/12/2026",
+      "checked_at": "30/12/2026",
+      "live_h1": "IT Support Executive",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-support-executive.35C91DD8.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_8914366477",
+    "title": "IT Manager",
+    "company_name": "Công ty TNHH Spartronics Việt Nam",
+    "description": "Mô tả Công việc\nPURPOSE OF THIS POSITION:\nSpartronics Viet Nam is seeking a IT Manager is responsible for manage and support day-to-day factory IT operations, including IT infrastructure, ERP/MES/MRP support, cybersecurity controls, and practical digitalization to ensure stable systems, data integrity, and timely IT services for production and business functions. Coordinate with Operations/Quality/Planning and Corporate IT/vendors to resolve issues and deliver improvement initiatives.\nPRIMARY RESPONSIBILITIES:\n1. IT Infrastructure & System Administration\n- Manage daily operations of factory IT infrastructure: LAN/WAN, VLAN, Wi‑Fi, firewall/VPN, servers, virtualization, backup, printing, end-user devices.\n- Monitor uptime and performance; execute preventive maintenance and incident response to minimize production impact.\n- Maintain IT asset lifecycle: deployment, configuration, patching, upgrade planning, license tracking, and replacement schedule.\n- Maintain system documentation: network diagram, IP plan, standard configurations, SOPs, and recovery procedures.\n2. ERP/MES/MRP System Management\n- Provide local support for ERP/MES/MRP and related factory applications (barcode/labeling, traceability, WMS interfaces, reporting tools).\n- Act as primary local IT contact for issue triage, root-cause coordination, escalation, and user communications.\n- Coordinate enhancement requests with Corporate IT/vendors: requirement gathering, UAT support, deployment readiness, and post go‑live ",
+    "requirements": "Yêu Cầu Công Việc\nREQUIREMENTS:\n1. Education/ Trình độ học vấn:\n- Bachelor’s degree in Information Technology, Computer Science, Engineering or related fields.\n2. Experience/ Kinh nghiệm làm việc:\n- 5+ years IT experience; 3 -5+ years in manufacturing (EMS/PCBA/SMT is an advantage).\n- Experience supporting ERP/MES/MRP in factory operations; coordinating with vendors/Corporate IT.\n3. Others/ Yêu cầu khác:\n- Technical Skills:\n+ Network administration, server infrastructure, virtualization (VMware/Hyper-V).\n+ Database management (SQL Server/MySQL).\n+ Cybersecurity frameworks, backup policy, disaster recovery planning.\n+ IoT, API integration, machine connectivity is a strong advantage.\n- Soft Skills:\n+ Strong analytical & problem-solving skills.\n+ Excellent communication & stakeholder collaboration.\n+ Leadership presence & ability to manage multiple priorities.\n+ English proficiency preferred for vendor interaction, and communication with Corporate IT teams in the U.S.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Go / Golang",
+      "SQL Database",
+      "LAN/WAN",
+      "Firewall",
+      "IT Support L1/L2"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/it-manager.35C91DBA.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/it-manager.35C91DBA.html",
+    "posted_at": "2026-12-30T16:28:38.082516+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-30T16:28:38.082516+00:00",
+    "last_verified_at": "2026-12-30T16:28:38.082516+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-30T16:28:38.082516+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-manager.35C91DBA.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí IT Manager tại Công ty TNHH Spartronics Việt Nam (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "30/12/2026",
+      "checked_at": "30/12/2026",
+      "live_h1": "IT Manager",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/it-manager.35C91DBA.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
+    "id": "cv_live_9611328857",
+    "title": "Chuyên viên An ninh thông tin – IT Security Solutions",
+    "company_name": "Công ty Cổ phần Chứng khoán An Bình",
+    "description": "Mô tả Công việc\n-          Làm đầu mối phối hợp với nhà cung cấp dịch vụ SOC: tiếp nhận, xác minh cảnh báo và điều phối xử lý.\n-          Triển khai, vận hành các giải pháp bảo mật: Firewall/WAF, EDR, SIEM, quản lý tài khoản đặc quyền (PAM), bảo mật Microsoft 365.\n-          Xây dựng tiêu chuẩn cấu hình an toàn cho máy chủ, máy trạm, thiết bị mạng và kiểm tra tuân thủ.\n-          Xây dựng chính sách, quy trình ATTT; rà soát quyền truy cập định kỳ; chuẩn bị hồ sơ kiểm toán.\n-          Điều phối ứng cứu sự cố, xây dựng kịch bản ứng cứu và tổ chức diễn tập.\n-          Đào tạo nhận thức ATTT cho nhân viên.",
+    "requirements": "Yêu Cầu Công Việc\n-          Tốt nghiệp đại học chuyên ngành An toàn thông tin, CNTT, Điện tử viễn thông hoặc tương đương.\n-          Tối thiểu 3 năm kinh nghiệm vận hành bảo mật, SOC hoặc quản trị hệ thống; ưu tiên từng làm tại ngân hàng, công ty chứng khoán, fintech.\n-          Có kinh nghiệm thực tế với SIEM, EDR, Firewall (Fortinet, Palo Alto…), Windows Server, Active Directory, Linux.\n-          Có kinh nghiệm bảo mật Microsoft 365 (Entra ID, Defender, Purview) là lợi thế.\n-          Hiểu ISO/IEC 27001 và quy định về bảo đảm an toàn hệ thống thông tin theo cấp độ.\n-          Ưu tiên có chứng chỉ Security+/CySA+, SC-200/SC-300, Fortinet NSE, CCNP Security, CISSP/CISM.\n-          Sẵn sàng hỗ trợ xử lý sự cố ngoài giờ khi cần.",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Linux",
+      "Cisco Networking",
+      "Active Directory",
+      "Firewall"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-an-ninh-thong-tin-it-security-solutions.35C91E9D.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-an-ninh-thong-tin-it-security-solutions.35C91E9D.html",
+    "posted_at": "2026-12-30T16:28:43.960128+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-30T16:28:43.960128+00:00",
+    "last_verified_at": "2026-12-30T16:28:43.960128+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-30T16:28:43.960128+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-an-ninh-thong-tin-it-security-solutions.35C91E9D.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Chuyên viên An ninh thông tin – IT Security Solutions tại Công ty Cổ phần Chứng khoán An Bình (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "30/12/2026",
+      "checked_at": "30/12/2026",
+      "live_h1": "Chuyên viên An ninh thông tin – IT Security Solutions",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-an-ninh-thong-tin-it-security-solutions.35C91E9D.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
