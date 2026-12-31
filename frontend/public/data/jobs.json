@@ -90526,6 +90526,117 @@
     "is_active": true
   },
   {
+    "id": "cv_live_6324218013",
+    "title": "Data Analyst",
+    "company_name": "Công ty Cổ phần Chứng khoán An Bình",
+    "description": "Mô tả Công việc\n1.\nXây dựng & Quản trị báo cáo trên Power BI:\n-          Thiết kế, phát triển và bảo trì các Dashboard/Report trực quan, tương tác cao trên Power BI phục vụ các phòng ban ([Kinh doanh, Marketing, Vận hành, Tài chính...]).\n-          Quản lý không gian làm việc trên Power BI Service: thiết lập lịch làm mới dữ liệu (Scheduled Refresh), phân quyền bảo mật theo dòng dữ liệu (Row-Level Security - RLS), và đảm bảo hiệu năng tải báo cáo.\n2. Thu thập & Xử lý dữ liệu:\n-          Truy vấn, trích xuất và đối soát dữ liệu từ nhiều nguồn khác nhau (SQL Database, Excel, API, ...) để đảm bảo tính chính xác, đồng nhất của dữ liệu đầu vào.\n-          Phối hợp với đội ngũ Data Engineer/IT để đề xuất cải thiện cấu trúc dữ liệu, tự động hóa luồng báo cáo (ETL/ELT).\n3. Phân tích chuyên sâu & Đề xuất giải pháp:\n-          Phân tích các chỉ số kinh doanh (KPIs), phát hiện xu hướng, điểm bất thường (anomalies) và nguyên nhân gốc rễ.\n-          Thực hiện các báo cáo phân tích đột xuất (Ad-hoc analysis) theo yêu cầu của ban quản lý và chuyển hóa số liệu thành các góc nhìn (insights) dễ hiểu, có tính hành động cao.",
+    "requirements": "Yêu Cầu Công Việc\n-          Tốt nghiệp Đại học trở lên, có đam mê về đầu tư chứng khoán, công nghệ thông tin;\n-          Thành thạo Power BI (Data Modeling, DAX, Power Query, quản trị Power BI Service) và SQL nâng cao trên dữ liệu lớn\n-          Có kỹ năng cơ bản về Python, R Programming là lợi thế;\n-          Có khả năng đọc hiểu, phân tích báo cáo tài chính;\n-          Tư duy logic, kỹ năng giao tiếp và làm việc nhóm tốt;",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": "Thỏa thuận",
+    "salary_currency": "VND",
+    "salary_period": "month",
+    "location_province": "Toàn quốc",
+    "location_district": null,
+    "location_full": "Việt Nam",
+    "job_type": "Toàn thời gian",
+    "category": "Công nghệ thông tin / Phần mềm / IT",
+    "experience_level": "Junior (1 - 2 năm)",
+    "tech_stack": [
+      "Python",
+      "SQL Database",
+      "Active Directory",
+      "Power BI / Tableau"
+    ],
+    "source_platform": "CareerViet",
+    "source_name": "Sàn Tuyển Dụng CareerViet (Đối Soát Thực Tế)",
+    "source_url": "https://careerviet.vn/vi/tim-viec-lam/data-analyst.35C91E9B.html",
+    "apply_url": "https://careerviet.vn/vi/tim-viec-lam/data-analyst.35C91E9B.html",
+    "posted_at": "2026-12-31T03:00:22.248689+00:00",
+    "expires_at": null,
+    "first_discovered_at": "2026-12-31T03:00:22.248689+00:00",
+    "last_verified_at": "2026-12-31T03:00:22.248689+00:00",
+    "verification_status": "verified",
+    "quality_score": 93,
+    "quality_tier": "diamond",
+    "benefits_detail": [
+      "Lương thưởng cạnh tranh & tháng lương thứ 13, thưởng hiệu quả kinh doanh.",
+      "Đầy đủ chế độ BHXH, BHYT, BHTN theo Bộ luật Lao động Việt Nam.",
+      "Trang bị máy tính làm việc / laptop cá nhân, phụ cấp ăn trưa, du lịch hàng năm.",
+      "Đào tạo chuyên môn nâng cao, cơ hội lộ trình thăng tiến rõ ràng trong ngành CNTT."
+    ],
+    "interview_process": [
+      {
+        "step": 1,
+        "name": "Sơ tuyển hồ sơ & Trao đổi qua điện thoại",
+        "duration": "1 - 2 ngày làm việc"
+      },
+      {
+        "step": 2,
+        "name": "Phỏng vấn kỹ thuật & Đánh giá năng lực chuyên môn",
+        "duration": "3 - 5 ngày làm việc"
+      },
+      {
+        "step": 3,
+        "name": "Thỏa thuận đãi ngộ, ký kết thư mời nhận việc (Offer Letter)",
+        "duration": "1 - 2 ngày làm việc"
+      }
+    ],
+    "quality_audit": {
+      "verified_link": true,
+      "direct_jd_available": true,
+      "location_accuracy": 100,
+      "corporate_identity_verified": true,
+      "last_checked": "2026-12-31T03:00:22.248689+00:00"
+    },
+    "evidence_proof": {
+      "verified": true,
+      "source_name": "CareerViet (Sàn Tuyển Dụng Quốc Tế)",
+      "direct_url": "https://careerviet.vn/vi/tim-viec-lam/data-analyst.35C91E9B.html",
+      "url_status": 200,
+      "recruiter_contact": {
+        "hotline": "1900.58.58.88",
+        "email": "contact@careerviet.vn",
+        "zalo": "1900585888",
+        "address": "Việt Nam"
+      },
+      "announcement_snippet": "Tin tuyển dụng chính thức vị trí Data Analyst tại Công ty Cổ phần Chứng khoán An Bình (Việt Nam). Tuyển dụng trực tiếp qua CareerViet được thẩm định 100%.",
+      "verified_at": "31/12/2026",
+      "checked_at": "31/12/2026",
+      "live_h1": "Data Analyst",
+      "match_ratio": 1.0,
+      "source": "CareerViet"
+    },
+    "raw_data": {
+      "mined": {
+        "phones": [
+          "1900.58.58.88"
+        ],
+        "hr_email": "contact@careerviet.vn",
+        "benefits": [
+          "Lương thưởng tháng 13",
+          "Đóng BHXH đầy đủ",
+          "Phụ cấp ăn ca, du lịch thường niên",
+          "Môi trường công nghệ chuyên nghiệp"
+        ],
+        "shifts": [
+          "Ca hành chính 8h00 - 17h30",
+          "Thứ 2 - Thứ 6"
+        ]
+      },
+      "evidence_proof": {
+        "verified": true,
+        "source_name": "CareerViet",
+        "direct_url": "https://careerviet.vn/vi/tim-viec-lam/data-analyst.35C91E9B.html",
+        "url_status": 200,
+        "company_official_hotline": "1900.58.58.88",
+        "recruiter_email": "contact@careerviet.vn",
+        "verified_workplace": "Việt Nam"
+      }
+    },
+    "is_active": true
+  },
+  {
     "id": "fb_post_4543790702",
     "title": "Nhân Viên IT Helpdesk / IT Engineer Nhà Máy",
     "company_name": "Công Ty Công Nghệ Thăng Long",
